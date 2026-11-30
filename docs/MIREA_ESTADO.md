@@ -912,3 +912,13 @@ No tocados, por motivo:
 - **Comprobado en vivo:** se volvieron a leer en Shopify los 525 productos y sus imágenes. Los 525 títulos y descripciones SEO y todos los alts coinciden con el CSV. Dos imágenes que se habían quedado sin alt (3 de Kérastase Gloss Absolu y una 4.ª imagen de REF Rough Paste) se corrigieron y se comprobaron.
 - **Pendiente:** en la comprobación final aparecieron **50 productos activos nuevos** (IDs 11403…), creados después de la primera extracción. Siguen sin SEO y con alt "Product image". Están en el CSV con `estado = pendiente_creado_despues` y no se han tocado.
 - **Para deshacer:** antes todos tenían el SEO vacío. Para volver atrás, poner `seo { title: "", description: "" }` con `productUpdate` y el alt anterior (`alt_antes`: vacío o "Product image") con `fileUpdate` en las imágenes de cada producto.
+
+## 30-11 · Novedades Korealy y Ofertas (borrador "Copia de MIREA · el original")
+- 50 productos nuevos de Korealy (creados 30-11: KLAIRS, ILLIYOON, Anua, Sulwhasoo, d'Alba, nooni, FORENCOS, UNOVE, MUMUKI): añadidos a "Novedades" y "Nuevos de Korealy"; etiquetas "Envío: Corea" y "K-beauty". "Nuevos de Korealy" ordenada por más recientes. Comprobado: Novedades 649 productos, los KLAIRS salen primero.
+- Pendiente con esos 50: no tienen coste en Shopify, así que no se ha podido comprobar el margen; tampoco tienen SEO ni títulos en español.
+- Borrador 212182565201 (NO publicado): barra de anuncios con "Ofertas en Mirea" primero (guardado).
+- Portada del borrador preparada en docs/borrador_original_index_3011.json, sin subir todavía (el conector de Shopify pide reconectar para editar temas):
+  - Diapositiva de Black Friday → "Ofertas en Mirea." (30-11 a 06-01; luego entran las Rebajas de enero).
+  - Carrusel "RECIÉN LLEGADOS · LO ÚLTIMO EN MIREA" sin productos fijos: muestra lo más nuevo de Novedades.
+  - Carrusel "RECIÉN LLEGADOS DE COREA · NUEVAS MARCAS K-BEAUTY" con la colección "Nuevos de Korealy".
+  - Sección "Ofertas Mirea." justo debajo, 12 productos.
