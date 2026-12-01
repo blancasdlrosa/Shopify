@@ -1,0 +1,108 @@
+{% liquid
+  assign bf_collection = section.settings.offers_collection
+  assign hero_product = section.settings.hero_product
+  assign offers_url = '/collections/ofertas'
+  if bf_collection != blank
+    assign offers_url = bf_collection.url
+  endif
+%}
+<section class="mirea-bf-hero" id="bf-hero-{{ section.id }}" style="--bf-bg:{{ section.settings.background }};--bf-ink:{{ section.settings.foreground }};--bf-accent:{{ section.settings.accent }};">
+  <div class="mirea-bf-hero__inner">
+    <div class="mirea-bf-hero__meta"><span>{{ section.settings.edition | escape }}</span><span>{{ section.settings.date_line | escape }}</span></div>
+    <div class="mirea-bf-hero__grid">
+      <div class="mirea-bf-hero__copy">
+        <p class="mirea-bf-hero__eyebrow">{{ section.settings.eyebrow | escape }}</p>
+        <h1 class="mirea-bf-hero__title"><span>{{ section.settings.title_first | escape }}</span><span>{{ section.settings.title_second | escape }}</span></h1>
+        <p class="mirea-bf-hero__desc">{{ section.settings.description | escape }}</p>
+        <div class="mirea-bf-hero__buttons">
+          <a class="mirea-bf-hero__button mirea-bf-hero__button--main" href="{{ offers_url }}">{{ section.settings.primary_label | escape }} <span aria-hidden="true">→</span></a>
+          {% if section.settings.secondary_link != blank %}
+            <a class="mirea-bf-hero__button mirea-bf-hero__button--outline" href="{{ section.settings.secondary_link }}">{{ section.settings.secondary_label | escape }}</a>
+          {% endif %}
+        </div>
+        <p class="mirea-bf-hero__note">{{ section.settings.fineprint | escape }}</p>
+      </div>
+      <div class="mirea-bf-hero__media">
+        {% if hero_product != blank and hero_product.featured_image != blank %}
+          <a class="mirea-bf-hero__product" href="{{ hero_product.url }}" aria-label="{{ hero_product.title | escape }}">
+            <span class="mirea-bf-hero__product-label">{{ section.settings.product_label | escape }}</span>
+            <div class="mirea-bf-hero__image-wrap">{{ hero_product.featured_image | image_url: width: 1120 | image_tag: class: 'mirea-bf-hero__image', loading: 'eager', widths: '360,540,720,920,1120', sizes: '(max-width: 749px) 74vw, 40vw', alt: hero_product.title }}</div>
+            <div class="mirea-bf-hero__product-bottom">
+              <span class="mirea-bf-hero__product-name">{{ hero_product.title | escape }}</span>
+              <span class="mirea-bf-hero__prices">{% if hero_product.compare_at_price > hero_product.price %}<s>{{ hero_product.compare_at_price | money }}</s>{% endif %}<strong>{{ hero_product.price | money }}</strong></span>
+            </div>
+          </a>
+        {% else %}
+          <a class="mirea-bf-hero__product" href="{{ offers_url }}">
+            <span class="mirea-bf-hero__product-label">{{ section.settings.product_label | escape }}</span>
+            <span class="mirea-bf-hero__fallback">M.</span>
+            <span class="mirea-bf-hero__product-bottom">{{ section.settings.primary_label | escape }} →</span>
+          </a>
+        {% endif %}
+      </div>
+    </div>
+    <div class="mirea-bf-hero__base"><span>{{ section.settings.bottom_left | escape }}</span><span>{{ section.settings.bottom_right | escape }}</span></div>
+  </div>
+</section>
+<style>
+#bf-hero-{{ section.id }}{background:var(--bf-bg);color:var(--bf-ink);isolation:isolate}
+#bf-hero-{{ section.id }} *{box-sizing:border-box}
+#bf-hero-{{ section.id }} .mirea-bf-hero__inner{max-width:1500px;margin:auto;padding:0 clamp(18px,4.5vw,70px)}
+#bf-hero-{{ section.id }} .mirea-bf-hero__meta,#bf-hero-{{ section.id }} .mirea-bf-hero__base{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:45px;font:700 10px/1.3 Helvetica,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase}
+#bf-hero-{{ section.id }} .mirea-bf-hero__meta{border-bottom:1px solid #595457}
+#bf-hero-{{ section.id }} .mirea-bf-hero__base{border-top:1px solid #595457;color:#e8dfe2}
+#bf-hero-{{ section.id }} .mirea-bf-hero__grid{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);gap:clamp(26px,4vw,72px);align-items:center;padding:clamp(42px,5.5vw,84px) 0}
+#bf-hero-{{ section.id }} .mirea-bf-hero__copy{min-width:0}
+#bf-hero-{{ section.id }} .mirea-bf-hero__eyebrow{color:var(--bf-accent);font:700 11px/1.3 Helvetica,Arial,sans-serif;letter-spacing:.19em;text-transform:uppercase;margin:0 0 24px}
+#bf-hero-{{ section.id }} .mirea-bf-hero__title{font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;font-weight:800;font-size:clamp(70px,9.7vw,158px);line-height:.85;letter-spacing:-.085em;text-transform:uppercase;margin:0 0 30px;color:var(--bf-ink)}
+#bf-hero-{{ section.id }} .mirea-bf-hero__title span{display:block}
+#bf-hero-{{ section.id }} .mirea-bf-hero__title span:last-child{color:var(--bf-accent)}
+#bf-hero-{{ section.id }} .mirea-bf-hero__desc{font-size:clamp(15px,1.4vw,18px);line-height:1.55;color:#ede5e9;max-width:460px;margin:0 0 26px}
+#bf-hero-{{ section.id }} .mirea-bf-hero__buttons{display:flex;gap:12px;flex-wrap:wrap}
+#bf-hero-{{ section.id }} .mirea-bf-hero__button{min-height:50px;display:inline-flex;gap:30px;align-items:center;justify-content:space-between;padding:15px 19px;font:700 12px/1.2 Helvetica,Arial,sans-serif;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;transition:transform .2s ease}
+#bf-hero-{{ section.id }} .mirea-bf-hero__button:hover{transform:translateY(-2px)}
+#bf-hero-{{ section.id }} .mirea-bf-hero__button--main{background:#fff;color:#181518}
+#bf-hero-{{ section.id }} .mirea-bf-hero__button--outline{border:1px solid #b0a7ab;color:#fff}
+#bf-hero-{{ section.id }} .mirea-bf-hero__button:focus-visible,#bf-hero-{{ section.id }} .mirea-bf-hero__product:focus-visible{outline:3px solid var(--bf-accent);outline-offset:4px}
+#bf-hero-{{ section.id }} .mirea-bf-hero__note{color:#d3c8ce;font-size:12px;line-height:1.5;margin:22px 0 0;max-width:440px}
+#bf-hero-{{ section.id }} .mirea-bf-hero__media{min-width:0}
+#bf-hero-{{ section.id }} .mirea-bf-hero__product{display:flex;flex-direction:column;position:relative;overflow:hidden;min-height:clamp(420px,42vw,550px);padding:clamp(18px,2.2vw,28px);background:#f5f1f2;color:#181518;text-decoration:none}
+#bf-hero-{{ section.id }} .mirea-bf-hero__product-label{align-self:flex-start;font:700 10px/1.4 Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;border-bottom:1px solid #999;padding-bottom:10px}
+#bf-hero-{{ section.id }} .mirea-bf-hero__image-wrap{min-height:250px;flex:1;display:flex;align-items:center;justify-content:center}
+#bf-hero-{{ section.id }} .mirea-bf-hero__image{max-width:100%;max-height:370px;width:auto;height:auto;object-fit:contain;filter:drop-shadow(0 18px 18px rgba(0,0,0,.12));transition:transform .28s ease}
+#bf-hero-{{ section.id }} .mirea-bf-hero__product:hover .mirea-bf-hero__image{transform:scale(1.04)}
+#bf-hero-{{ section.id }} .mirea-bf-hero__product-bottom{border-top:1px solid #ccc5c8;display:flex;justify-content:space-between;align-items:flex-end;gap:15px;padding-top:14px}
+#bf-hero-{{ section.id }} .mirea-bf-hero__product-name{font:700 12px/1.5 Helvetica,Arial,sans-serif;max-width:65%}
+#bf-hero-{{ section.id }} .mirea-bf-hero__prices{display:flex;flex-direction:column;align-items:flex-end;gap:3px;white-space:nowrap}
+#bf-hero-{{ section.id }} .mirea-bf-hero__prices s{color:#6a6366;font-size:12px}
+#bf-hero-{{ section.id }} .mirea-bf-hero__prices strong{font:800 21px/1 Helvetica,Arial,sans-serif}
+#bf-hero-{{ section.id }} .mirea-bf-hero__fallback{flex:1;display:grid;place-items:center;font:800 130px/1 Helvetica,Arial,sans-serif}
+@media(max-width:749px){#bf-hero-{{ section.id }} .mirea-bf-hero__inner{padding:0 15px}#bf-hero-{{ section.id }} .mirea-bf-hero__meta,#bf-hero-{{ section.id }} .mirea-bf-hero__base{font-size:9px;letter-spacing:.08em;min-height:40px}#bf-hero-{{ section.id }} .mirea-bf-hero__meta span:last-child,#bf-hero-{{ section.id }} .mirea-bf-hero__base span:last-child{text-align:right}#bf-hero-{{ section.id }} .mirea-bf-hero__grid{grid-template-columns:1fr;gap:25px;padding:42px 0 26px}#bf-hero-{{ section.id }} .mirea-bf-hero__title{font-size:clamp(60px,16.5vw,86px);margin-bottom:19px}#bf-hero-{{ section.id }} .mirea-bf-hero__eyebrow{font-size:10px;margin-bottom:14px}#bf-hero-{{ section.id }} .mirea-bf-hero__desc{font-size:15px;margin-bottom:22px}#bf-hero-{{ section.id }} .mirea-bf-hero__button{font-size:11px;min-height:48px;padding:13px 16px}#bf-hero-{{ section.id }} .mirea-bf-hero__product{min-height:355px;padding:17px}#bf-hero-{{ section.id }} .mirea-bf-hero__image-wrap{min-height:224px}#bf-hero-{{ section.id }} .mirea-bf-hero__image{max-height:285px}#bf-hero-{{ section.id }} .mirea-bf-hero__prices strong{font-size:19px}}
+@media(prefers-reduced-motion:reduce){#bf-hero-{{ section.id }} .mirea-bf-hero__button,#bf-hero-{{ section.id }} .mirea-bf-hero__image{transition:none}}
+</style>
+{% schema %}
+{
+ "name":"Mirea · Banner principal",
+ "settings":[
+ {"type":"text","id":"edition","label":"Identificación superior","default":"OFERTAS MIREA / MIREA SKIN"},
+ {"type":"text","id":"date_line","label":"Texto superior derecho","default":"PRECIOS REBAJADOS"},
+ {"type":"text","id":"eyebrow","label":"Texto antes del título","default":"SKINCARE COREANO · CABELLO · PERFUMERÍA"},
+ {"type":"text","id":"title_first","label":"Título línea 1","default":"OFERTAS"},
+ {"type":"text","id":"title_second","label":"Título línea 2","default":"MIREA."},
+ {"type":"textarea","id":"description","label":"Descripción","default":"Skincare coreano, cuidado capilar y perfumería con precio rebajado."},
+ {"type":"collection","id":"offers_collection","label":"Colección del botón principal"},
+ {"type":"product","id":"hero_product","label":"Producto protagonista"},
+ {"type":"text","id":"product_label","label":"Etiqueta del producto","default":"MIREA · EN OFERTA"},
+ {"type":"text","id":"primary_label","label":"Botón principal","default":"VER OFERTAS"},
+ {"type":"text","id":"secondary_label","label":"Botón secundario","default":"VER NOVEDADES"},
+ {"type":"url","id":"secondary_link","label":"Enlace secundario"},
+ {"type":"text","id":"fineprint","label":"Nota de transparencia","default":"Ofertas en artículos seleccionados. Comprueba precio, origen y stock en cada ficha."},
+ {"type":"text","id":"bottom_left","label":"Texto inferior izquierdo","default":"SKINCARE / HAIRCARE / BEAUTY"},
+ {"type":"text","id":"bottom_right","label":"Texto inferior derecho","default":"MIREA SKIN · 2026"},
+ {"type":"color","id":"background","label":"Fondo","default":"#151315"},
+ {"type":"color","id":"foreground","label":"Texto","default":"#FFFFFF"},
+ {"type":"color","id":"accent","label":"Acento rosa","default":"#E3BDC7"}
+ ],
+ "presets":[{"name":"Mirea · Banner principal"}]
+}
+{% endschema %}
