@@ -1,107 +1,161 @@
-{% liquid
-  assign bf_collection = section.settings.offers_collection
-  assign hero_product = section.settings.hero_product
-  assign offers_url = '/collections/ofertas'
-  if bf_collection != blank
-    assign offers_url = bf_collection.url
-  endif
-%}
-<section class="mirea-bf-hero" id="bf-hero-{{ section.id }}" style="--bf-bg:{{ section.settings.background }};--bf-ink:{{ section.settings.foreground }};--bf-accent:{{ section.settings.accent }};">
-  <div class="mirea-bf-hero__inner">
-    <div class="mirea-bf-hero__meta"><span>{{ section.settings.edition | escape }}</span><span>{{ section.settings.date_line | escape }}</span></div>
-    <div class="mirea-bf-hero__grid">
-      <div class="mirea-bf-hero__copy">
-        <p class="mirea-bf-hero__eyebrow">{{ section.settings.eyebrow | escape }}</p>
-        <h1 class="mirea-bf-hero__title"><span>{{ section.settings.title_first | escape }}</span><span>{{ section.settings.title_second | escape }}</span></h1>
-        <p class="mirea-bf-hero__desc">{{ section.settings.description | escape }}</p>
-        <div class="mirea-bf-hero__buttons">
-          <a class="mirea-bf-hero__button mirea-bf-hero__button--main" href="{{ offers_url }}">{{ section.settings.primary_label | escape }} <span aria-hidden="true">→</span></a>
-          {% if section.settings.secondary_link != blank %}
-            <a class="mirea-bf-hero__button mirea-bf-hero__button--outline" href="{{ section.settings.secondary_link }}">{{ section.settings.secondary_label | escape }}</a>
-          {% endif %}
-        </div>
-        <p class="mirea-bf-hero__note">{{ section.settings.fineprint | escape }}</p>
-      </div>
-      <div class="mirea-bf-hero__media">
-        {% if hero_product != blank and hero_product.featured_image != blank %}
-          <a class="mirea-bf-hero__product" href="{{ hero_product.url }}" aria-label="{{ hero_product.title | escape }}">
-            <span class="mirea-bf-hero__product-label">{{ section.settings.product_label | escape }}</span>
-            <div class="mirea-bf-hero__image-wrap">{{ hero_product.featured_image | image_url: width: 1120 | image_tag: class: 'mirea-bf-hero__image', loading: 'eager', widths: '360,540,720,920,1120', sizes: '(max-width: 749px) 74vw, 40vw', alt: hero_product.title }}</div>
-            <div class="mirea-bf-hero__product-bottom">
-              <span class="mirea-bf-hero__product-name">{{ hero_product.title | escape }}</span>
-              <span class="mirea-bf-hero__prices">{% if hero_product.compare_at_price > hero_product.price %}<s>{{ hero_product.compare_at_price | money }}</s>{% endif %}<strong>{{ hero_product.price | money }}</strong></span>
+{%- comment -%} Mirea · Banner principal deslizable (01-12-2026). Una diapositiva por bloque. {%- endcomment -%}
+<section class="mbh" id="mbh-{{ section.id }}" style="--bf-bg:{{ section.settings.background }};--bf-ink:{{ section.settings.foreground }};--bf-accent:{{ section.settings.accent }};" aria-roledescription="carrusel" aria-label="{{ section.settings.aria_label | escape }}">
+  <div class="mbh__track" data-mbh-track>
+    {%- for block in section.blocks -%}
+      {%- assign s = block.settings -%}
+      <div class="mbh__slide" role="group" aria-roledescription="diapositiva" aria-label="{{ forloop.index }} / {{ forloop.length }}" {{ block.shopify_attributes }}>
+        <div class="mbh__inner">
+          <div class="mbh__meta"><span>{{ s.edition | escape }}</span><span>{{ s.date_line | escape }}</span></div>
+          <div class="mbh__grid">
+            <div class="mbh__copy">
+              {%- if s.eyebrow != blank -%}<p class="mbh__eyebrow">{{ s.eyebrow | escape }}</p>{%- endif -%}
+              {%- if forloop.first -%}<h1 class="mbh__title">{%- else -%}<h2 class="mbh__title">{%- endif -%}
+                <span>{{ s.title_first | escape }}</span><span>{{ s.title_second | escape }}</span>
+              {%- if forloop.first -%}</h1>{%- else -%}</h2>{%- endif -%}
+              {%- if s.description != blank -%}<p class="mbh__desc">{{ s.description | escape }}</p>{%- endif -%}
+              <div class="mbh__buttons">
+                {%- if s.primary_link != blank -%}<a class="mbh__btn mbh__btn--main" href="{{ s.primary_link }}">{{ s.primary_label | escape }} <span aria-hidden="true">→</span></a>{%- endif -%}
+                {%- if s.secondary_link != blank -%}<a class="mbh__btn mbh__btn--outline" href="{{ s.secondary_link }}">{{ s.secondary_label | escape }}</a>{%- endif -%}
+              </div>
+              {%- if s.fineprint != blank -%}<p class="mbh__note">{{ s.fineprint | escape }}</p>{%- endif -%}
             </div>
-          </a>
-        {% else %}
-          <a class="mirea-bf-hero__product" href="{{ offers_url }}">
-            <span class="mirea-bf-hero__product-label">{{ section.settings.product_label | escape }}</span>
-            <span class="mirea-bf-hero__fallback">M.</span>
-            <span class="mirea-bf-hero__product-bottom">{{ section.settings.primary_label | escape }} →</span>
-          </a>
-        {% endif %}
+            <div class="mbh__media">
+              {%- if s.image_url != blank -%}
+                <a class="mbh__phones" href="{{ s.primary_link | default: '#' }}">
+                  <span class="mbh__label">{{ s.media_label | escape }}</span>
+                  <span class="mbh__phones-row">
+                    <img src="{{ s.image_url }}" alt="{{ s.title_first | escape }} {{ s.title_second | escape }}" loading="lazy" width="314" height="680">
+                    {%- if s.image_url_2 != blank -%}<img src="{{ s.image_url_2 }}" alt="" loading="lazy" width="314" height="680">{%- endif -%}
+                  </span>
+                </a>
+              {%- elsif s.product != blank and s.product.featured_image != blank -%}
+                {%- assign p = s.product -%}{%- if forloop.first -%}{%- assign img_loading = 'eager' -%}{%- else -%}{%- assign img_loading = 'lazy' -%}{%- endif -%}
+                <a class="mbh__product" href="{{ p.url }}" aria-label="{{ p.title | escape }}">
+                  <span class="mbh__label">{{ s.media_label | escape }}</span>
+                  <span class="mbh__image-wrap">{{ p.featured_image | image_url: width: 720 | image_tag: class: 'mbh__image', loading: img_loading, widths: '300,450,600,720', sizes: '(max-width: 749px) 70vw, 30vw', alt: p.title }}</span>
+                  <span class="mbh__product-bottom">
+                    <span class="mbh__product-name">{{ p.title | escape }}</span>
+                    <span class="mbh__prices">{% if p.compare_at_price > p.price %}<s>{{ p.compare_at_price | money }}</s>{% endif %}<strong>{{ p.price | money }}</strong></span>
+                  </span>
+                </a>
+              {%- endif -%}
+            </div>
+          </div>
+        </div>
       </div>
-    </div>
-    <div class="mirea-bf-hero__base"><span>{{ section.settings.bottom_left | escape }}</span><span>{{ section.settings.bottom_right | escape }}</span></div>
+    {%- endfor -%}
   </div>
+  {%- if section.blocks.size > 1 -%}
+    <div class="mbh__nav">
+      <button type="button" class="mbh__arrow" data-mbh-prev aria-label="Anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M15 5 8 12l7 7"/></svg></button>
+      <div class="mbh__dots">{%- for block in section.blocks -%}<button type="button" class="mbh__dot" data-mbh-dot="{{ forloop.index0 }}" aria-label="Ir a la diapositiva {{ forloop.index }}"></button>{%- endfor -%}</div>
+      <button type="button" class="mbh__arrow" data-mbh-next aria-label="Siguiente"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+    </div>
+  {%- endif -%}
 </section>
 <style>
-#bf-hero-{{ section.id }}{background:var(--bf-bg);color:var(--bf-ink);isolation:isolate}
-#bf-hero-{{ section.id }} *{box-sizing:border-box}
-#bf-hero-{{ section.id }} .mirea-bf-hero__inner{max-width:1500px;margin:auto;padding:0 clamp(18px,4.5vw,70px)}
-#bf-hero-{{ section.id }} .mirea-bf-hero__meta,#bf-hero-{{ section.id }} .mirea-bf-hero__base{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:45px;font:700 10px/1.3 Helvetica,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase}
-#bf-hero-{{ section.id }} .mirea-bf-hero__meta{border-bottom:1px solid #595457}
-#bf-hero-{{ section.id }} .mirea-bf-hero__base{border-top:1px solid #595457;color:#e8dfe2}
-#bf-hero-{{ section.id }} .mirea-bf-hero__grid{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);gap:clamp(26px,4vw,72px);align-items:center;padding:clamp(42px,5.5vw,84px) 0}
-#bf-hero-{{ section.id }} .mirea-bf-hero__copy{min-width:0}
-#bf-hero-{{ section.id }} .mirea-bf-hero__eyebrow{color:var(--bf-accent);font:700 11px/1.3 Helvetica,Arial,sans-serif;letter-spacing:.19em;text-transform:uppercase;margin:0 0 24px}
-#bf-hero-{{ section.id }} .mirea-bf-hero__title{font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;font-weight:800;font-size:clamp(70px,9.7vw,158px);line-height:.85;letter-spacing:-.085em;text-transform:uppercase;margin:0 0 30px;color:var(--bf-ink)}
-#bf-hero-{{ section.id }} .mirea-bf-hero__title span{display:block}
-#bf-hero-{{ section.id }} .mirea-bf-hero__title span:last-child{color:var(--bf-accent)}
-#bf-hero-{{ section.id }} .mirea-bf-hero__desc{font-size:clamp(15px,1.4vw,18px);line-height:1.55;color:#ede5e9;max-width:460px;margin:0 0 26px}
-#bf-hero-{{ section.id }} .mirea-bf-hero__buttons{display:flex;gap:12px;flex-wrap:wrap}
-#bf-hero-{{ section.id }} .mirea-bf-hero__button{min-height:50px;display:inline-flex;gap:30px;align-items:center;justify-content:space-between;padding:15px 19px;font:700 12px/1.2 Helvetica,Arial,sans-serif;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;transition:transform .2s ease}
-#bf-hero-{{ section.id }} .mirea-bf-hero__button:hover{transform:translateY(-2px)}
-#bf-hero-{{ section.id }} .mirea-bf-hero__button--main{background:#fff;color:#181518}
-#bf-hero-{{ section.id }} .mirea-bf-hero__button--outline{border:1px solid #b0a7ab;color:#fff}
-#bf-hero-{{ section.id }} .mirea-bf-hero__button:focus-visible,#bf-hero-{{ section.id }} .mirea-bf-hero__product:focus-visible{outline:3px solid var(--bf-accent);outline-offset:4px}
-#bf-hero-{{ section.id }} .mirea-bf-hero__note{color:#d3c8ce;font-size:12px;line-height:1.5;margin:22px 0 0;max-width:440px}
-#bf-hero-{{ section.id }} .mirea-bf-hero__media{min-width:0}
-#bf-hero-{{ section.id }} .mirea-bf-hero__product{display:flex;flex-direction:column;position:relative;overflow:hidden;min-height:clamp(420px,42vw,550px);padding:clamp(18px,2.2vw,28px);background:#f5f1f2;color:#181518;text-decoration:none}
-#bf-hero-{{ section.id }} .mirea-bf-hero__product-label{align-self:flex-start;font:700 10px/1.4 Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;border-bottom:1px solid #999;padding-bottom:10px}
-#bf-hero-{{ section.id }} .mirea-bf-hero__image-wrap{min-height:250px;flex:1;display:flex;align-items:center;justify-content:center}
-#bf-hero-{{ section.id }} .mirea-bf-hero__image{max-width:100%;max-height:370px;width:auto;height:auto;object-fit:contain;filter:drop-shadow(0 18px 18px rgba(0,0,0,.12));transition:transform .28s ease}
-#bf-hero-{{ section.id }} .mirea-bf-hero__product:hover .mirea-bf-hero__image{transform:scale(1.04)}
-#bf-hero-{{ section.id }} .mirea-bf-hero__product-bottom{border-top:1px solid #ccc5c8;display:flex;justify-content:space-between;align-items:flex-end;gap:15px;padding-top:14px}
-#bf-hero-{{ section.id }} .mirea-bf-hero__product-name{font:700 12px/1.5 Helvetica,Arial,sans-serif;max-width:65%}
-#bf-hero-{{ section.id }} .mirea-bf-hero__prices{display:flex;flex-direction:column;align-items:flex-end;gap:3px;white-space:nowrap}
-#bf-hero-{{ section.id }} .mirea-bf-hero__prices s{color:#6a6366;font-size:12px}
-#bf-hero-{{ section.id }} .mirea-bf-hero__prices strong{font:800 21px/1 Helvetica,Arial,sans-serif}
-#bf-hero-{{ section.id }} .mirea-bf-hero__fallback{flex:1;display:grid;place-items:center;font:800 130px/1 Helvetica,Arial,sans-serif}
-@media(max-width:749px){#bf-hero-{{ section.id }} .mirea-bf-hero__inner{padding:0 15px}#bf-hero-{{ section.id }} .mirea-bf-hero__meta,#bf-hero-{{ section.id }} .mirea-bf-hero__base{font-size:9px;letter-spacing:.08em;min-height:40px}#bf-hero-{{ section.id }} .mirea-bf-hero__meta span:last-child,#bf-hero-{{ section.id }} .mirea-bf-hero__base span:last-child{text-align:right}#bf-hero-{{ section.id }} .mirea-bf-hero__grid{grid-template-columns:1fr;gap:25px;padding:42px 0 26px}#bf-hero-{{ section.id }} .mirea-bf-hero__title{font-size:clamp(60px,16.5vw,86px);margin-bottom:19px}#bf-hero-{{ section.id }} .mirea-bf-hero__eyebrow{font-size:10px;margin-bottom:14px}#bf-hero-{{ section.id }} .mirea-bf-hero__desc{font-size:15px;margin-bottom:22px}#bf-hero-{{ section.id }} .mirea-bf-hero__button{font-size:11px;min-height:48px;padding:13px 16px}#bf-hero-{{ section.id }} .mirea-bf-hero__product{min-height:355px;padding:17px}#bf-hero-{{ section.id }} .mirea-bf-hero__image-wrap{min-height:224px}#bf-hero-{{ section.id }} .mirea-bf-hero__image{max-height:285px}#bf-hero-{{ section.id }} .mirea-bf-hero__prices strong{font-size:19px}}
-@media(prefers-reduced-motion:reduce){#bf-hero-{{ section.id }} .mirea-bf-hero__button,#bf-hero-{{ section.id }} .mirea-bf-hero__image{transition:none}}
+#mbh-{{ section.id }}{position:relative;background:var(--bf-bg);color:var(--bf-ink);isolation:isolate}
+#mbh-{{ section.id }} *{box-sizing:border-box}
+#mbh-{{ section.id }} .mbh__track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none}
+#mbh-{{ section.id }} .mbh__track::-webkit-scrollbar{display:none}
+#mbh-{{ section.id }} .mbh__slide{flex:0 0 100%;scroll-snap-align:start}
+#mbh-{{ section.id }} .mbh__inner{max-width:1500px;margin:auto;padding:0 clamp(18px,4.5vw,70px)}
+#mbh-{{ section.id }} .mbh__meta{display:flex;justify-content:space-between;gap:20px;align-items:center;min-height:36px;border-bottom:1px solid #595457;font:700 10px/1.3 Helvetica,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase}
+#mbh-{{ section.id }} .mbh__grid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:clamp(24px,4vw,64px);align-items:center;padding:clamp(26px,3vw,46px) 0 clamp(54px,5vw,70px)}
+#mbh-{{ section.id }} .mbh__eyebrow{color:var(--bf-accent);font:700 11px/1.3 Helvetica,Arial,sans-serif;letter-spacing:.19em;text-transform:uppercase;margin:0 0 14px}
+#mbh-{{ section.id }} .mbh__title{font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;font-weight:700;font-size:clamp(40px,4.6vw,76px);line-height:.92;letter-spacing:-.055em;text-transform:uppercase;margin:0 0 18px;color:var(--bf-ink)}
+#mbh-{{ section.id }} .mbh__title span{display:block}
+#mbh-{{ section.id }} .mbh__title span:last-child{color:var(--bf-accent)}
+#mbh-{{ section.id }} .mbh__desc{font-size:15px;line-height:1.55;color:#ede5e9;max-width:440px;margin:0 0 20px}
+#mbh-{{ section.id }} .mbh__buttons{display:flex;gap:10px;flex-wrap:wrap}
+#mbh-{{ section.id }} .mbh__btn{min-height:44px;display:inline-flex;gap:22px;align-items:center;justify-content:space-between;padding:12px 16px;font:700 11px/1.2 Helvetica,Arial,sans-serif;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;transition:transform .2s ease}
+#mbh-{{ section.id }} .mbh__btn:hover{transform:translateY(-2px)}
+#mbh-{{ section.id }} .mbh__btn--main{background:#fff;color:#181518}
+#mbh-{{ section.id }} .mbh__btn--outline{border:1px solid #b0a7ab;color:#fff}
+#mbh-{{ section.id }} a:focus-visible,#mbh-{{ section.id }} button:focus-visible{outline:3px solid var(--bf-accent);outline-offset:4px}
+#mbh-{{ section.id }} .mbh__note{color:#d3c8ce;font-size:12px;line-height:1.5;margin:14px 0 0;max-width:440px}
+#mbh-{{ section.id }} .mbh__media{min-width:0}
+#mbh-{{ section.id }} .mbh__product,#mbh-{{ section.id }} .mbh__phones{display:flex;flex-direction:column;min-height:clamp(290px,25vw,370px);padding:clamp(14px,1.6vw,22px);background:#f5f1f2;color:#181518;text-decoration:none}
+#mbh-{{ section.id }} .mbh__label{align-self:flex-start;font:700 10px/1.4 Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;border-bottom:1px solid #999;padding-bottom:8px}
+#mbh-{{ section.id }} .mbh__image-wrap{flex:1;min-height:170px;display:flex;align-items:center;justify-content:center}
+#mbh-{{ section.id }} .mbh__image{max-width:100%;max-height:230px;width:auto;height:auto;object-fit:contain;filter:drop-shadow(0 14px 14px rgba(0,0,0,.12));transition:transform .28s ease}
+#mbh-{{ section.id }} .mbh__product:hover .mbh__image{transform:scale(1.04)}
+#mbh-{{ section.id }} .mbh__phones-row{flex:1;display:flex;align-items:center;justify-content:center;gap:12px;padding-top:12px}
+#mbh-{{ section.id }} .mbh__phones-row img{height:clamp(200px,20vw,290px);width:auto;border-radius:18px;box-shadow:0 12px 26px rgba(0,0,0,.16)}
+#mbh-{{ section.id }} .mbh__product-bottom{border-top:1px solid #ccc5c8;display:flex;justify-content:space-between;align-items:flex-end;gap:15px;padding-top:12px}
+#mbh-{{ section.id }} .mbh__product-name{font:700 12px/1.5 Helvetica,Arial,sans-serif;max-width:65%}
+#mbh-{{ section.id }} .mbh__prices{display:flex;flex-direction:column;align-items:flex-end;gap:3px;white-space:nowrap}
+#mbh-{{ section.id }} .mbh__prices s{color:#8a8285;font-size:12px}
+#mbh-{{ section.id }} .mbh__prices strong{font:700 18px/1 Helvetica,Arial,sans-serif}
+#mbh-{{ section.id }} .mbh__prices:has(s) strong{color:#C8102E}
+#mbh-{{ section.id }} .mbh__nav{position:absolute;left:0;right:0;bottom:14px;display:flex;justify-content:center;align-items:center;gap:14px}
+#mbh-{{ section.id }} .mbh__arrow{width:34px;height:34px;display:grid;place-items:center;background:transparent;border:1px solid #595457;color:#fff;cursor:pointer}
+#mbh-{{ section.id }} .mbh__arrow svg{width:14px;height:14px}
+#mbh-{{ section.id }} .mbh__dots{display:flex;gap:8px}
+#mbh-{{ section.id }} .mbh__dot{width:24px;height:3px;padding:0;border:0;background:#595457;cursor:pointer}
+#mbh-{{ section.id }} .mbh__dot[aria-current="true"]{background:var(--bf-accent)}
+@media(max-width:749px){
+  #mbh-{{ section.id }} .mbh__inner{padding:0 15px}
+  #mbh-{{ section.id }} .mbh__meta{font-size:9px;letter-spacing:.08em}
+  #mbh-{{ section.id }} .mbh__grid{grid-template-columns:1fr;gap:20px;padding:24px 0 62px}
+  #mbh-{{ section.id }} .mbh__title{font-size:clamp(38px,11vw,54px);margin-bottom:14px}
+  #mbh-{{ section.id }} .mbh__product,#mbh-{{ section.id }} .mbh__phones{min-height:260px;padding:14px}
+  #mbh-{{ section.id }} .mbh__image-wrap{min-height:150px}
+  #mbh-{{ section.id }} .mbh__image{max-height:190px}
+  #mbh-{{ section.id }} .mbh__phones-row img{height:200px}
+  #mbh-{{ section.id }} .mbh__arrow{display:none}
+}
+@media(prefers-reduced-motion:reduce){#mbh-{{ section.id }} .mbh__track{scroll-behavior:auto}#mbh-{{ section.id }} .mbh__btn,#mbh-{{ section.id }} .mbh__image{transition:none}}
 </style>
+<script>
+(function(){
+  var root=document.getElementById('mbh-{{ section.id }}');if(!root)return;
+  var track=root.querySelector('[data-mbh-track]');var dots=root.querySelectorAll('[data-mbh-dot]');
+  var n=dots.length;if(n<2)return;
+  var delay={{ section.settings.intervalo | times: 1000 }};var timer=null;
+  var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function idx(){return Math.round(track.scrollLeft/Math.max(track.clientWidth,1));}
+  function go(i){i=(i+n)%n;track.scrollTo({left:i*track.clientWidth,behavior:reduce?'auto':'smooth'});}
+  function mark(){var c=idx();dots.forEach(function(d,i){d.setAttribute('aria-current',i===c?'true':'false');});}
+  function play(){if(reduce||delay<=0)return;stop();timer=setInterval(function(){go(idx()+1);},delay);}
+  function stop(){if(timer){clearInterval(timer);timer=null;}}
+  root.querySelector('[data-mbh-prev]').addEventListener('click',function(){go(idx()-1);play();});
+  root.querySelector('[data-mbh-next]').addEventListener('click',function(){go(idx()+1);play();});
+  dots.forEach(function(d,i){d.addEventListener('click',function(){go(i);play();});});
+  track.addEventListener('scroll',function(){window.requestAnimationFrame(mark);},{passive:true});
+  root.addEventListener('mouseenter',stop);root.addEventListener('mouseleave',play);
+  root.addEventListener('focusin',stop);root.addEventListener('touchstart',stop,{passive:true});
+  mark();play();
+})();
+</script>
 {% schema %}
 {
  "name":"Mirea · Banner principal",
  "settings":[
- {"type":"text","id":"edition","label":"Identificación superior","default":"OFERTAS MIREA / MIREA SKIN"},
- {"type":"text","id":"date_line","label":"Texto superior derecho","default":"PRECIOS REBAJADOS"},
- {"type":"text","id":"eyebrow","label":"Texto antes del título","default":"SKINCARE COREANO · CABELLO · PERFUMERÍA"},
- {"type":"text","id":"title_first","label":"Título línea 1","default":"OFERTAS"},
- {"type":"text","id":"title_second","label":"Título línea 2","default":"MIREA."},
- {"type":"textarea","id":"description","label":"Descripción","default":"Skincare coreano, cuidado capilar y perfumería con precio rebajado."},
- {"type":"collection","id":"offers_collection","label":"Colección del botón principal"},
- {"type":"product","id":"hero_product","label":"Producto protagonista"},
- {"type":"text","id":"product_label","label":"Etiqueta del producto","default":"MIREA · EN OFERTA"},
- {"type":"text","id":"primary_label","label":"Botón principal","default":"VER OFERTAS"},
- {"type":"text","id":"secondary_label","label":"Botón secundario","default":"VER NOVEDADES"},
- {"type":"url","id":"secondary_link","label":"Enlace secundario"},
- {"type":"text","id":"fineprint","label":"Nota de transparencia","default":"Ofertas en artículos seleccionados. Comprueba precio, origen y stock en cada ficha."},
- {"type":"text","id":"bottom_left","label":"Texto inferior izquierdo","default":"SKINCARE / HAIRCARE / BEAUTY"},
- {"type":"text","id":"bottom_right","label":"Texto inferior derecho","default":"MIREA SKIN · 2026"},
- {"type":"color","id":"background","label":"Fondo","default":"#151315"},
- {"type":"color","id":"foreground","label":"Texto","default":"#FFFFFF"},
- {"type":"color","id":"accent","label":"Acento rosa","default":"#E3BDC7"}
+  {"type":"text","id":"aria_label","label":"Nombre del carrusel (accesibilidad)","default":"Destacados Mirea"},
+  {"type":"range","id":"intervalo","label":"Segundos por diapositiva (0 = sin avance automático)","min":0,"max":12,"step":1,"default":6},
+  {"type":"color","id":"background","label":"Fondo","default":"#151315"},
+  {"type":"color","id":"foreground","label":"Texto","default":"#FFFFFF"},
+  {"type":"color","id":"accent","label":"Acento rosa","default":"#E3BDC7"}
+ ],
+ "blocks":[
+  {"type":"slide","name":"Diapositiva","settings":[
+   {"type":"text","id":"edition","label":"Texto superior izquierdo","default":"MIREA SKIN"},
+   {"type":"text","id":"date_line","label":"Texto superior derecho"},
+   {"type":"text","id":"eyebrow","label":"Texto antes del título"},
+   {"type":"text","id":"title_first","label":"Título línea 1","default":"OFERTAS"},
+   {"type":"text","id":"title_second","label":"Título línea 2 (rosa)","default":"MIREA."},
+   {"type":"textarea","id":"description","label":"Descripción"},
+   {"type":"text","id":"primary_label","label":"Botón principal","default":"VER OFERTAS"},
+   {"type":"url","id":"primary_link","label":"Enlace principal"},
+   {"type":"text","id":"secondary_label","label":"Botón secundario"},
+   {"type":"url","id":"secondary_link","label":"Enlace secundario"},
+   {"type":"text","id":"fineprint","label":"Nota pequeña"},
+   {"type":"text","id":"media_label","label":"Etiqueta de la tarjeta","default":"MIREA · EN OFERTA"},
+   {"type":"product","id":"product","label":"Producto de la tarjeta"},
+   {"type":"text","id":"image_url","label":"URL de captura 1 (para la app; sustituye al producto)"},
+   {"type":"text","id":"image_url_2","label":"URL de captura 2 (opcional)"}
+  ]}
  ],
  "presets":[{"name":"Mirea · Banner principal"}]
 }
