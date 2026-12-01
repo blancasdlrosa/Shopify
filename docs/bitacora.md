@@ -3,6 +3,53 @@
 Entradas nuevas arriba. Formato: fecha · agente · qué pasó.
 
 ---
+## 2026-12-01 · Claude · aduanas: 745 € parados o devueltos, y la causa exacta
+
+Detalle en `aduanas-estado-real-2026-12-01.md`. Correos a clientas en
+`correos/aduana-2026-12-01-clientas.md`.
+
+Comprobados uno a uno los seguimientos en el localizador de Correos. **No era un
+riesgo futuro: dos paquetes ya se han perdido.** De seis paquetes DDU de Corea
+rastreables, **dos devueltos** (#1013 Parla 216,90 €, cancelado el 30-11; #1012
+Madrid 133,80 €, salió de vuelta el 23-11) y **cuatro bloqueados** (#1018 15 días,
+#1019 8 días, #1020 6 días, #1014 20 días). **745,07 € en total, el 36 % de lo que
+entró.** Ninguno de los seis pasó sin que se le pidiera un trámite a la clienta.
+
+**La causa no es Korealy.** Confirmaron por escrito el 18-11 que sí declaran los PID.
+El problema es el régimen DDU: el trámite recae en la clienta, ella no lo entiende o
+no lo hace, y a los 18-20 días la aduana cancela la importación.
+
+**La solución está en el mismo correo de Korealy y no se había usado:** *"if you can
+provide a valid IOSS number, you may select a shipping service labeled 'IOSS
+Required'"*. Con IOSS el paquete no se para. **Tiene que ser el IOSS de ella, no el de
+Korealy** — esa era la pregunta abierta. Y eso cambia la cuenta del alta de autónoma:
+no son 80 €/mes, son 80 €/mes que desbloquean 745 € y evitan la repetición.
+
+**Pero el IOSS solo cubre hasta 150 € de mercancía.** Por encima no sirve ni
+teniéndolo, y ahí están los pedidos grandes: #1028 (239,47 €), #1013 (216,90 €),
+#1022 (171 €), #1010 (176,84 €). Para esos: DDP, partir en envíos de menos de 150 €,
+o comprar en Europa.
+
+**Urgente, pedido #1028**: entró hoy, 263,95 € a Chequia, **el más grande de la
+historia de la tienda, todavía sin enviar**. Mercancía 239,47 €, por encima del
+umbral del IOSS, y **con 0,00 € de IVA cobrado**. No debe salir DDU. Se puede partir
+en 138,64 € + 127,43 €.
+
+**Urgente y no es de aduanas, pedido #1023**: pagado el 19-11, **12 días sin enviar y
+sin seguimiento**. Hay que enviarlo o devolver el dinero.
+
+Hecho: ocho pedidos etiquetados y anotados en Shopify con el estado real (notas sobre
+campos vacíos, nada sobrescrito); cinco correos a clientas y uno a Korealy en
+borrador, sin enviar. El del #1013 se deja a propósito sin escribir hasta que Korealy
+confirme si existe el segundo envío del 24-11: ofrecerle una devolución antes de
+saberlo sería perder el pedido dos veces.
+
+Nota para quien siga: **la tienda ya tiene ruta europea funcionando.** El Versace del
+#1019 salió de Perfumerías Padilla por Shopify Collective y llegó por GLS en seis
+días sin aduana; el #1026 se envió desde España por Correos Express. Cada producto
+que se pueda traer por ahí es un paquete que no se queda en la aduana.
+
+---
 ## 2026-12-01 · Claude · desglose de ganancias: ~900 € de 26 pedidos
 
 Detalle en `desglose-ganancias-2026-12-01.md`.
