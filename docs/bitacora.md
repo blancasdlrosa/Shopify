@@ -3,6 +3,36 @@
 Entradas nuevas arriba. Formato: fecha · agente · qué pasó.
 
 ---
+## 2026-12-01 · Claude · desglose de ganancias: ~900 € de 26 pedidos
+
+Detalle en `desglose-ganancias-2026-12-01.md`.
+
+Dos meses después de la primera cuenta, el negocio ha cambiado de escala: del #1004
+al #1029, **2.324,04 € facturados**, 273,06 € reembolsados, **2.050,98 € entrados**.
+Menos 76,48 € de comisiones, 755,20 € netos a Korealy y 119,97 € a YSSKINCARE
+quedan **1.099,33 €**; descontando los 197,14 € de IVA cobrado que no es suyo,
+**unos 902 €**. En octubre eran 33 €.
+
+Es un **techo, no una cifra cerrada**: faltan dos facturas de proveedor sin importe
+visible (Koreabe `KOREAB-14542` del 26-11 y Stylevana `#BWSVESB2000233465`), y
+cualquier pago con tarjeta no deja recibo en el correo. Para cerrarlo hace falta el
+CSV de actividad de PayPal.
+
+**La fuga grande no es el margen, es el proveedor.** De 1.247 $ pagados a Korealy,
+**423 $ volvieron** en seis reembolsos por roturas de stock. Más el #1004 perdido
+entero (pagado 80 $, reembolsado 86,33 € a la clienta aunque en octubre constaba
+enviado y con seguimiento entregado) y Chipre y Malta reembolsados sin enviar.
+Cerca de 500 € entre devoluciones de proveedor y reembolsos a clientas.
+
+**Siete pedidos de noviembre con aduana DDU pendiente de caer** (#1013, #1022,
+#1010, #1018, #1012, #1020, #1019): entre 200 y 300 € si decide asumirlos para no
+perder a las clientas. La página de Envíos, actualizada el 17-11, sí avisa de que
+esos cargos son del destinatario, así que no está obligada.
+
+Nota para quien siga: ya hay costes cargados en varios variantes (`unitCost`), y
+el IVA se cobra en trece pedidos. Dos cosas que en septiembre no existían.
+
+---
 ## 2026-10-04 · Claude · la cuenta real: 33,15 € de 310 € facturados
 
 Detalle en `cuenta-real-pedidos-2026-10-04.md`. Primera cuenta de la tienda con datos
