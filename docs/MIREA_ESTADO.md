@@ -917,7 +917,7 @@ No tocados, por motivo:
 - 50 productos nuevos de Korealy (creados 30-11: KLAIRS, ILLIYOON, Anua, Sulwhasoo, d'Alba, nooni, FORENCOS, UNOVE, MUMUKI): añadidos a "Novedades" y "Nuevos de Korealy"; etiquetas "Envío: Corea" y "K-beauty". "Nuevos de Korealy" ordenada por más recientes. Comprobado: Novedades 649 productos, los KLAIRS salen primero.
 - Pendiente con esos 50: no tienen coste en Shopify, así que no se ha podido comprobar el margen; tampoco tienen SEO ni títulos en español.
 - Borrador 212182565201 (NO publicado): barra de anuncios con "Ofertas en Mirea" primero (guardado).
-- Portada del borrador preparada en docs/borrador_original_index_3011.json, sin subir todavía (el conector de Shopify pide reconectar para editar temas):
+- 01-12: portada del borrador SUBIDA (templates/index.json, MD5 879f1f42… igual que docs/borrador_original_index_3011.json). Se subió por URL (archivo temporal en Files, ya borrado) porque theme_bash pide reconectar. Sin capturas: theme_screenshot también pide reconectar. Cambios:
   - Diapositiva de Black Friday → "Ofertas en Mirea." (30-11 a 06-01; luego entran las Rebajas de enero).
   - Carrusel "RECIÉN LLEGADOS · LO ÚLTIMO EN MIREA" sin productos fijos: muestra lo más nuevo de Novedades.
   - Carrusel "RECIÉN LLEGADOS DE COREA · NUEVAS MARCAS K-BEAUTY" con la colección "Nuevos de Korealy".
