@@ -1,0 +1,1484 @@
+{
+  "sections": {
+    "mirea_portada_tienda": {
+      "type": "mirea-portada-tienda",
+      "blocks": {
+        "promo_halloween": {
+          "type": "promo",
+          "settings": {
+            "imagen": "shopify://shop_images/ChatGPT_Image_20_sept_2026_15_15_32.png",
+            "antetitulo": "Halloween · Ofertas",
+            "titulo": "Ofertas de Halloween.",
+            "texto": "Productos con precio reducido para tu rutina de noche, hasta el 31 de octubre.",
+            "boton": "Ver ofertas",
+            "enlace": "/collections/ofertas",
+            "fondo": "#1f1a1d",
+            "color_texto": "#f7f0ea",
+            "tema": "halloween",
+            "inicio": "2026-10-20",
+            "fin": "2026-11-02",
+            "siempre": false
+          }
+        },
+        "promo_black_friday": {
+          "type": "promo",
+          "settings": {
+            "imagen": "shopify://shop_images/Mirea_Minimal_Editorial.png",
+            "antetitulo": "Ofertas · Mirea Skin",
+            "titulo": "Ofertas en Mirea.",
+            "texto": "Skincare coreano, cabello y perfumería con precio rebajado, mientras haya stock.",
+            "boton": "Ver ofertas",
+            "enlace": "/collections/ofertas",
+            "fondo": "#f3e7e3",
+            "color_texto": "#352b30",
+            "tema": "ninguno",
+            "inicio": "2026-11-30",
+            "fin": "2027-01-06",
+            "siempre": false
+          }
+        },
+        "promo_navidad": {
+          "type": "promo",
+          "settings": {
+            "imagen": "shopify://shop_images/mirea-medicube-pink-hero.png",
+            "antetitulo": "Navidad · Regalos K-beauty",
+            "titulo": "Regalos que se usan de verdad.",
+            "texto": "Ideas por presupuesto. Lo que viene de Corea tarda 2–4 semanas: mejor pedirlo con tiempo.",
+            "boton": "Ver ideas de regalo",
+            "enlace": "/blogs/consejos/regalos-navidad-k-beauty-por-presupuesto",
+            "fondo": "#4a1f2b",
+            "color_texto": "#f7efe6",
+            "tema": "navidad",
+            "inicio": "2026-12-01",
+            "fin": "2026-12-24",
+            "siempre": false
+          }
+        },
+        "promo_rebajas": {
+          "type": "promo",
+          "settings": {
+            "imagen": "shopify://shop_images/mirea-portada-editorial-4k.png",
+            "antetitulo": "Rebajas de enero",
+            "titulo": "Rebajas en Mirea.",
+            "texto": "K-beauty y perfumería con precio reducido, mientras haya stock.",
+            "boton": "Ver rebajas",
+            "enlace": "/collections/ofertas",
+            "fondo": "#f3e7e3",
+            "color_texto": "#352b30",
+            "tema": "rebajas",
+            "inicio": "2027-01-07",
+            "fin": "2027-02-28",
+            "siempre": false
+          }
+        },
+        "promo_marca_anua": {
+          "type": "promo",
+          "settings": {
+            "imagen": "shopify://shop_images/0014-3384973250943254996.jpg",
+            "antetitulo": "Marca · Anua",
+            "titulo": "Anua · Heartleaf para pieles sensibles.",
+            "texto": "Su tónico Heartleaf 77% y la línea de heartleaf, originales de Corea.",
+            "boton": "Ver Anua",
+            "enlace": "/collections/anua",
+            "fondo": "#eef1ea",
+            "color_texto": "#352b30",
+            "tema": "ninguno",
+            "inicio": "",
+            "fin": "",
+            "siempre": true
+          }
+        },
+        "promo_marca_medicube": {
+          "type": "promo",
+          "settings": {
+            "imagen": "shopify://shop_images/0020-3384973250943254996.jpg",
+            "antetitulo": "Marca · medicube",
+            "titulo": "medicube · la marca viral de Corea.",
+            "texto": "PDRN Pink, Zero Pore y otros favoritos de la marca.",
+            "boton": "Ver medicube",
+            "enlace": "/collections/medicube",
+            "fondo": "#f8eaee",
+            "color_texto": "#352b30",
+            "tema": "ninguno",
+            "inicio": "",
+            "fin": "",
+            "siempre": true
+          }
+        },
+        "promo_marca_boj": {
+          "type": "promo",
+          "settings": {
+            "imagen": "shopify://shop_images/0018-3384973250943254996.jpg",
+            "antetitulo": "Marca · Beauty of Joseon",
+            "titulo": "Beauty of Joseon · tradición coreana, fórmulas actuales.",
+            "texto": "Glow Serum, Relief Sun y más, con arroz, ginseng o propóleo.",
+            "boton": "Ver Beauty of Joseon",
+            "enlace": "/collections/beauty-of-joseon",
+            "fondo": "#f5eee4",
+            "color_texto": "#352b30",
+            "tema": "ninguno",
+            "inicio": "",
+            "fin": "",
+            "siempre": true
+          }
+        },
+        "promo_marca_skin1004": {
+          "type": "promo",
+          "settings": {
+            "imagen": "shopify://shop_images/0016-3384973250943254996.jpg",
+            "antetitulo": "Marca · SKIN1004",
+            "titulo": "SKIN1004 · centella de Madagascar.",
+            "texto": "La Centella Ampoule y toda su línea con centella asiática.",
+            "boton": "Ver SKIN1004",
+            "enlace": "/collections/skin1004",
+            "fondo": "#edf1ec",
+            "color_texto": "#352b30",
+            "tema": "ninguno",
+            "inicio": "",
+            "fin": "",
+            "siempre": true
+          }
+        },
+        "promo_envio_gratis": {
+          "type": "promo",
+          "settings": {
+            "imagen": "shopify://shop_images/ChatGPT_Image_20_sept_2026_15_00_31.png",
+            "antetitulo": "Envío gratis",
+            "titulo": "Envío gratis en España desde 69 €.",
+            "texto": "En tarifas elegibles. Pago seguro y seguimiento de tu pedido.",
+            "boton": "Ver envíos",
+            "enlace": "/pages/envios-y-devoluciones",
+            "fondo": "#fcf7f3",
+            "color_texto": "#352b30",
+            "tema": "ninguno",
+            "inicio": "",
+            "fin": "",
+            "siempre": true
+          }
+        },
+        "promo_corea": {
+          "type": "promo",
+          "settings": {
+            "imagen": "shopify://shop_images/Imagen_de_ChatGPT_28_sept_2026_12_53_18.png",
+            "antetitulo": "🇰🇷 Desde Corea",
+            "titulo": "K-beauty original de Corea.",
+            "texto": "Las marcas que buscas, directas de Corea del Sur. Entrega estimada: 2–4 semanas.",
+            "boton": "Productos coreanos",
+            "enlace": "/collections/desde-corea",
+            "fondo": "#352b30",
+            "color_texto": "#fcf7f3",
+            "tema": "ninguno",
+            "inicio": "",
+            "fin": "",
+            "siempre": true
+          }
+        },
+        "promo_espana": {
+          "type": "promo",
+          "settings": {
+            "imagen": "shopify://shop_images/mirea-cat-maquillaje.jpg",
+            "antetitulo": "🇪🇸 Desde España",
+            "titulo": "Envío rápido desde España.",
+            "texto": "Perfumería y cosmética que te llega en pocos días.",
+            "boton": "Comprar desde España",
+            "enlace": "/collections/desde-espana",
+            "fondo": "#efe4df",
+            "color_texto": "#352b30",
+            "tema": "ninguno",
+            "inicio": "",
+            "fin": "",
+            "siempre": true
+          }
+        },
+        "ik": {
+          "type": "acceso",
+          "settings": {
+            "texto": "Coreanos",
+            "coleccion": "desde-corea",
+            "producto": "beauty-of-joseon-relief-sun-aqua-fresh-rice-b5-spf50-pa-50ml",
+            "enlace": ""
+          }
+        },
+        "ie": {
+          "type": "acceso",
+          "settings": {
+            "texto": "Desde España",
+            "coleccion": "desde-espana",
+            "producto": "genifique",
+            "enlace": ""
+          }
+        },
+        "i1": {
+          "type": "acceso",
+          "settings": {
+            "texto": "Más vendidos",
+            "coleccion": "virales-en-tiktok",
+            "producto": "laneige-neo-cushion-the-glow-spf50-pa-15g-7colors",
+            "enlace": "/collections/all?sort_by=best-selling"
+          }
+        },
+        "i2": {
+          "type": "acceso",
+          "settings": {
+            "texto": "Novedades",
+            "coleccion": "novedades",
+            "producto": "medicube-red-erasing-cream-2-0-50ml",
+            "enlace": ""
+          }
+        },
+        "i3": {
+          "type": "acceso",
+          "settings": {
+            "texto": "Ofertas",
+            "coleccion": "ofertas",
+            "producto": "",
+            "enlace": ""
+          }
+        },
+        "i4": {
+          "type": "acceso",
+          "settings": {
+            "texto": "Virales",
+            "coleccion": "virales-en-tiktok",
+            "producto": "cosrx-advanced-snail-96-mucin-power-essence-100ml-1",
+            "enlace": ""
+          }
+        },
+        "i5": {
+          "type": "acceso",
+          "settings": {
+            "texto": "Protector solar",
+            "coleccion": "proteccion-solar",
+            "producto": "",
+            "enlace": ""
+          }
+        },
+        "i6": {
+          "type": "acceso",
+          "settings": {
+            "texto": "Sérums",
+            "coleccion": "serums-y-ampollas",
+            "producto": "skin1004-madagascar-centella-ampoule-100ml",
+            "enlace": ""
+          }
+        },
+        "i7": {
+          "type": "acceso",
+          "settings": {
+            "texto": "Maquillaje",
+            "coleccion": "maquillaje",
+            "producto": "",
+            "enlace": ""
+          }
+        },
+        "i8": {
+          "type": "acceso",
+          "settings": {
+            "texto": "Cabello",
+            "coleccion": "cabello",
+            "producto": "",
+            "enlace": ""
+          }
+        },
+        "i9": {
+          "type": "acceso",
+          "settings": {
+            "texto": "Perfumes",
+            "coleccion": "desde-espana-perfumes",
+            "producto": "good-girl",
+            "enlace": ""
+          }
+        },
+        "i10": {
+          "type": "acceso",
+          "settings": {
+            "texto": "Perfumes árabes",
+            "coleccion": "perfumes-arabes",
+            "producto": "",
+            "enlace": ""
+          }
+        },
+        "i11": {
+          "type": "acceso",
+          "settings": {
+            "texto": "Aparatos",
+            "coleccion": "aparatos-de-belleza",
+            "producto": "medicube-age-r-booster-pro-x2-2colors-it-can-only-be-shipped-via-express-service",
+            "enlace": ""
+          }
+        },
+        "is": {
+          "type": "acceso",
+          "settings": {
+            "texto": "Suplementos",
+            "coleccion": "salud",
+            "producto": "mims-beauty",
+            "enlace": ""
+          }
+        },
+        "i12": {
+          "type": "acceso",
+          "settings": {
+            "texto": "Sets de regalo",
+            "coleccion": "desde-espana-sets",
+            "producto": "cofre-rutina-diaria-hydra-zen-lancome",
+            "enlace": ""
+          }
+        },
+        "i13": {
+          "type": "acceso",
+          "settings": {
+            "texto": "Hombre",
+            "coleccion": "hombre",
+            "producto": "",
+            "enlace": ""
+          }
+        },
+        "ib": {
+          "type": "acceso",
+          "settings": {
+            "texto": "Bebé",
+            "coleccion": "bebe",
+            "producto": "",
+            "enlace": ""
+          }
+        },
+        "promo_novedades": {
+          "type": "promo",
+          "settings": {
+            "imagen": "shopify://shop_images/product_images_1792482344.product-image-1_80564753-730e-4722-8d09-15ef5fc52e1f.jpg",
+            "antetitulo": "Novedades · Recién llegado",
+            "titulo": "Lo nuevo de Corea ya está aquí.",
+            "texto": "KLAIRS y más marcas coreanas recién llegadas a Mirea.",
+            "boton": "Ver novedades",
+            "enlace": "/collections/novedades",
+            "fondo": "#f6efe9",
+            "color_texto": "#352b30",
+            "tema": "ninguno",
+            "inicio": "",
+            "fin": "",
+            "siempre": true
+          }
+        }
+      },
+      "block_order": [
+        "promo_halloween",
+        "promo_black_friday",
+        "promo_navidad",
+        "promo_rebajas",
+        "promo_novedades",
+        "promo_marca_anua",
+        "promo_marca_medicube",
+        "promo_marca_boj",
+        "promo_marca_skin1004",
+        "promo_envio_gratis",
+        "promo_corea",
+        "promo_espana",
+        "ik",
+        "ie",
+        "i1",
+        "i2",
+        "i3",
+        "i4",
+        "i5",
+        "i6",
+        "i7",
+        "i8",
+        "i9",
+        "i10",
+        "i11",
+        "is",
+        "i12",
+        "i13",
+        "ib"
+      ],
+      "settings": {
+        "confianza_1": "🇪🇸 Envío rápido desde España",
+        "confianza_2": "🇰🇷 K-beauty original de Corea",
+        "confianza_3": "Envío gratis en España desde 69 €",
+        "confianza_4": "Pago seguro",
+        "antetitulo": "SKINCARE COREANO · PELUQUERÍA · PERFUMERÍA",
+        "titulo": "TU UNIVERSO DE BELLEZA.",
+        "boton_1": "🇰🇷 Productos coreanos",
+        "enlace_1": "/collections/desde-corea",
+        "boton_2": "🇪🇸 Envío rápido desde España",
+        "enlace_2": "/collections/desde-espana",
+        "mostrar_buscador": true,
+        "buscador": "Busca productos, marcas o ingredientes…",
+        "intervalo": 5,
+        "corea_producto": "ahc-renew-pdrn-ampoule-30ml",
+        "espana_producto": "evoderm-set-facial-3-en-1-gel-limpiador-tonico-serum-niacinamida-retinol",
+        "estilo_minimal": true,
+        "mostrar_mirea_app": true,
+        "mirea_app_titulo": "TU VIDA.",
+        "mirea_app_subtitulo": "A TU RITMO.",
+        "mirea_app_texto": "Tu agenda, tus hábitos, tus rutinas de belleza y tu bienestar. Todo en una sola app, diseñada para acompañarte cada día.",
+        "mirea_app_descarga": "https://apps.apple.com/es/app/mirea-autocuidado-y-agenda/id6833506451",
+        "mirea_app_info": "/pages/mirea-skin-app",
+        "mirea_app_captura": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8b/b3/f4/8bb3f429-3e47-3b57-748f-c840131399f6/01-hoy.png/314x680bb.webp",
+        "mirea_app_captura_2": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f2/c0/e4/f2c0e495-b650-bf1e-56c0-c369fe5e6bf5/08-rutina.png/600x1300bb.webp",
+        "solo_black_app": true
+      },
+      "disabled": true
+    },
+    "mirea_tienda_corea": {
+      "type": "mirea-origen-tienda",
+      "blocks": {
+        "s1": {
+          "type": "seccion",
+          "settings": {
+            "coleccion": "piel",
+            "titulo": "Piel",
+            "enlace": ""
+          }
+        },
+        "s2": {
+          "type": "seccion",
+          "settings": {
+            "coleccion": "proteccion-solar",
+            "titulo": "Protección solar",
+            "enlace": ""
+          }
+        },
+        "s3": {
+          "type": "seccion",
+          "settings": {
+            "coleccion": "maquillaje",
+            "titulo": "Maquillaje",
+            "enlace": ""
+          }
+        },
+        "s4": {
+          "type": "seccion",
+          "settings": {
+            "coleccion": "cabello",
+            "titulo": "Cabello",
+            "enlace": ""
+          }
+        },
+        "s5": {
+          "type": "seccion",
+          "settings": {
+            "coleccion": "cuidado-corporal",
+            "titulo": "Cuerpo",
+            "enlace": ""
+          }
+        },
+        "s6": {
+          "type": "seccion",
+          "settings": {
+            "coleccion": "dispositivos-faciales",
+            "titulo": "Aparatos",
+            "enlace": ""
+          }
+        },
+        "s7": {
+          "type": "seccion",
+          "settings": {
+            "coleccion": "salud",
+            "titulo": "Suplementos",
+            "enlace": ""
+          }
+        },
+        "s8": {
+          "type": "seccion",
+          "settings": {
+            "coleccion": "hombre",
+            "titulo": "Hombre",
+            "enlace": ""
+          }
+        }
+      },
+      "block_order": [
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5",
+        "s6",
+        "s7",
+        "s8"
+      ],
+      "settings": {
+        "antetitulo": "🇰🇷 Desde Corea",
+        "titulo": "K-beauty original de Corea.",
+        "texto": "Skincare coreano, marcas icónicas y productos seleccionados para tu rutina.",
+        "sello": "🇰🇷 Envío directo desde Corea",
+        "enlace": "/collections/desde-corea",
+        "texto_enlace": "Ver todo desde Corea",
+        "etiqueta": "Envío: Corea",
+        "excluir": "",
+        "cuantos": 10,
+        "fondo": "#ffffff",
+        "acento": "#8f5d6c",
+        "espacio_arriba": 30,
+        "espacio_abajo": 25
+      }
+    },
+    "mirea_tienda_espana": {
+      "type": "mirea-origen-tienda",
+      "blocks": {
+        "s1": {
+          "type": "seccion",
+          "settings": {
+            "coleccion": "desde-espana-perfumes",
+            "titulo": "Perfumes",
+            "enlace": ""
+          }
+        },
+        "s2": {
+          "type": "seccion",
+          "settings": {
+            "coleccion": "desde-espana-piel",
+            "titulo": "Piel",
+            "enlace": ""
+          }
+        },
+        "s3": {
+          "type": "seccion",
+          "settings": {
+            "coleccion": "desde-espana-maquillaje",
+            "titulo": "Maquillaje",
+            "enlace": ""
+          }
+        },
+        "s4": {
+          "type": "seccion",
+          "settings": {
+            "coleccion": "desde-espana-cabello",
+            "titulo": "Cabello",
+            "enlace": ""
+          }
+        },
+        "s5": {
+          "type": "seccion",
+          "settings": {
+            "coleccion": "desde-espana-cuerpo",
+            "titulo": "Cuerpo",
+            "enlace": ""
+          }
+        },
+        "s6": {
+          "type": "seccion",
+          "settings": {
+            "coleccion": "desde-espana-sets",
+            "titulo": "Sets de regalo",
+            "enlace": ""
+          }
+        },
+        "s7": {
+          "type": "seccion",
+          "settings": {
+            "coleccion": "desde-espana-aparatos",
+            "titulo": "Aparatos",
+            "enlace": ""
+          }
+        },
+        "s8": {
+          "type": "seccion",
+          "settings": {
+            "coleccion": "desde-espana-salud",
+            "titulo": "Salud",
+            "enlace": ""
+          }
+        }
+      },
+      "block_order": [
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5",
+        "s6",
+        "s7",
+        "s8"
+      ],
+      "settings": {
+        "antetitulo": "🇪🇸 Desde España",
+        "titulo": "Te llega en pocos días.",
+        "texto": "Perfumería y cosmética que enviamos desde España, por secciones.",
+        "sello": "🚚 Envío rápido desde España",
+        "enlace": "/collections/desde-espana",
+        "texto_enlace": "Ver todo desde España",
+        "etiqueta": "",
+        "excluir": "Perfume árabe",
+        "cuantos": 10,
+        "fondo": "#FFFFFF",
+        "acento": "#8f5d6c",
+        "espacio_arriba": 40,
+        "espacio_abajo": 50
+      }
+    },
+    "mirea_necesidades_yRix6d": {
+      "type": "mirea-necesidades",
+      "blocks": {
+        "need_6HGfga": {
+          "type": "need",
+          "settings": {
+            "image": "shopify://shop_images/13f2adb1-1a84-4938-99f8-0c124664e081.png",
+            "image_hover": "shopify://shop_images/product_images_1766046392.AXIS-Y_Spot_The_Difference_Blemish_Treatment1789573181_d793b307-c12d-4a50-ab6a-65735c21ed66.jpg",
+            "badge": "",
+            "title": "Granitos",
+            "text": "Equilibra, calma y cuida las imperfecciones.",
+            "link": "shopify://collections/granitos",
+            "link_label": "Descubrir"
+          }
+        },
+        "need_9fLY3n": {
+          "type": "need",
+          "settings": {
+            "image": "shopify://shop_images/49af8c71-9973-49a6-8435-ec475f138a39.png",
+            "image_hover": "shopify://shop_images/product_images_1785381830.product-image-2_9c7c7ca4-9430-4c05-8e94-d472542b877c1789407572.jpg",
+            "badge": "",
+            "title": "Manchas",
+            "text": "Ayuda a mejorar el tono y recuperar luminosidad.",
+            "link": "shopify://collections/manchas",
+            "link_label": "Descubrir"
+          }
+        },
+        "need_rojeces_mirea": {
+          "type": "need",
+          "settings": {
+            "image": "shopify://shop_images/ChatGPT_Image_20_sept_2026_15_23_43.png",
+            "image_hover": "shopify://shop_images/mirea-necesidad-rojeces.jpg",
+            "badge": "",
+            "title": "Rojeces",
+            "text": "Calma y suaviza tu rutina cuando la piel se siente reactiva o con rojeces.",
+            "link": "shopify://collections/calma-y-rojeces",
+            "link_label": "Descubrir"
+          }
+        },
+        "need_j3fabJ": {
+          "type": "need",
+          "settings": {
+            "image": "shopify://shop_images/3288597b-c312-4fff-b6f9-3aa04d8e6aa0.png",
+            "image_hover": "shopify://shop_images/product_images_1743773726.10150461419226489_17254143751789573395.jpg",
+            "badge": "",
+            "title": "Poros y textura",
+            "text": "Suaviza visualmente la textura y afina tu rutina.",
+            "link": "shopify://collections/poros",
+            "link_label": "Descubrir"
+          }
+        },
+        "need_j3AH7A": {
+          "type": "need",
+          "settings": {
+            "image": "shopify://shop_images/83f37a32-7092-4697-a0c2-5846ff41f4d9.png",
+            "image_hover": "shopify://shop_images/product_images_1755155525.23520376377254440_19925424101789572752.jpg",
+            "badge": "",
+            "title": "Piel seca",
+            "text": "Hidratación, confort y apoyo a la barrera cutánea.",
+            "link": "shopify://collections/piel-seca",
+            "link_label": "Descubrir"
+          }
+        },
+        "need_barrera_mirea": {
+          "type": "need",
+          "settings": {
+            "image": "shopify://shop_images/ChatGPT_Image_20_sept_2026_15_20_12.png",
+            "image_hover": "shopify://shop_images/mirea-necesidad-barrera.png",
+            "badge": "",
+            "title": "Barrera cutánea",
+            "text": "Hidratación y confort para una barrera cutánea debilitada.",
+            "link": "shopify://collections/barrera-cutanea",
+            "link_label": "Descubrir"
+          }
+        },
+        "need_FhkDt7": {
+          "type": "need",
+          "settings": {
+            "image": "shopify://shop_images/a5703e5c-3a29-4fc2-bc30-bc59bd106ad1.png",
+            "image_hover": "shopify://shop_images/product_images_1725425181.646710592303255_2262883741789586612.jpg",
+            "badge": "",
+            "title": "Piel sensible",
+            "text": "Una selección más suave para piel reactiva o delicada.",
+            "link": "shopify://collections/piel-sensible",
+            "link_label": "Descubrir"
+          }
+        },
+        "need_luminosidad_mirea": {
+          "type": "need",
+          "settings": {
+            "image": "shopify://shop_images/ChatGPT_Image_20_sept_2026_15_11_53_db12ca3b-9a3f-46d9-9c6e-f156b614b1c3.png",
+            "image_hover": "shopify://shop_images/mirea-necesidad-luminosidad.png",
+            "badge": "",
+            "title": "Luminosidad",
+            "text": "Devuelve luz al rostro y mejora el aspecto apagado de la piel.",
+            "link": "shopify://collections/manchas",
+            "link_label": "Descubrir"
+          }
+        },
+        "need_UQi3mD": {
+          "type": "need",
+          "settings": {
+            "image": "shopify://shop_images/205cfefd-94a7-41b6-b8a2-40d17172eb0e.png",
+            "image_hover": "shopify://shop_images/product_images_1726109464.07_6161609f-1276-494d-b5fd-c0a9766372fe1789586416.jpg",
+            "badge": "",
+            "title": "Primeras arrugas",
+            "text": "Rutinas enfocadas en firmeza, hidratación y cuidado preventivo.",
+            "link": "shopify://collections/antiedad",
+            "link_label": "Descubrir"
+          }
+        }
+      },
+      "block_order": [
+        "need_6HGfga",
+        "need_9fLY3n",
+        "need_rojeces_mirea",
+        "need_j3fabJ",
+        "need_j3AH7A",
+        "need_barrera_mirea",
+        "need_FhkDt7",
+        "need_luminosidad_mirea",
+        "need_UQi3mD"
+      ],
+      "name": "Mirea · Necesidades",
+      "settings": {
+        "show_product_lists": false,
+        "eyebrow": "Encuentra lo que necesitas",
+        "heading": "¿Qué necesita tu piel hoy?",
+        "description": "Empieza por lo que más te preocupa y encuentra productos y rutinas pensados para ese objetivo.",
+        "header_link_label": "Ver todas las rutinas",
+        "header_link": "/pages/rutinas",
+        "background": "#FFFFFF",
+        "card_background": "#FFFFFF",
+        "text_color": "#352b30",
+        "soft_color": "#715b63",
+        "accent_color": "#925b6d",
+        "max_width": 1180,
+        "padding_top": 72,
+        "padding_bottom": 72
+      }
+    },
+    "mirea_imprescindibles": {
+      "type": "mirea-home-imprescindibles",
+      "settings": {
+        "eyebrow": "Virales en TikTok 🔥",
+        "heading": "Los más famosos de la K-beauty.",
+        "etiqueta": "🔥 Viral",
+        "productos": [
+          "cosrx-advanced-snail-96-mucin-power-essence-100ml-1",
+          "beauty-of-joseon-relief-sun-aqua-fresh-rice-b5-spf50-pa-50ml",
+          "anua-heartleaf-77-hyaluron-soothing-toner-250ml",
+          "medicube-pdrn-pink-collagen-capsule-cream-55ml",
+          "skin1004-madagascar-centella-ampoule-100ml",
+          "beauty-of-joseon-glow-serum-propolis-niacinamide-30ml",
+          "medicube-zero-pore-pad-2-0-70ea",
+          "laneige-lip-sleeping-mask-apple-lime-20g"
+        ],
+        "link_text": "Ver todos los virales",
+        "link": "/collections/virales-en-tiktok"
+      }
+    },
+    "mirea_carrusel_novedades": {
+      "type": "mirea-carrusel-luxe",
+      "name": "Mirea · Carrusel LUXE",
+      "settings": {
+        "antetitulo": "RECIÉN LLEGADOS",
+        "titulo": "LO ÚLTIMO EN MIREA.",
+        "descripcion": "Lo que acaba de llegar: skincare coreano y cuidado capilar. Lo más nuevo, primero.",
+        "coleccion": "novedades",
+        "cuantos": 12,
+        "etiqueta": "Nuevo",
+        "mostrar_marca": true,
+        "mostrar_precio": true,
+        "texto_ver_todo": "Ver todas las novedades",
+        "fondo": "#FFFFFF",
+        "fondo_tarjeta": "#F6F6F6",
+        "texto": "#151515",
+        "texto_suave": "#555555",
+        "acento": "#151515",
+        "linea": "#E8E8E8",
+        "ancho": 1360,
+        "espacio_arriba": 30,
+        "espacio_abajo": 30,
+        "productos_destacados": [],
+        "editorial_lima": false,
+        "titulo_fino": true
+      }
+    },
+    "mirea_productos_WFkrxe": {
+      "type": "mirea-productos",
+      "name": "Mirea · Productos",
+      "settings": {
+        "antetitulo": "OFERTAS",
+        "titulo": "Ofertas Mirea.",
+        "descripcion": "Precios rebajados en skincare coreano, cabello y perfumería, mientras haya stock.",
+        "coleccion": "ofertas",
+        "cuantos": 12,
+        "enlace_superior": "Ver ofertas",
+        "mostrar_ver_todos": true,
+        "texto_ver_todos": "Ver todas las ofertas",
+        "segunda_imagen": true,
+        "mostrar_descripcion": false,
+        "fondo": "#ffffff",
+        "fondo_tarjeta": "#ffffff",
+        "texto": "#352b30",
+        "texto_suave": "#715b63",
+        "acento": "#925b6d",
+        "linea": "#e1cbc6",
+        "ancho": 1140,
+        "espacio_arriba": 35,
+        "espacio_abajo": 40
+      },
+      "disabled": true
+    },
+    "mirea_perfumes_arabes": {
+      "type": "mirea-perfumes-duo",
+      "name": "Mirea · Perfumes 50/50",
+      "settings": {
+        "eyebrow": "DESCUBRE TU PERFUME",
+        "heading": "El arte de dejar huella.",
+        "description": "De los grandes clásicos a las esencias árabes. Dos universos, una sola selección.",
+        "spain_collection": "desde-espana-perfumes",
+        "arab_collection": "perfumes-arabes",
+        "products_per_side": 4
+      }
+    },
+    "mirea_marcas_home": {
+      "type": "mirea-marcas-home",
+      "name": "Mirea · Marcas",
+      "settings": {
+        "eyebrow": "MARCAS EN MIREA",
+        "heading": "Tus marcas favoritas, en un solo lugar.",
+        "description": "Kérastase, L’Oréal Professionnel, Redken, medicube, Anua y más. Descubre tu próxima marca favorita.",
+        "background": "#FFFFFF",
+        "card_background": "#FFFFFF",
+        "text_color": "#352b30",
+        "soft_color": "#715b63",
+        "accent_color": "#925b6d",
+        "line_color": "#e1cbc6",
+        "padding_top": 45,
+        "padding_bottom": 35
+      }
+    },
+    "mirea_promo_tramos": {
+      "type": "mirea-promo-tramos",
+      "blocks": {
+        "t1": {
+          "type": "tramo",
+          "settings": {
+            "grande": "+35 €",
+            "texto": "Guía Mirea PRO de regalo",
+            "pie": "Primer pedido",
+            "enlace": "/pages/la-guia"
+          }
+        },
+        "t2": {
+          "type": "tramo",
+          "settings": {
+            "grande": "+60 €",
+            "texto": "Guía + Journal de 4 semanas",
+            "pie": "Primer pedido",
+            "enlace": "/pages/la-guia"
+          }
+        },
+        "t3": {
+          "type": "tramo",
+          "settings": {
+            "grande": "+69 €",
+            "texto": "Envío gratis en España*",
+            "pie": "Tarifas elegibles",
+            "enlace": "/pages/envios-y-devoluciones"
+          }
+        }
+      },
+      "block_order": [
+        "t1",
+        "t2",
+        "t3"
+      ],
+      "settings": {
+        "imagen": "shopify://shop_images/ChatGPT_Image_20_sept_2026_15_15_32.png",
+        "antetitulo": "Regalos Mirea",
+        "titulo": "Cuanto más cuidas tu piel, más te llevas.",
+        "texto": "Sin códigos: se aplica solo en tu pedido.",
+        "boton": "Comprar",
+        "enlace": "/collections/all",
+        "nota": "*Envío gratis en España en tarifas elegibles. Guía y journal digitales, en tu primer pedido."
+      }
+    },
+    "mirea_diario_UTeqeD": {
+      "type": "mirea-diario",
+      "name": "Mirea · Diario",
+      "settings": {
+        "antetitulo": "CONSEJOS MIREA",
+        "titulo": "Aprende antes de comprar.",
+        "descripcion": "Guías claras para entender ingredientes, ordenar tu rutina y elegir productos con criterio.",
+        "blog": "consejos",
+        "cuantos": 6,
+        "texto_enlace": "Ver todos los consejos",
+        "fondo": "#fcf7f3",
+        "fondo_tarjeta": "#fffdfc",
+        "texto": "#352b30",
+        "texto_suave": "#715b63",
+        "acento": "#925b6d",
+        "linea": "#e1cbc6",
+        "ancho": 1180,
+        "espacio_arriba": 30,
+        "espacio_abajo": 30
+      }
+    },
+    "mirea_cierre_ggB8tq": {
+      "type": "mirea-cierre",
+      "name": "Mirea · Cierre",
+      "settings": {
+        "antetitulo": "MIREA SKIN",
+        "titulo": "No necesitas más productos.<br><em>Necesitas una rutina que entiendas.</em>",
+        "descripcion": "Descubre una forma más sencilla de elegir, entender y mantener tu rutina de cuidado.",
+        "boton_1": "Encuentra tu rutina",
+        "enlace_1": "/pages/encuentra-tu-rutina",
+        "boton_2": "Explorar productos",
+        "enlace_2": "/collections/piel",
+        "mostrar_journal": true,
+        "journal_titulo": "Guía Mirea + Journal · 4 Weeks",
+        "journal_texto": "Guía digital en tu primer pedido superior a 35 €. Checklist/Journal de 4 semanas en pedidos desde 60 €.",
+        "journal_pill": "GUÍA >35 € · JOURNAL >60 €",
+        "pie": "Skincare con intención. Rutinas que tienen sentido.",
+        "fondo": "#44343b",
+        "texto": "#f7f0ea",
+        "texto_suave": "#b9a9a1",
+        "acento": "#b56d86",
+        "fondo_beneficio": "#4e3b43",
+        "ancho": 1180,
+        "espacio_arriba": 90,
+        "espacio_abajo": 70
+      }
+    },
+    "mirea_marcas_slider": {
+      "type": "mirea-marcas-deslizantes",
+      "settings": {
+        "antetitulo": "NUEVAS: KLAIRS · ILLIYOON · SULWHASOO",
+        "titulo": "MARCAS QUE DEJAN HUELLA.",
+        "descripcion": "Skincare coreano y peluquería profesional. Encuentra las marcas que buscas.",
+        "texto_todo": "Explorar todas las marcas",
+        "enlace_todo": "/pages/marcas"
+      },
+      "blocks": {
+        "brand_kerastase": {
+          "type": "marca",
+          "settings": {
+            "marca": "Kérastase",
+            "subtitulo": "PELUQUERÍA PROFESIONAL",
+            "producto": "kerastase-chronologiste-serum-nuit-90ml",
+            "enlace": "/collections/kerastase",
+            "cta": "Explorar la marca",
+            "fondo": "#F3EEE8",
+            "color_texto": "#171717"
+          }
+        },
+        "brand_loreal": {
+          "type": "marca",
+          "settings": {
+            "marca": "L’Oréal Professionnel",
+            "subtitulo": "CUIDADO CAPILAR",
+            "producto": "loreal-professionnel-keratin-alpha-smooth-tratamiento-progresivo-200ml",
+            "enlace": "/collections/loreal-professionnel",
+            "cta": "Explorar la marca",
+            "fondo": "#FFFFFF",
+            "color_texto": "#171717"
+          }
+        },
+        "brand_redken": {
+          "type": "marca",
+          "settings": {
+            "marca": "Redken",
+            "subtitulo": "SALON HAIRCARE",
+            "producto": "redken-acidic-bonding-concentrate-tratamiento-sin-aclarado-profesional-150-ml",
+            "enlace": "/collections/redken",
+            "cta": "Explorar la marca",
+            "fondo": "#FFFFFF",
+            "color_texto": "#171717"
+          }
+        },
+        "brand_medicube": {
+          "type": "marca",
+          "settings": {
+            "marca": "medicube",
+            "subtitulo": "K-BEAUTY · SKINCARE",
+            "producto": "medicube-pdrn-pink-peptide-serum-30ml",
+            "enlace": "/collections/medicube",
+            "cta": "Explorar la marca",
+            "fondo": "#F5DDE9",
+            "color_texto": "#171717"
+          }
+        },
+        "brand_anua": {
+          "type": "marca",
+          "settings": {
+            "marca": "Anua",
+            "subtitulo": "K-BEAUTY · PIEL SENSIBLE",
+            "producto": "anua-heartleaf-77-hyaluron-soothing-toner-250ml",
+            "enlace": "/collections/anua",
+            "cta": "Explorar la marca",
+            "fondo": "#ECFF96",
+            "color_texto": "#171717"
+          }
+        },
+        "brand_aromatica": {
+          "type": "marca",
+          "settings": {
+            "marca": "AROMATICA",
+            "subtitulo": "NUEVO · CABELLO Y CUERPO",
+            "producto": "aromatica-rosemary-root-enhancer-100ml",
+            "enlace": "/collections/aromatica",
+            "cta": "Explorar la marca",
+            "fondo": "#E8F0E7",
+            "color_texto": "#171717"
+          }
+        },
+        "brand_reju": {
+          "type": "marca",
+          "settings": {
+            "marca": "Dr.Reju-All",
+            "subtitulo": "NUEVO · PDRN",
+            "producto": "dr-reju-all-advanced-pdrn-copper-peptide-serum-30ml",
+            "enlace": "/collections/dr-reju-all",
+            "cta": "Explorar la marca",
+            "fondo": "#FFFFFF",
+            "color_texto": "#171717"
+          }
+        },
+        "brand_ahc": {
+          "type": "marca",
+          "settings": {
+            "marca": "AHC",
+            "subtitulo": "NUEVO · K-BEAUTY",
+            "producto": "ahc-renew-pdrn-ampoule-30ml",
+            "enlace": "/collections/ahc",
+            "cta": "Explorar la marca",
+            "fondo": "#EBF1E3",
+            "color_texto": "#171717"
+          }
+        },
+        "brand_colorwow": {
+          "type": "marca",
+          "settings": {
+            "marca": "Color Wow",
+            "subtitulo": "CAPILAR PREMIUM · ANTI-FRIZZ",
+            "producto": "color-wow-dream-coat-supernatural-spray-50-ml",
+            "enlace": "/collections/color-wow",
+            "cta": "Explorar la marca",
+            "fondo": "#FFFFFF",
+            "color_texto": "#171717"
+          }
+        },
+        "brand_klairs": {
+          "type": "marca",
+          "settings": {
+            "marca": "KLAIRS",
+            "subtitulo": "NUEVO · K-BEAUTY",
+            "producto": "klairs-supple-preparation-cica-toner-180ml",
+            "enlace": "/collections/nuevos-korealy",
+            "cta": "Explorar la marca",
+            "fondo": "#EEF1F6",
+            "color_texto": "#171717"
+          }
+        },
+        "brand_illiyoon": {
+          "type": "marca",
+          "settings": {
+            "marca": "ILLIYOON",
+            "subtitulo": "NUEVO · PIEL SENSIBLE",
+            "producto": "illiyoon-multi-barrier-facial-soothing-cream-80ml",
+            "enlace": "/collections/illiyoon",
+            "cta": "Explorar la marca",
+            "fondo": "#FFFFFF",
+            "color_texto": "#171717"
+          }
+        },
+        "brand_sulwhasoo": {
+          "type": "marca",
+          "settings": {
+            "marca": "Sulwhasoo",
+            "subtitulo": "NUEVO · LUJO COREANO",
+            "producto": "sulwhasoo-concentrated-ginseng-rejuvenating-ampoule-mask-25ml-x-5ea",
+            "enlace": "/collections/nuevos-korealy",
+            "cta": "Explorar la marca",
+            "fondo": "#F3EEE8",
+            "color_texto": "#171717"
+          }
+        }
+      },
+      "block_order": [
+        "brand_klairs",
+        "brand_illiyoon",
+        "brand_sulwhasoo",
+        "brand_anua",
+        "brand_medicube",
+        "brand_ahc",
+        "brand_aromatica",
+        "brand_colorwow",
+        "brand_kerastase",
+        "brand_redken",
+        "brand_loreal",
+        "brand_reju"
+      ]
+    },
+    "mirea_capilar_pro": {
+      "type": "mirea-carrusel-luxe",
+      "settings": {
+        "antetitulo": "SALON EDIT",
+        "titulo": "CABELLO DE OTRO NIVEL.",
+        "descripcion": "Kérastase, Redken y L’Oréal Professionnel: una selección para tu rutina capilar.",
+        "coleccion": "peluqueria-profesional-mirea",
+        "cuantos": 12,
+        "etiqueta": "",
+        "mostrar_marca": false,
+        "mostrar_precio": true,
+        "texto_ver_todo": "Ver peluquería profesional",
+        "fondo": "#fff",
+        "fondo_tarjeta": "#f6f6f6",
+        "texto": "#151515",
+        "texto_suave": "#555555",
+        "acento": "#151515",
+        "linea": "#e8e8e8",
+        "ancho": 1360,
+        "espacio_arriba": 25,
+        "espacio_abajo": 25,
+        "productos_destacados": [
+          "color-wow-dream-coat-supernatural-spray-50-ml",
+          "kerastase-chronologiste-serum-nuit-90ml",
+          "redken-acidic-bonding-concentrate-tratamiento-sin-aclarado-profesional-150-ml",
+          "loreal-professionnel-keratin-alpha-smooth-tratamiento-progresivo-200ml",
+          "color-wow-extra-strength-dream-coat-spray-antifrizz-200-ml",
+          "kerastase-blond-absolu-blonde-guard-190-ml",
+          "redken-edken-all-soft-mascarilla-25ml",
+          "loreal-professionnel-keratin-alpha-smooth-champu-500ml",
+          "color-wow-money-masque-mascarilla-hidratante-215-ml",
+          "kerastase-genesis-serum-anti-chute-aminexil-30ml",
+          "redken-extreme-length-champu-300-ml-acondicionador-300-1-ud",
+          "loreal-professionnel-keratin-alpha-smooth-mascarilla-250ml"
+        ]
+      }
+    },
+    "mirea_corea_nuevo": {
+      "type": "mirea-carrusel-luxe",
+      "settings": {
+        "antetitulo": "RECIÉN LLEGADOS DE COREA",
+        "titulo": "NUEVAS MARCAS K-BEAUTY.",
+        "descripcion": "Las últimas marcas y productos que hemos traído de Corea.",
+        "coleccion": "nuevos-korealy",
+        "cuantos": 12,
+        "etiqueta": "Nuevo",
+        "mostrar_marca": true,
+        "mostrar_precio": true,
+        "texto_ver_todo": "Ver todo lo nuevo de Corea",
+        "fondo": "#fff",
+        "fondo_tarjeta": "#f6f6f6",
+        "texto": "#151515",
+        "texto_suave": "#555555",
+        "acento": "#151515",
+        "linea": "#e8e8e8",
+        "ancho": 1360,
+        "espacio_arriba": 25,
+        "espacio_abajo": 30,
+        "productos_destacados": []
+      }
+    },
+    "mirea_cuidado_capilar": {
+      "type": "mirea-categorias-portada",
+      "blocks": {
+        "caida": {
+          "type": "categoria",
+          "settings": {
+            "coleccion": "cabello-caida",
+            "titulo": "Hair loss",
+            "texto": "Caída y crecimiento",
+            "enlace": "/collections/cabello-caida"
+          }
+        },
+        "champu": {
+          "type": "categoria",
+          "settings": {
+            "coleccion": "peluqueria-champus",
+            "titulo": "Champús",
+            "texto": "Limpieza y cuero cabelludo",
+            "enlace": "/collections/peluqueria-champus"
+          }
+        },
+        "acond": {
+          "type": "categoria",
+          "settings": {
+            "coleccion": "peluqueria-acondicionadores",
+            "titulo": "Acondicionadores",
+            "texto": "Suavidad y desenredado",
+            "enlace": "/collections/peluqueria-acondicionadores"
+          }
+        },
+        "masca": {
+          "type": "categoria",
+          "settings": {
+            "coleccion": "peluqueria-tratamientos",
+            "titulo": "Mascarillas",
+            "texto": "Reparación y nutrición",
+            "enlace": "/collections/peluqueria-tratamientos"
+          }
+        },
+        "styling": {
+          "type": "categoria",
+          "settings": {
+            "coleccion": "peluqueria-styling",
+            "titulo": "Styling",
+            "texto": "Peinados y fijación",
+            "enlace": "/collections/peluqueria-styling"
+          }
+        },
+        "packs": {
+          "type": "categoria",
+          "settings": {
+            "coleccion": "peluqueria-packs",
+            "titulo": "Packs capilares",
+            "texto": "Rutinas y sets",
+            "enlace": "/collections/peluqueria-packs"
+          }
+        }
+      },
+      "block_order": [
+        "caida",
+        "champu",
+        "acond",
+        "masca",
+        "styling",
+        "packs"
+      ],
+      "settings": {
+        "antetitulo": "CUIDA TU MELENA",
+        "titulo": "CUIDADO CAPILAR.",
+        "envio": "",
+        "columnas": 6,
+        "solo_en": "",
+        "estilo_editorial": true
+      }
+    },
+    "mirea_herramientas_capilar": {
+      "type": "mirea-categorias-portada",
+      "blocks": {
+        "tintes": {
+          "type": "categoria",
+          "settings": {
+            "coleccion": "peluqueria-tintes",
+            "titulo": "Tintes",
+            "texto": "Coloración profesional",
+            "enlace": "/collections/peluqueria-tintes",
+            "producto": "revlon-revlonissimo-colorsmetique-9-rubio-muy-claro-hc-60ml"
+          }
+        },
+        "deco": {
+          "type": "categoria",
+          "settings": {
+            "coleccion": "peluqueria-decoloracion-y-oxidantes",
+            "titulo": "Decoloración",
+            "texto": "Oxidantes y decolorantes",
+            "enlace": "/collections/peluqueria-decoloracion-y-oxidantes",
+            "producto": "pack-decoloracion-capilar-polvo-deco-oxigenada-30-vol"
+          }
+        },
+        "tijeras": {
+          "type": "categoria",
+          "settings": {
+            "coleccion": "peluqueria-tijeras-profesionales",
+            "titulo": "Tijeras",
+            "texto": "Corte y esculpido",
+            "enlace": "/collections/peluqueria-tijeras-profesionales",
+            "producto": "bifull-futura-line-tijera-de-corte-6"
+          }
+        },
+        "peines": {
+          "type": "categoria",
+          "settings": {
+            "coleccion": "peluqueria-peines",
+            "titulo": "Peines",
+            "texto": "Corte y seccionado",
+            "enlace": "/collections/peluqueria-peines",
+            "producto": "bifull-carbon-line-peine-pua-cola-de-raton"
+          }
+        },
+        "cepillos": {
+          "type": "categoria",
+          "settings": {
+            "coleccion": "peluqueria-cepillos-profesionales",
+            "titulo": "Cepillos",
+            "texto": "Térmicos y desenredantes",
+            "enlace": "/collections/peluqueria-cepillos-profesionales",
+            "producto": "olivia-garden-on-the-go-detangle-style-pro-cepillo-plegable"
+          }
+        },
+        "utensilios": {
+          "type": "categoria",
+          "settings": {
+            "coleccion": "peluqueria-utensilios",
+            "titulo": "Utensilios",
+            "texto": "Paletinas y accesorios",
+            "enlace": "/collections/peluqueria-utensilios",
+            "producto": "bifull-paletina-grande-blanca-para-tinte"
+          }
+        },
+        "aparatos": {
+          "type": "categoria",
+          "settings": {
+            "coleccion": "peluqueria-aparatos",
+            "titulo": "Aparatos",
+            "texto": "Secadores y planchas",
+            "enlace": "/collections/peluqueria-aparatos",
+            "producto": "wahl-super-taper-cortapelos-profesional-con-cable"
+          }
+        },
+        "barberia": {
+          "type": "categoria",
+          "settings": {
+            "coleccion": "peluqueria-barberia",
+            "titulo": "Barbería",
+            "texto": "Cuidado y herramientas",
+            "enlace": "/collections/peluqueria-barberia",
+            "producto": "tahe-advanced-barber-nº404-beard-wash-200-ml"
+          }
+        }
+      },
+      "block_order": [
+        "tintes",
+        "deco",
+        "tijeras",
+        "peines",
+        "cepillos",
+        "utensilios",
+        "aparatos",
+        "barberia"
+      ],
+      "settings": {
+        "antetitulo": "SALÓN EN CASA",
+        "titulo": "COLORACIÓN Y HERRAMIENTAS.",
+        "envio": "",
+        "columnas": 8,
+        "solo_en": "",
+        "estilo_editorial": true
+      }
+    },
+    "mirea_banner_ofertas": {
+      "type": "mirea-banner-hero",
+      "settings": {
+        "aria_label": "Destacados Mirea",
+        "intervalo": 6,
+        "background": "#151315",
+        "foreground": "#FFFFFF",
+        "accent": "#E3BDC7"
+      },
+      "blocks": {
+        "s_ofertas": {
+          "type": "slide",
+          "settings": {
+            "edition": "OFERTAS MIREA / MIREA SKIN",
+            "date_line": "DICIEMBRE · MIENTRAS HAYA STOCK",
+            "eyebrow": "SKINCARE COREANO · CABELLO · PERFUMERÍA",
+            "title_first": "OFERTAS",
+            "title_second": "MIREA.",
+            "description": "Skincare coreano, cuidado capilar y perfumería con precio rebajado.",
+            "primary_label": "VER OFERTAS",
+            "primary_link": "/collections/ofertas",
+            "secondary_label": "VER NOVEDADES",
+            "secondary_link": "/collections/novedades",
+            "fineprint": "Ofertas en artículos seleccionados. Comprueba precio, origen y disponibilidad en cada ficha.",
+            "media_label": "MIREA · EN OFERTA",
+            "product": "medicube-age-r-booster-pro-pink",
+            "image_url": "",
+            "image_url_2": "",
+            "floaters": "ofertas",
+            "floaters_count": 4
+          }
+        },
+        "s_marcas": {
+          "type": "slide",
+          "settings": {
+            "edition": "RECIÉN LLEGADAS / DESDE COREA",
+            "date_line": "NUEVAS MARCAS EN MIREA",
+            "eyebrow": "KLAIRS · ILLIYOON · SULWHASOO · D'ALBA",
+            "title_first": "NUEVAS",
+            "title_second": "MARCAS.",
+            "description": "Acabamos de traer de Corea KLAIRS, ILLIYOON, Sulwhasoo, d'Alba, nooni, UNOVE y más.",
+            "primary_label": "VER LO NUEVO",
+            "primary_link": "/collections/nuevos-korealy",
+            "secondary_label": "TODAS LAS MARCAS",
+            "secondary_link": "/pages/marcas",
+            "fineprint": "Envío directo desde Corea. Entrega estimada: 2–4 semanas.",
+            "media_label": "NUEVO · KLAIRS",
+            "product": "klairs-supple-preparation-cica-toner-180ml",
+            "image_url": "",
+            "image_url_2": "",
+            "floaters": "nuevos-korealy",
+            "floaters_count": 4
+          }
+        },
+        "s_app": {
+          "type": "slide",
+          "settings": {
+            "edition": "MIREA APP / APP STORE",
+            "date_line": "GRATIS PARA IPHONE",
+            "eyebrow": "TU AGENDA · TUS HÁBITOS · TU RUTINA",
+            "title_first": "TU VIDA.",
+            "title_second": "A TU RITMO.",
+            "description": "Tu agenda, tus hábitos, tus rutinas de belleza y tu bienestar. Todo en una sola app, diseñada para acompañarte cada día.",
+            "primary_label": "DESCARGAR LA APP",
+            "primary_link": "https://apps.apple.com/es/app/mirea-autocuidado-y-agenda/id6833506451",
+            "secondary_label": "CÓMO FUNCIONA",
+            "secondary_link": "/pages/mirea-skin-app",
+            "fineprint": "",
+            "media_label": "MIREA APP",
+            "product": "",
+            "image_url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8b/b3/f4/8bb3f429-3e47-3b57-748f-c840131399f6/01-hoy.png/314x680bb.webp",
+            "image_url_2": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f2/c0/e4/f2c0e495-b650-bf1e-56c0-c369fe5e6bf5/08-rutina.png/600x1300bb.webp",
+            "floaters": "rutinas",
+            "floaters_count": 3
+          }
+        },
+        "s_perfil": {
+          "type": "slide",
+          "settings": {
+            "edition": "NUEVO · PERFIL DE BELLEZA",
+            "date_line": "3 MINUTOS · GRATIS",
+            "eyebrow": "PIEL · CABELLO · CUERPO",
+            "title_first": "TU RUTINA,",
+            "title_second": "HECHA PARA TI.",
+            "description": "Responde unas preguntas sobre tu piel y tu cabello y te creamos una rutina de mañana y noche con productos de Mirea. Guárdala en Mirea App.",
+            "primary_label": "HACER MI PERFIL",
+            "primary_link": "/pages/perfil-de-belleza",
+            "secondary_label": "",
+            "secondary_link": "",
+            "fineprint": "Sin registro. Tus respuestas solo se guardan en tu navegador.",
+            "media_label": "TU PERFIL MIREA",
+            "product": "anua-heartleaf-77-hyaluron-soothing-toner-250ml",
+            "image_url": "",
+            "image_url_2": "",
+            "floaters": "mas-vendidos",
+            "floaters_count": 4
+          }
+        }
+      },
+      "block_order": [
+        "s_ofertas",
+        "s_perfil",
+        "s_marcas",
+        "s_app"
+      ]
+    }
+  },
+  "order": [
+    "mirea_banner_ofertas",
+    "mirea_carrusel_novedades",
+    "mirea_corea_nuevo",
+    "mirea_productos_WFkrxe",
+    "mirea_portada_tienda",
+    "mirea_tienda_corea",
+    "mirea_marcas_slider",
+    "mirea_capilar_pro",
+    "mirea_cuidado_capilar",
+    "mirea_herramientas_capilar",
+    "mirea_tienda_espana",
+    "mirea_necesidades_yRix6d",
+    "mirea_imprescindibles",
+    "mirea_perfumes_arabes",
+    "mirea_marcas_home",
+    "mirea_promo_tramos",
+    "mirea_diario_UTeqeD",
+    "mirea_cierre_ggB8tq"
+  ]
+}
