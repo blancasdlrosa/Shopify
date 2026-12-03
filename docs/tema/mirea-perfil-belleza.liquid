@@ -1,0 +1,499 @@
+{%- comment -%}
+  Mirea · Perfil de belleza (02-12-2026). Test en 3 pasos (piel · cuerpo y cabello · gustos)
+  que crea una rutina de mañana y noche con productos reales de la tienda.
+  Los productos salen de colecciones de Mirea (sección mirea-perfil-pool, cargada al empezar).
+  No hace afirmaciones médicas. Las respuestas solo se guardan en el navegador de la clienta.
+{%- endcomment -%}
+<section class="mpb" id="mpb-{{ section.id }}" style="--mpb-bg:{{ section.settings.fondo }};--mpb-acc:{{ section.settings.acento }};">
+  <div class="mpb__intro" data-view="intro">
+    <div class="mpb__intro-inner">
+      <p class="mpb__eyebrow">{{ section.settings.antetitulo | escape }}</p>
+      <h1 class="mpb__title"><span>{{ section.settings.titulo_1 | escape }}</span><span>{{ section.settings.titulo_2 | escape }}</span></h1>
+      <p class="mpb__lead">{{ section.settings.texto | escape }}</p>
+      <ul class="mpb__perks">
+        <li>{{ section.settings.punto_1 | escape }}</li>
+        <li>{{ section.settings.punto_2 | escape }}</li>
+        <li>{{ section.settings.punto_3 | escape }}</li>
+      </ul>
+      <div class="mpb__intro-btns">
+        <button type="button" class="mpb__btn mpb__btn--light" data-start>{{ section.settings.boton | escape }} <span aria-hidden="true">→</span></button>
+        <button type="button" class="mpb__btn mpb__btn--ghost" data-last hidden>Ver mi última rutina</button>
+      </div>
+      <p class="mpb__fine">{{ section.settings.nota | escape }}</p>
+    </div>
+  </div>
+
+  <div class="mpb__quiz" data-view="quiz" hidden>
+    <div class="mpb__bar"><span class="mpb__step-n" data-stepn>1 / 4</span><div class="mpb__track"><i data-progress></i></div><span class="mpb__step-t" data-stept>Tu piel</span></div>
+
+    <form class="mpb__form" data-form novalidate>
+      <div class="mpb__page" data-page="1">
+        <fieldset class="mpb__q"><legend>Mi tono de piel</legend><p class="mpb__help">Opcional · nos ayuda con protectores con color y BB creams.</p>
+          <div class="mpb__sw">
+            {%- assign tonos = 'muy-claro:Muy claro:#fdeee3,claro:Claro:#f2d2c8,medio:Medio:#dfaa78,moreno:Moreno:#b5733f,oscuro:Oscuro:#66311b,muy-oscuro:Muy oscuro:#462824' | split: ',' -%}
+            {%- for t in tonos -%}{%- assign tp = t | split: ':' -%}
+            <button type="button" class="mpb__swb" data-q="tono" data-v="{{ tp[0] }}" aria-pressed="false"><span style="background:{{ tp[2] }}"></span>{{ tp[1] }}</button>
+            {%- endfor -%}
+          </div>
+        </fieldset>
+        <fieldset class="mpb__q"><legend>Mi subtono</legend>
+          <div class="mpb__opts" data-single>
+            <button type="button" data-q="subtono" data-v="frio" aria-pressed="false">Frío <small>venas azuladas, la plata te favorece</small></button>
+            <button type="button" data-q="subtono" data-v="neutro" aria-pressed="false">Neutro <small>un poco de todo</small></button>
+            <button type="button" data-q="subtono" data-v="calido" aria-pressed="false">Cálido <small>venas verdosas, el dorado te favorece</small></button>
+            <button type="button" data-q="subtono" data-v="nose" aria-pressed="false">No lo sé</button>
+          </div>
+        </fieldset>
+        <fieldset class="mpb__q"><legend>Cuando me despierto, mi piel está…</legend>
+          <div class="mpb__opts" data-single data-required="tipo">
+            <button type="button" data-q="tipo" data-v="muy-seca" aria-pressed="false">Muy seca <small>tirante, con descamación</small></button>
+            <button type="button" data-q="tipo" data-v="seca" aria-pressed="false">Seca <small>tirante al lavarla</small></button>
+            <button type="button" data-q="tipo" data-v="normal" aria-pressed="false">Normal <small>cómoda, sin brillos</small></button>
+            <button type="button" data-q="tipo" data-v="mixta" aria-pressed="false">Mixta <small>brillos en la zona T</small></button>
+            <button type="button" data-q="tipo" data-v="grasa" aria-pressed="false">Grasa <small>brillos en toda la cara</small></button>
+          </div>
+        </fieldset>
+        <fieldset class="mpb__q"><legend>Lo que más me preocupa de mi piel</legend><p class="mpb__help">Elige hasta 3, por orden de importancia.</p>
+          <div class="mpb__opts mpb__opts--grid" data-multi="3">
+            {%- assign pre = 'rojeces:Rojeces y piel reactiva,sensible:Piel sensible o delicada,signos:Primeros signos de la edad,granos:Granitos e imperfecciones,poros:Poros dilatados,deshidratacion:Deshidratación,ojeras:Ojeras, bolsas o mirada cansada,luminosidad:Falta de luminosidad,manchas:Manchas y tono irregular,arrugas:Arrugas marcadas,ninguno:Nada en especial' | split: ',' -%}
+            {%- for t in pre -%}{%- assign tp = t | split: ':' -%}
+            <button type="button" data-q="piel" data-v="{{ tp[0] }}" aria-pressed="false">{{ tp[1] }}</button>
+            {%- endfor -%}
+          </div>
+        </fieldset>
+      </div>
+
+      <div class="mpb__page" data-page="2" hidden>
+        <fieldset class="mpb__q"><legend>En la piel del cuerpo me preocupa</legend><p class="mpb__help">Más de una respuesta posible.</p>
+          <div class="mpb__opts mpb__opts--grid" data-multi="6">
+            {%- assign cu = 'estrias:Las estrías,celulitis:La piel de naranja,firmeza:La falta de firmeza,seca:La piel seca,granos:Granitos en el cuerpo,ninguno:Nada en especial' | split: ',' -%}
+            {%- for t in cu -%}{%- assign tp = t | split: ':' -%}
+            <button type="button" data-q="cuerpo" data-v="{{ tp[0] }}" aria-pressed="false">{{ tp[1] }}</button>
+            {%- endfor -%}
+          </div>
+        </fieldset>
+        <fieldset class="mpb__q"><legend>Ahora mismo llevo el cabello</legend>
+          <div class="mpb__opts" data-single>
+            <button type="button" data-q="pelo" data-v="natural" aria-pressed="false">Natural</button>
+            <button type="button" data-q="pelo" data-v="tenido" aria-pressed="false">Teñido <small>tinte, henna, baño de color</small></button>
+            <button type="button" data-q="pelo" data-v="decolorado" aria-pressed="false">Decolorado <small>mechas, balayage</small></button>
+          </div>
+        </fieldset>
+        <fieldset class="mpb__q"><legend>Mi pelo es</legend>
+          <div class="mpb__opts mpb__opts--row" data-single>
+            <button type="button" data-q="grosor" data-v="fino" aria-pressed="false">Fino</button>
+            <button type="button" data-q="grosor" data-v="normal" aria-pressed="false">Normal</button>
+            <button type="button" data-q="grosor" data-v="grueso" aria-pressed="false">Grueso</button>
+          </div>
+          <div class="mpb__opts mpb__opts--row" data-single>
+            <button type="button" data-q="forma" data-v="liso" aria-pressed="false">Liso</button>
+            <button type="button" data-q="forma" data-v="ondulado" aria-pressed="false">Ondulado</button>
+            <button type="button" data-q="forma" data-v="rizado" aria-pressed="false">Rizado</button>
+            <button type="button" data-q="forma" data-v="muy-rizado" aria-pressed="false">Muy rizado</button>
+          </div>
+        </fieldset>
+        <fieldset class="mpb__q"><legend>Mi cabello suele</legend><p class="mpb__help">Más de una respuesta posible.</p>
+          <div class="mpb__opts mpb__opts--grid" data-multi="7">
+            {%- assign ca = 'danado:Estar dañado,puntas:Tener las puntas abiertas,graso:Ensuciarse rápido,seco:Estar demasiado seco,caspa:Tener caspa o picor,caida:Caerse con facilidad,ninguno:Nada en especial' | split: ',' -%}
+            {%- for t in ca -%}{%- assign tp = t | split: ':' -%}
+            <button type="button" data-q="cabello" data-v="{{ tp[0] }}" aria-pressed="false">{{ tp[1] }}</button>
+            {%- endfor -%}
+          </div>
+        </fieldset>
+      </div>
+
+      <div class="mpb__page" data-page="3" hidden>
+        <fieldset class="mpb__q"><legend>Mi edad</legend>
+          <div class="mpb__opts mpb__opts--row" data-single>
+            <button type="button" data-q="edad" data-v="18" aria-pressed="false">Menos de 25</button>
+            <button type="button" data-q="edad" data-v="25" aria-pressed="false">25–34</button>
+            <button type="button" data-q="edad" data-v="35" aria-pressed="false">35–44</button>
+            <button type="button" data-q="edad" data-v="45" aria-pressed="false">45–54</button>
+            <button type="button" data-q="edad" data-v="55" aria-pressed="false">55 o más</button>
+          </div>
+        </fieldset>
+        <fieldset class="mpb__q"><legend>¿Estás embarazada o en lactancia?</legend><p class="mpb__help">Si es así, dejamos fuera los productos con retinol.</p>
+          <div class="mpb__opts mpb__opts--row" data-single>
+            <button type="button" data-q="embarazo" data-v="si" aria-pressed="false">Sí</button>
+            <button type="button" data-q="embarazo" data-v="no" aria-pressed="false">No</button>
+            <button type="button" data-q="embarazo" data-v="nd" aria-pressed="false">Prefiero no decirlo</button>
+          </div>
+        </fieldset>
+        <fieldset class="mpb__q"><legend>¿Cuánto tiempo quieres dedicarle?</legend>
+          <div class="mpb__opts" data-single data-required="pasos">
+            <button type="button" data-q="pasos" data-v="min" aria-pressed="false">Lo mínimo <small>3 pasos, para empezar</small></button>
+            <button type="button" data-q="pasos" data-v="eq" aria-pressed="false">Equilibrada <small>4–5 pasos</small></button>
+            <button type="button" data-q="pasos" data-v="full" aria-pressed="false">Ritual coreano completo <small>6 pasos o más</small></button>
+          </div>
+        </fieldset>
+        <fieldset class="mpb__q"><legend>Presupuesto por producto</legend>
+          <div class="mpb__opts mpb__opts--row" data-single>
+            <button type="button" data-q="precio" data-v="1500" aria-pressed="false">Hasta 15 €</button>
+            <button type="button" data-q="precio" data-v="3000" aria-pressed="false">Hasta 30 €</button>
+            <button type="button" data-q="precio" data-v="0" aria-pressed="false">Sin límite</button>
+          </div>
+        </fieldset>
+        <fieldset class="mpb__q"><legend>Prefiero productos que…</legend>
+          <div class="mpb__opts" data-single>
+            <button type="button" data-q="origen" data-v="es" aria-pressed="false">Lleguen rápido <small>enviados desde España, 3–7 días laborables</small></button>
+            <button type="button" data-q="origen" data-v="kr" aria-pressed="false">Vengan de Corea <small>K-beauty original, 2–4 semanas</small></button>
+            <button type="button" data-q="origen" data-v="" aria-pressed="false">Me da igual</button>
+          </div>
+        </fieldset>
+        <fieldset class="mpb__q"><legend>Las fragancias que más me gustan</legend><p class="mpb__help">Más de una respuesta posible.</p>
+          <div class="mpb__opts mpb__opts--row" data-multi="5">
+            <button type="button" data-q="aroma" data-v="dulce" aria-pressed="false">Dulce</button>
+            <button type="button" data-q="aroma" data-v="floral" aria-pressed="false">Floral</button>
+            <button type="button" data-q="aroma" data-v="frutal" aria-pressed="false">Frutal</button>
+            <button type="button" data-q="aroma" data-v="especiada" aria-pressed="false">Especiada</button>
+            <button type="button" data-q="aroma" data-v="amaderada" aria-pressed="false">Amaderada</button>
+          </div>
+        </fieldset>
+      </div>
+
+      <p class="mpb__err" data-err role="alert" hidden></p>
+      <div class="mpb__nav">
+        <button type="button" class="mpb__btn mpb__btn--line" data-prev>Atrás</button>
+        <button type="button" class="mpb__btn mpb__btn--dark" data-next>Siguiente <span aria-hidden="true">→</span></button>
+      </div>
+    </form>
+  </div>
+
+  <div class="mpb__loading" data-view="loading" hidden>
+    <p class="mpb__eyebrow">Creando tu rutina</p>
+    <p class="mpb__big">Cruzamos tus respuestas con todo el catálogo de Mirea…</p>
+    <div class="mpb__track mpb__track--anim"><i></i></div>
+  </div>
+
+  <div class="mpb__result" data-view="result" hidden>
+    <div class="mpb__res-head">
+      <p class="mpb__eyebrow">Tu perfil de belleza</p>
+      <h2 class="mpb__res-title">Tu rutina Mirea.</h2>
+      <p class="mpb__profile" data-profile></p>
+    </div>
+    <div class="mpb__routines" data-routines></div>
+    <div class="mpb__cartbar">
+      <div><strong data-total></strong><span data-count></span></div>
+      <button type="button" class="mpb__btn mpb__btn--dark" data-addall>Añadir rutina completa al carrito <span aria-hidden="true">→</span></button>
+    </div>
+    <div class="mpb__app">
+      <div class="mpb__app-copy">
+        <p class="mpb__eyebrow">Mirea App</p>
+        <h3>Llévate tu rutina a la app.</h3>
+        <p>Copia tu rutina y pégala en Mirea App para tener tus pasos de mañana y noche y tus recordatorios a mano cada día.</p>
+        <div class="mpb__app-btns">
+          <button type="button" class="mpb__btn mpb__btn--light" data-copy>Copiar mi rutina</button>
+          <a class="mpb__btn mpb__btn--ghost" href="{{ section.settings.app_url }}" target="_blank" rel="noopener">Descargar Mirea App</a>
+          <a class="mpb__btn mpb__btn--ghost" href="#" data-mail>Enviármela por email</a>
+        </div>
+        <p class="mpb__copied" data-copied hidden>Copiada. Ábrela en Mirea App y pégala en tu rutina.</p>
+      </div>
+    </div>
+    <div class="mpb__again"><button type="button" class="mpb__btn mpb__btn--line" data-restart>Repetir el test</button><a class="mpb__btn mpb__btn--line" href="/pages/encuentra-tu-rutina">Rutinas por objetivo</a></div>
+    <p class="mpb__fine mpb__fine--dark">Recomendaciones orientativas de cosmética según tus respuestas. No sustituyen el consejo de un profesional sanitario. Comprueba ingredientes, origen y disponibilidad en cada ficha.</p>
+  </div>
+</section>
+
+<style>
+#mpb-{{ section.id }}{--ink:#181518;--soft:#6c6468;--line:#e4dcdf;background:#fff;color:var(--ink);font-family:"Helvetica Neue",Helvetica,Arial,sans-serif}
+#mpb-{{ section.id }} *{box-sizing:border-box}
+#mpb-{{ section.id }} [hidden]{display:none!important}
+#mpb-{{ section.id }} .mpb__eyebrow{margin:0 0 12px;font:700 11px/1.3 Helvetica,Arial,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--mpb-acc)}
+#mpb-{{ section.id }} .mpb__intro{background:var(--mpb-bg);color:#fff}
+#mpb-{{ section.id }} .mpb__intro-inner{max-width:1100px;margin:auto;padding:clamp(44px,7vw,96px) clamp(18px,4.5vw,60px)}
+#mpb-{{ section.id }} .mpb__title{margin:0 0 20px;font-weight:700;font-size:clamp(42px,6vw,92px);line-height:.9;letter-spacing:-.055em;text-transform:uppercase}
+#mpb-{{ section.id }} .mpb__title span{display:block}#mpb-{{ section.id }} .mpb__title span:last-child{color:var(--mpb-acc)}
+#mpb-{{ section.id }} .mpb__lead{max-width:520px;font-size:16px;line-height:1.6;color:#ede5e9;margin:0 0 18px}
+#mpb-{{ section.id }} .mpb__perks{list-style:none;padding:0;margin:0 0 26px;display:flex;flex-wrap:wrap;gap:8px 22px;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:#d8cdd2}
+#mpb-{{ section.id }} .mpb__perks li::before{content:"— ";color:var(--mpb-acc)}
+#mpb-{{ section.id }} .mpb__intro-btns,#mpb-{{ section.id }} .mpb__app-btns,#mpb-{{ section.id }} .mpb__again{display:flex;gap:10px;flex-wrap:wrap}
+#mpb-{{ section.id }} .mpb__btn{min-height:48px;display:inline-flex;gap:18px;align-items:center;justify-content:center;padding:13px 18px;border:1px solid transparent;font:700 11.5px/1.2 Helvetica,Arial,sans-serif;letter-spacing:.07em;text-transform:uppercase;text-decoration:none;cursor:pointer;transition:transform .2s ease,background .2s ease,color .2s ease;border-radius:0}
+#mpb-{{ section.id }} .mpb__btn:hover{transform:translateY(-2px)}
+#mpb-{{ section.id }} .mpb__btn--light{background:#fff;color:#181518}
+#mpb-{{ section.id }} .mpb__btn--ghost{background:transparent;color:#fff;border-color:#8c8287}
+#mpb-{{ section.id }} .mpb__btn--dark{background:#181518;color:#fff}
+#mpb-{{ section.id }} .mpb__btn--line{background:#fff;color:#181518;border-color:#181518}
+#mpb-{{ section.id }} .mpb__btn:focus-visible,#mpb-{{ section.id }} .mpb__opts button:focus-visible,#mpb-{{ section.id }} .mpb__swb:focus-visible{outline:3px solid var(--mpb-acc);outline-offset:3px}
+#mpb-{{ section.id }} .mpb__fine{margin:18px 0 0;font-size:12px;line-height:1.5;color:#c9bec3;max-width:560px}
+#mpb-{{ section.id }} .mpb__fine--dark{color:var(--soft);margin:28px auto 0;text-align:center}
+#mpb-{{ section.id }} .mpb__quiz,#mpb-{{ section.id }} .mpb__result,#mpb-{{ section.id }} .mpb__loading{max-width:880px;margin:auto;padding:clamp(28px,5vw,56px) clamp(16px,4vw,32px) 64px}
+#mpb-{{ section.id }} .mpb__bar{position:sticky;top:0;z-index:2;background:#fff;display:grid;grid-template-columns:auto 1fr auto;gap:14px;align-items:center;padding:14px 0;margin-bottom:10px;font:700 11px/1 Helvetica,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--soft)}
+#mpb-{{ section.id }} .mpb__track{height:3px;background:#f0eaec;position:relative;overflow:hidden}
+#mpb-{{ section.id }} .mpb__track i{position:absolute;inset:0 auto 0 0;width:25%;background:#e8a9b8;transition:width .4s ease}
+#mpb-{{ section.id }} .mpb__track--anim i{width:40%;animation:mpbload 1.2s ease-in-out infinite}
+@keyframes mpbload{0%{transform:translateX(-100%)}100%{transform:translateX(260%)}}
+#mpb-{{ section.id }} .mpb__q{border:0;margin:0 0 40px;padding:0;min-width:0}
+#mpb-{{ section.id }} .mpb__q legend{padding:0;margin:0 0 6px;font-weight:700;font-size:clamp(20px,2.4vw,27px);line-height:1.15;letter-spacing:-.02em;text-transform:uppercase}
+#mpb-{{ section.id }} .mpb__help{margin:0 0 14px;color:var(--soft);font-size:14px}
+#mpb-{{ section.id }} .mpb__opts{display:grid;gap:10px;margin-top:12px}
+#mpb-{{ section.id }} .mpb__opts--grid{grid-template-columns:repeat(auto-fill,minmax(230px,1fr))}
+#mpb-{{ section.id }} .mpb__opts--row{display:flex;flex-wrap:wrap}
+#mpb-{{ section.id }} .mpb__opts button{min-height:52px;text-align:left;padding:14px 18px;background:#fff;border:1px solid var(--line);color:#3e3a52;font:700 12px/1.35 Helvetica,Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase;cursor:pointer;transition:border-color .2s,background .2s,color .2s}
+#mpb-{{ section.id }} .mpb__opts--row button{flex:1 1 auto;text-align:center}
+#mpb-{{ section.id }} .mpb__opts button small{display:block;margin-top:4px;font-weight:400;font-size:12.5px;letter-spacing:0;text-transform:none;color:var(--soft)}
+#mpb-{{ section.id }} .mpb__opts button:hover{border-color:#9b93a8}
+#mpb-{{ section.id }} .mpb__opts button[aria-pressed="true"]{border:2px solid #3b2f8f;color:#3b2f8f;background:#faf8ff;padding:13px 17px}
+#mpb-{{ section.id }} .mpb__opts button[aria-pressed="true"] small{color:#5a5277}
+#mpb-{{ section.id }} .mpb__sw{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;margin-top:12px}
+#mpb-{{ section.id }} .mpb__swb{display:flex;flex-direction:column;align-items:center;gap:10px;background:none;border:0;padding:6px;font-size:14px;color:var(--ink);cursor:pointer}
+#mpb-{{ section.id }} .mpb__swb span{width:clamp(48px,8vw,84px);aspect-ratio:1;border-radius:50%;border:3px solid #fff;box-shadow:0 0 0 1px var(--line)}
+#mpb-{{ section.id }} .mpb__swb[aria-pressed="true"] span{box-shadow:0 0 0 3px #3b2f8f}
+#mpb-{{ section.id }} .mpb__err{color:#a3122f;font-size:14px;margin:0 0 12px}
+#mpb-{{ section.id }} .mpb__nav{position:sticky;bottom:0;background:linear-gradient(rgba(255,255,255,0),#fff 30%);display:flex;justify-content:space-between;gap:10px;padding:22px 0 14px}
+#mpb-{{ section.id }} .mpb__nav .mpb__btn--dark{flex:1;max-width:420px}
+#mpb-{{ section.id }} .mpb__big{font-size:clamp(22px,3vw,34px);line-height:1.2;letter-spacing:-.02em;margin:0 0 24px}
+#mpb-{{ section.id }} .mpb__res-title{margin:0 0 10px;font-weight:700;font-size:clamp(38px,5vw,70px);line-height:.95;letter-spacing:-.05em;text-transform:uppercase}
+#mpb-{{ section.id }} .mpb__profile{color:var(--soft);font-size:15px;line-height:1.6;margin:0 0 30px}
+#mpb-{{ section.id }} .mpb__profile b{color:var(--ink)}
+#mpb-{{ section.id }} .mpb__rt{margin:0 0 34px}
+#mpb-{{ section.id }} .mpb__rt h3{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin:0 0 6px;padding-bottom:10px;border-bottom:1px solid var(--ink);font-size:13px;letter-spacing:.16em;text-transform:uppercase}
+#mpb-{{ section.id }} .mpb__rt h3 span{font-weight:400;letter-spacing:.04em;text-transform:none;color:var(--soft)}
+#mpb-{{ section.id }} .mpb__item{display:grid;grid-template-columns:28px 88px 1fr auto;gap:14px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}
+#mpb-{{ section.id }} .mpb__num{font:700 12px/1 Helvetica,Arial,sans-serif;color:var(--mpb-acc)}
+#mpb-{{ section.id }} .mpb__img{width:88px;height:88px;background:#f5f1f2;display:grid;place-items:center}
+#mpb-{{ section.id }} .mpb__img img{max-width:80%;max-height:80%;object-fit:contain}
+#mpb-{{ section.id }} .mpb__step{margin:0 0 3px;font:700 10px/1.3 Helvetica,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--soft)}
+#mpb-{{ section.id }} .mpb__name{margin:0;font-size:14px;line-height:1.35;font-weight:600}
+#mpb-{{ section.id }} .mpb__name a{color:inherit;text-decoration:none}
+#mpb-{{ section.id }} .mpb__why{margin:4px 0 0;font-size:12.5px;line-height:1.45;color:var(--soft)}
+#mpb-{{ section.id }} .mpb__meta{margin:6px 0 0;display:flex;flex-wrap:wrap;gap:6px 12px;font-size:12px;color:var(--soft)}
+#mpb-{{ section.id }} .mpb__swap{background:none;border:0;padding:0;font-size:12px;text-decoration:underline;text-underline-offset:3px;color:#3b2f8f;cursor:pointer}
+#mpb-{{ section.id }} .mpb__price{text-align:right;white-space:nowrap;font-weight:700;font-size:15px}
+#mpb-{{ section.id }} .mpb__price s{display:block;font-weight:400;font-size:12px;color:#8a8285}
+#mpb-{{ section.id }} .mpb__price.is-sale strong{color:#c8102e}
+#mpb-{{ section.id }} .mpb__price button{display:block;margin:8px 0 0 auto;min-height:34px;padding:7px 10px;background:#fff;border:1px solid #181518;font:700 10px/1 Helvetica,Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;cursor:pointer}
+#mpb-{{ section.id }} .mpb__cartbar{position:sticky;bottom:0;z-index:2;display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;padding:14px 16px;margin:6px 0 34px;background:#fff;border:1px solid var(--ink)}
+#mpb-{{ section.id }} .mpb__cartbar strong{display:block;font-size:20px}
+#mpb-{{ section.id }} .mpb__cartbar span{font-size:12px;color:var(--soft)}
+#mpb-{{ section.id }} .mpb__app{background:var(--mpb-bg);color:#fff;padding:clamp(24px,4vw,40px);margin:0 0 26px}
+#mpb-{{ section.id }} .mpb__app h3{margin:0 0 10px;font-size:clamp(24px,3vw,36px);line-height:1;letter-spacing:-.04em;text-transform:uppercase}
+#mpb-{{ section.id }} .mpb__app p{color:#e3d9de;font-size:14.5px;line-height:1.55;max-width:560px}
+#mpb-{{ section.id }} .mpb__copied{color:var(--mpb-acc)!important;font-weight:700}
+@media(max-width:749px){
+  #mpb-{{ section.id }} .mpb__sw{grid-template-columns:repeat(3,minmax(0,1fr))}
+  #mpb-{{ section.id }} .mpb__item{grid-template-columns:64px 1fr;grid-template-areas:"img txt" "img price"}
+  #mpb-{{ section.id }} .mpb__num{display:none}
+  #mpb-{{ section.id }} .mpb__img{width:64px;height:64px;grid-area:img;align-self:start}
+  #mpb-{{ section.id }} .mpb__txt{grid-area:txt}
+  #mpb-{{ section.id }} .mpb__price{grid-area:price;text-align:left;display:flex;align-items:center;gap:10px}
+  #mpb-{{ section.id }} .mpb__price s{display:inline}
+  #mpb-{{ section.id }} .mpb__price button{margin:0 0 0 auto}
+  #mpb-{{ section.id }} .mpb__cartbar .mpb__btn{width:100%}
+}
+@media(prefers-reduced-motion:reduce){#mpb-{{ section.id }} *{transition:none!important;animation:none!important}}
+</style>
+
+<script>
+(function(){
+  var root=document.getElementById('mpb-{{ section.id }}');if(!root)return;
+  var KEY='mirea-perfil-v1',A={},page=1,POOL=null,RESULT=null;
+  var APP_URL={{ section.settings.app_url | json }};
+  var $=function(s,el){return (el||root).querySelector(s)},$$=function(s,el){return Array.prototype.slice.call((el||root).querySelectorAll(s))};
+  var views=$$('[data-view]');
+  function show(v){views.forEach(function(x){x.hidden=x.getAttribute('data-view')!==v});window.scrollTo({top:root.getBoundingClientRect().top+window.pageYOffset-10,behavior:'smooth'});}
+  function store(o){try{localStorage.setItem(KEY,JSON.stringify(o))}catch(e){}}
+  function load(){try{return JSON.parse(localStorage.getItem(KEY)||'null')}catch(e){return null}}
+
+  /* ---------- respuestas ---------- */
+  $$('[data-q]').forEach(function(b){
+    b.addEventListener('click',function(){
+      var q=b.getAttribute('data-q'),v=b.getAttribute('data-v'),box=b.closest('[data-multi],[data-single],.mpb__sw');
+      var multi=box&&box.hasAttribute('data-multi');
+      if(multi){
+        var max=+box.getAttribute('data-multi')||9;A[q]=A[q]||[];
+        if(v==='ninguno'){A[q]=b.getAttribute('aria-pressed')==='true'?[]:['ninguno'];}
+        else{A[q]=A[q].filter(function(x){return x!=='ninguno'});var i=A[q].indexOf(v);if(i>-1)A[q].splice(i,1);else if(A[q].length<max)A[q].push(v);}
+        $$('[data-q="'+q+'"]').forEach(function(x){x.setAttribute('aria-pressed',A[q].indexOf(x.getAttribute('data-v'))>-1?'true':'false')});
+      }else{
+        A[q]=(A[q]===v&&!box.hasAttribute('data-required'))?undefined:v;
+        $$('[data-q="'+q+'"]').forEach(function(x){x.setAttribute('aria-pressed',x.getAttribute('data-v')===A[q]?'true':'false')});
+      }
+      $('[data-err]').hidden=true;
+    });
+  });
+
+  var TITLES={1:'Tu piel',2:'Cuerpo y cabello',3:'Tus gustos'};
+  function goPage(n){page=n;$$('[data-page]').forEach(function(p){p.hidden=+p.getAttribute('data-page')!==n});
+    $('[data-stepn]').textContent=n+' / 4';$('[data-stept]').textContent=TITLES[n];$('[data-progress]').style.width=(n*25)+'%';
+    $('[data-prev]').textContent=n===1?'Salir':'Atrás';$('[data-next]').firstChild.nodeValue=n===3?'Ver mi rutina ':'Siguiente ';
+    window.scrollTo({top:root.getBoundingClientRect().top+window.pageYOffset-10,behavior:'smooth'});}
+  function check(){var err='';
+    if(page===1&&!A.tipo)err='Dinos cómo está tu piel al despertar para elegir bien la textura.';
+    if(page===3&&!A.pasos)err='Elige cuánto tiempo quieres dedicarle a tu rutina.';
+    var e=$('[data-err]');e.textContent=err;e.hidden=!err;return !err;}
+
+  $('[data-start]').addEventListener('click',function(){show('quiz');goPage(1);loadPool();});
+  $('[data-prev]').addEventListener('click',function(){if(page===1){show('intro');}else goPage(page-1);});
+  $('[data-next]').addEventListener('click',function(){if(!check())return;if(page<3)goPage(page+1);else finish();});
+  $('[data-restart]').addEventListener('click',function(){A={};$$('[aria-pressed]').forEach(function(x){x.setAttribute('aria-pressed','false')});show('quiz');goPage(1);});
+
+  /* ---------- catálogo ---------- */
+  var poolPromise=null;
+  function loadPool(){if(poolPromise)return poolPromise;
+    poolPromise=fetch('{{ routes.root_url | append: "/" | replace: "//", "/" }}?section_id=mirea-perfil-pool').then(function(r){return r.text()}).then(function(t){
+      var m=t.match(/<script type="application\/json" id="mpb-pool">([\s\S]*?)<\/script>/);POOL=m?JSON.parse(m[1]):{c:{}};return POOL;
+    }).catch(function(){POOL={c:{}};return POOL;});return poolPromise;}
+
+  /* ---------- motor de recomendación ---------- */
+  var CONC={rojeces:['calma-y-rojeces','piel-sensible'],sensible:['piel-sensible','barrera-cutanea'],signos:['antiedad'],arrugas:['antiedad'],granos:['granitos'],poros:['poros'],deshidratacion:['barrera-cutanea','hidratantes'],ojeras:['contorno-de-ojos'],luminosidad:['manchas'],manchas:['manchas']};
+  var LABEL={rojeces:'rojeces',sensible:'piel sensible',signos:'primeros signos de la edad',arrugas:'arrugas',granos:'granitos',poros:'poros',deshidratacion:'deshidratación',ojeras:'ojeras',luminosidad:'luminosidad',manchas:'manchas'};
+  var TYPE={'muy-seca':'piel-seca',seca:'piel-seca',mixta:'piel-mixta',grasa:'piel-grasa'};
+  var TYPEL={'muy-seca':'muy seca',seca:'seca',normal:'normal',mixta:'mixta',grasa:'grasa'};
+  var MAKEUP=/(cushion|lip|labial|tint|foundation|base de maquillaje|corrector|concealer|bb cream|cc cream|crema bb|mascara|máscara|eyeliner|sombra|colorete|blush|tone up)/i;
+  var STEPS={
+    limpiador:{n:'Limpiador',c:['limpiadores'],k:/(cleans|limpi|foam|espuma|wash|soap|jabón)/i,x:/(oil|aceite|balm|bálsamo|micel|water|agua|wipe|toallit)/i},
+    aceite:{n:'Primer limpiador (aceite o bálsamo)',c:['limpiadores'],k:/(cleansing oil|cleansing balm|aceite limpiador|bálsamo limpiador|oil cleanser|cleansing butter|limpiador en aceite)/i},
+    tonico:{n:'Tónico o esencia',c:['tonicos-y-esencias'],k:/(toner|tónico|essence|esencia|pad|discos)/i,x:/(cleans|limpi)/i},
+    serum:{n:'Sérum',c:['serums-y-ampollas'],k:/(serum|sérum|ampoule|ampolla)/i,x:/(mask|mascarilla|sun|spf)/i},
+    crema:{n:'Hidratante',c:['hidratantes'],k:/(cream|crema|moistur|lotion|loción|emulsi|gel cream)/i,x:/(sun|spf|solar|eye|ojos|cleans|limpi|hand|mano|body|corporal|foot|pie)/i},
+    solar:{n:'Protector solar',c:['proteccion-solar'],k:/(spf|sun |sunscreen|protector solar|solar)/i,x:/(cleans|limpi|after)/i},
+    ojos:{n:'Contorno de ojos',c:['contorno-de-ojos'],k:/(eye|ojos)/i,x:/(liner|sombra|shadow|mascara|lash|pestañ)/i},
+    mascarilla:{n:'Mascarilla (1–2 veces por semana)',c:['mascarillas-y-exfoliantes'],k:/(mask|mascarilla)/i,x:/(sleeping lip|lip)/i},
+    champu:{n:'Champú',c:['peluqueria-champus'],k:/(shampoo|champú|champu)/i},
+    pelotrat:{n:'Mascarilla o tratamiento',c:['peluqueria-tratamientos'],k:/(mask|mascarilla|treatment|tratamiento|serum|sérum|oil|aceite|leave|ampoule|ampolla)/i,x:/(shampoo|champú)/i},
+    cuerpo:{n:'Cuerpo',c:['cuidado-corporal'],k:/(lotion|loción|cream|crema|butter|manteca|oil|aceite|body|corporal)/i,x:/(wash|gel de baño|soap|jabón)/i}
+  };
+  function prods(h){return (POOL&&POOL.c[h])||[]}
+  function inColl(id,h){var l=prods(h);for(var i=0;i<l.length;i++)if(l[i].i===id)return i;return -1}
+  function used(){return RESULT?RESULT.used:{}}
+  function pick(stepKey,opts){
+    var S=STEPS[stepKey],cands={},order=[];
+    var add=function(p,base){if(!cands[p.i]){cands[p.i]={p:p,s:0};order.push(p.i)}cands[p.i].s+=base};
+    S.c.forEach(function(h){prods(h).forEach(function(p,idx){add(p,1+(40-idx)/80)})});
+    (opts.colls||[]).forEach(function(h){prods(h).forEach(function(p){if(S.k.test(p.t+' '+p.ty))add(p,0)})});
+    var max=+(A.precio||0),preg=A.embarazo==='si',list=[];
+    order.forEach(function(id){var o=cands[id],p=o.p,txt=p.t+' '+p.ty;
+      if(stepKey!=='cuerpo'&&stepKey!=='champu'&&stepKey!=='pelotrat'&&MAKEUP.test(txt))return;
+      if(S.x&&S.x.test(txt))return;
+      if(!S.k.test(txt)&&inColl(p.i,S.c[0])<0)return;
+      if(stepKey==='aceite'&&!S.k.test(txt))return;
+      if(preg&&/(retinol|retinal|retinoid|retinoide)/i.test(txt))return;
+      var s=o.s,why=[];
+      (opts.colls||[]).forEach(function(h,ci){if(inColl(p.i,h)>-1){s+=ci<2?3:2;if(opts.whyMap&&opts.whyMap[h]&&why.indexOf(opts.whyMap[h])<0)why.push(opts.whyMap[h])}});
+      if(opts.type&&inColl(p.i,opts.type)>-1){s+=2;why.push('piel '+TYPEL[A.tipo])}
+      if(opts.kw&&opts.kw.test(txt)){s+=2}
+      if(A.origen&&p.o===A.origen)s+=1.5;
+      if(max&&p.p>max)s-=6;
+      if(used()[p.i])s-=50;
+      list.push({p:p,s:s,why:why});
+    });
+    list.sort(function(a,b){return b.s-a.s});
+    return list.slice(0,8);
+  }
+  function finish(){
+    store({a:A});show('loading');
+    loadPool().then(function(){setTimeout(build,650)});
+  }
+  function build(){
+    RESULT={used:{},sections:[]};
+    var con=(A.piel||[]).filter(function(x){return x!=='ninguno'});
+    var colls=[],whyMap={};
+    con.forEach(function(c){(CONC[c]||[]).forEach(function(h){if(colls.indexOf(h)<0){colls.push(h);if(!whyMap[h])whyMap[h]=LABEL[c]}})});
+    if(+A.edad>=35&&colls.indexOf('antiedad')<0){colls.push('antiedad');whyMap.antiedad='cuidado antiedad'}
+    var type=TYPE[A.tipo];
+    var base={colls:colls,whyMap:whyMap,type:type};
+    var serum1=con[0]?{colls:CONC[con[0]]||colls,whyMap:whyMap,type:type,kw:con[0]==='luminosidad'||con[0]==='manchas'?/(vita|vitamin|niacin|arbutin|glow|bright|ilumin)/i:null}:base;
+    var serum2=con[1]?{colls:CONC[con[1]]||colls,whyMap:whyMap,type:type}:base;
+    var wantsEyes=con.indexOf('ojeras')>-1;
+    var plan={
+      min:{am:[['limpiador',base],['crema',base],['solar',base]],pm:[['limpiador',base],['serum',serum1],['crema',base]]},
+      eq:{am:[['limpiador',base],['tonico',base],['serum',serum1],['crema',base],['solar',base]],pm:[['aceite',base],['limpiador',base],['serum',serum2],['crema',base]]},
+      full:{am:[['limpiador',base],['tonico',base],['serum',serum1],['ojos',base],['crema',base],['solar',base]],pm:[['aceite',base],['limpiador',base],['tonico',base],['serum',serum2],['ojos',base],['crema',base]],wk:[['mascarilla',base]]}
+    }[A.pasos||'eq'];
+    if(wantsEyes&&A.pasos!=='full'){plan.pm.splice(plan.pm.length-1,0,['ojos',base])}
+    var mk=function(title,sub,arr){var items=[];arr.forEach(function(st){
+      /* el mismo paso de mañana y noche (limpiador, crema) repite producto */
+      var prev=null;RESULT.sections.forEach(function(sec){sec.items.forEach(function(it){if(it.key===st[0]&&st[0]!=='serum')prev=it})});
+      if(prev){items.push({key:st[0],n:STEPS[st[0]].n,list:prev.list,i:prev.i,shared:true});return;}
+      var l=pick(st[0],st[1]);if(!l.length)return;RESULT.used[l[0].p.i]=1;items.push({key:st[0],n:STEPS[st[0]].n,list:l,i:0});});
+      if(items.length)RESULT.sections.push({title:title,sub:sub,items:items});};
+    mk('Rutina de mañana','protege e hidrata',plan.am);
+    mk('Rutina de noche','limpia y trata',plan.pm);
+    if(plan.wk)mk('Extra semanal','tu momento spa',plan.wk);
+    /* cabello */
+    var hc=(A.cabello||[]).filter(function(x){return x!=='ninguno'}),hcol=[],hwhy={};
+    var HM={danado:'cabello-seco-danado',puntas:'cabello-seco-danado',seco:'cabello-seco-danado',graso:'cabello-graso',caspa:'cabello-caspa',caida:'cabello-caida'};
+    var HL={'cabello-seco-danado':'pelo seco o dañado','cabello-graso':'pelo que se ensucia rápido','cabello-caspa':'caspa o picor','cabello-caida':'caída','cabello-decolorado':'pelo teñido o decolorado','cabello-encrespado':'pelo rizado','cabello-volumen':'pelo fino'};
+    hc.forEach(function(c){var h=HM[c];if(h&&hcol.indexOf(h)<0)hcol.push(h)});
+    if(A.pelo==='tenido'||A.pelo==='decolorado')hcol.unshift('cabello-decolorado');
+    if(A.forma&&A.forma!=='liso')hcol.push('cabello-encrespado');
+    if(A.grosor==='fino')hcol.push('cabello-volumen');
+    hcol.forEach(function(h){hwhy[h]=HL[h]});
+    if(hcol.length||A.pelo)mk('Tu cabello','lavado y tratamiento',[['champu',{colls:hcol,whyMap:hwhy}],['pelotrat',{colls:hcol,whyMap:hwhy}]]);
+    /* cuerpo */
+    var bc=(A.cuerpo||[]).filter(function(x){return x!=='ninguno'});
+    if(bc.length){var kw={estrias:/(stretch|estr)/i,celulitis:/(cellul|celul)/i,firmeza:/(firm|reafirm|lifting)/i,seca:/(butter|manteca|rich|nutri|ceramid)/i,granos:/(acne|blemish|salic|bha)/i}[bc[0]];
+      mk('Tu cuerpo','cuidado diario',[['cuerpo',{colls:[],kw:kw}]]);}
+    render();store({a:A,done:1});
+  }
+
+  /* ---------- pintar resultado ---------- */
+  function esc(s){return String(s||'').replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+  function origin(o){return o==='es'?'🇪🇸 Desde España · 3–7 días':o==='kr'?'🇰🇷 Desde Corea · 2–4 semanas':''}
+  function render(){
+    var con=(A.piel||[]).filter(function(x){return x!=='ninguno'}).map(function(c){return LABEL[c]});
+    var bits=['Piel <b>'+(TYPEL[A.tipo]||'')+'</b>'];
+    if(A.subtono&&A.subtono!=='nose')bits.push('subtono <b>'+{frio:'frío',neutro:'neutro',calido:'cálido'}[A.subtono]+'</b>');
+    if(con.length)bits.push('te preocupa: <b>'+con.join(', ')+'</b>');
+    if(A.pelo)bits.push('cabello <b>'+{natural:'natural',tenido:'teñido',decolorado:'decolorado'}[A.pelo]+'</b>');
+    $('[data-profile]').innerHTML=bits.join(' · ')+'.';
+    var html='',n=0;
+    RESULT.sections.forEach(function(sec,si){
+      html+='<div class="mpb__rt"><h3>'+esc(sec.title)+'<span>'+esc(sec.sub)+'</span></h3>';
+      sec.items.forEach(function(it,ii){var o=it.list[it.i],p=o.p;n++;
+        var why=o.why&&o.why.length?'Elegido para '+o.why.slice(0,3).join(' y ')+'.':'De lo más vendido de este paso en Mirea.';
+        if(it.shared)why='El mismo de tu otra rutina: úsalo mañana y noche.';
+        var sale=p.c>p.p;
+        html+='<div class="mpb__item"><span class="mpb__num">'+(ii+1)+'</span><a class="mpb__img" href="'+esc(p.u)+'"><img src="'+esc(p.img)+'" alt="'+esc(p.t)+'" loading="lazy" width="80" height="80"></a>'+
+          '<div class="mpb__txt"><p class="mpb__step">'+esc(it.n)+'</p><p class="mpb__name"><a href="'+esc(p.u)+'">'+esc(p.t)+'</a></p><p class="mpb__why">'+esc(why)+'</p>'+
+          '<p class="mpb__meta"><span>'+origin(p.o)+'</span>'+(!it.shared&&it.list.length>1?'<button type="button" class="mpb__swap" data-swap="'+si+'-'+ii+'">Ver otra opción</button>':'')+'</p></div>'+
+          '<div class="mpb__price'+(sale?' is-sale':'')+'">'+(sale?'<s>'+esc(p.cf)+'</s>':'')+'<strong>'+esc(p.pf)+'</strong><button type="button" data-add="'+p.vid+'">Añadir</button></div></div>';
+      });
+      html+='</div>';
+    });
+    $('[data-routines]').innerHTML=html||'<p>No hemos podido cargar los productos ahora mismo. Vuelve a intentarlo en unos segundos.</p>';
+    var ids=uniq(),tot=0;ids.forEach(function(x){tot+=x.p.p});
+    $('[data-total]').textContent=fmt(tot);$('[data-count]').textContent=ids.length+' productos · '+ (tot>=6900?'envío gratis en España':'envío gratis en España desde 69 €');
+    $$('[data-swap]').forEach(function(b){b.addEventListener('click',function(){var k=b.getAttribute('data-swap').split('-'),it=RESULT.sections[+k[0]].items[+k[1]];it.i=(it.i+1)%it.list.length;render();})});
+    $$('[data-add]').forEach(function(b){b.addEventListener('click',function(){addCart([+b.getAttribute('data-add')],b)})});
+    show('result');
+  }
+  function uniq(){var seen={},out=[];RESULT.sections.forEach(function(s){s.items.forEach(function(it){var o=it.list[it.i];if(!seen[o.p.vid]){seen[o.p.vid]=1;out.push(o)}})});return out}
+  function fmt(c){try{return (c/100).toLocaleString('es-ES',{style:'currency',currency:(window.Shopify&&Shopify.currency&&Shopify.currency.active)||'EUR'})}catch(e){return (c/100).toFixed(2)+' €'}}
+  function addCart(ids,btn){var t=btn.textContent;btn.disabled=true;btn.textContent='Añadiendo…';
+    fetch('{{ routes.cart_add_url }}.js',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({items:ids.map(function(id){return{id:id,quantity:1}})})})
+    .then(function(r){if(!r.ok)throw 0;btn.textContent='Añadido ✓';document.dispatchEvent(new CustomEvent('cart:refresh'));if(ids.length>1)setTimeout(function(){location.href='{{ routes.cart_url }}'},600)})
+    .catch(function(){btn.textContent='No se pudo añadir';btn.disabled=false;setTimeout(function(){btn.textContent=t},2500)});}
+  $('[data-addall]').addEventListener('click',function(){addCart(uniq().map(function(o){return o.p.vid}),this)});
+  function routineText(){var t='Mi rutina Mirea\n';RESULT.sections.forEach(function(s){t+='\n'+s.title.toUpperCase()+'\n';s.items.forEach(function(it,i){var p=it.list[it.i].p;t+=(i+1)+'. '+it.n+': '+p.t+'\n'})});return t+'\nCreada con el perfil de belleza de mireaskin.es';}
+  $('[data-copy]').addEventListener('click',function(){var t=routineText(),done=function(){$('[data-copied]').hidden=false};
+    if(navigator.clipboard)navigator.clipboard.writeText(t).then(done,function(){prompt('Copia tu rutina:',t)});else{prompt('Copia tu rutina:',t)}});
+  $('[data-mail]').addEventListener('click',function(e){e.preventDefault();location.href='mailto:?subject='+encodeURIComponent('Mi rutina Mirea')+'&body='+encodeURIComponent(routineText()+'\n\nMirea App: '+APP_URL)});
+
+  /* ---------- volver a la última rutina ---------- */
+  var saved=load();
+  if(saved&&saved.done&&saved.a){var last=$('[data-last]');last.hidden=false;last.addEventListener('click',function(){A=saved.a;show('loading');loadPool().then(build)})}
+  if(location.hash==='#empezar'){$('[data-start]').click()}
+})();
+</script>
+
+{% schema %}
+{
+  "name": "Mirea · Perfil de belleza",
+  "settings": [
+    {"type":"text","id":"antetitulo","label":"Antetítulo","default":"3 MINUTOS · GRATIS · SIN REGISTRO"},
+    {"type":"text","id":"titulo_1","label":"Título línea 1","default":"TU PERFIL"},
+    {"type":"text","id":"titulo_2","label":"Título línea 2 (rosa)","default":"DE BELLEZA."},
+    {"type":"textarea","id":"texto","label":"Texto","default":"Cuéntanos cómo es tu piel, tu cabello y lo que te gusta. Te creamos una rutina de mañana y noche con productos de Mirea elegidos para ti."},
+    {"type":"text","id":"punto_1","label":"Punto 1","default":"Rutina de mañana y noche"},
+    {"type":"text","id":"punto_2","label":"Punto 2","default":"Cabello y cuerpo incluidos"},
+    {"type":"text","id":"punto_3","label":"Punto 3","default":"Guárdala en Mirea App"},
+    {"type":"text","id":"boton","label":"Botón","default":"EMPEZAR MI PERFIL"},
+    {"type":"text","id":"nota","label":"Nota","default":"Tus respuestas solo se guardan en tu navegador. Recomendaciones de cosmética orientativas."},
+    {"type":"url","id":"app_url","label":"Enlace a Mirea App"},
+    {"type":"color","id":"fondo","label":"Fondo oscuro","default":"#151315"},
+    {"type":"color","id":"acento","label":"Acento rosa","default":"#E3BDC7"}
+  ],
+  "presets": [{"name":"Mirea · Perfil de belleza"}]
+}
+{% endschema %}

@@ -928,3 +928,9 @@ No tocados, por motivo:
 ## 02-12 · Redes y productos nuevos de Korealy
 - Metricool: las 8 publicaciones de Instagram + TikTok del 3 al 10-12 estaban en borrador (no iban a salir). Comprobado que los 8 productos tienen stock y que lo de envío de cada texto es cierto (7 desde Corea, COSRX Snail 96 desde España). Activadas (draft = false). Los pines de Pinterest del 3, 5, 7 y 9-12 ya estaban activos.
 - Los 50 productos de Korealy del 30-11: título en español (marca + nombre original + tipo + tamaño), título y descripción SEO, y texto alternativo de las 168 fotos (antes "Product image"). Sin promesas médicas (crema de estrías y gel íntimo con texto neutro). No se tocaron precios, etiquetas, colecciones ni descripciones largas. Lista: docs/seo/titulos_es_korealy_0212.csv. Los títulos originales en inglés siguen en la app de Korealy.
+
+## 03-12 · Perfil de belleza (estilo Blissim) — preparado, sin subir
+- Blanca publicó el borrador "Copia de MIREA · el original" (212182565201): ahora es el tema en vivo (MAIN).
+- Preparado el test "Tu perfil de belleza": docs/tema/mirea-perfil-belleza.liquid (test en 3 pasos: piel, cuerpo y cabello, gustos → rutina de mañana, noche, extra semanal, cabello y cuerpo con productos reales; cambiar producto, añadir uno o toda la rutina al carrito, copiar rutina para Mirea App, enviarla por email, recordar la última rutina en el navegador), docs/tema/mirea-perfil-pool.liquid (catálogo desde 29 colecciones, 40 productos disponibles por colección, se carga al empezar) y docs/tema/page.perfil-belleza.json.
+- Sin afirmaciones médicas; si embarazo/lactancia = sí, quita productos con retinol. Sin pedir email ni fecha de nacimiento.
+- No subido: la API bloquea escribir en el tema en vivo y theme_bash pide reconectar el conector de Shopify. Al reconectar: subir los 3 archivos, crear la página /pages/perfil-de-belleza con plantilla "perfil-belleza", y añadir el botón en el banner y en la barra de anuncios.

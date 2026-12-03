@@ -1,0 +1,23 @@
+{%- comment -%}
+  Mirea · Perfil de belleza: catálogo para el recomendador (02-12-2026).
+  No va en ninguna plantilla: la página del perfil lo pide con ?section_id=mirea-perfil-pool
+  solo cuando la clienta empieza el test. Precios ya en la moneda/mercado de quien visita.
+{%- endcomment -%}
+{%- assign handles = 'granitos,manchas,poros,antiedad,barrera-cutanea,calma-y-rojeces,piel-grasa,piel-seca,piel-sensible,piel-mixta,limpiadores,tonicos-y-esencias,serums-y-ampollas,hidratantes,proteccion-solar,contorno-de-ojos,mascarillas-y-exfoliantes,cabello-caida,cabello-decolorado,cabello-seco-danado,cabello-graso,cabello-caspa,cabello-encrespado,cabello-volumen,peluqueria-champus,peluqueria-tratamientos,cuidado-corporal,desde-espana-perfumes,perfumes-arabes' | split: ',' -%}
+<script type="application/json" id="mpb-pool">{"c":{
+{%- for h in handles -%}
+{%- assign c = collections[h] -%}
+"{{ h }}":[
+{%- assign first = true -%}
+{%- for p in c.products limit: 40 -%}
+{%- if p.available and p.featured_image -%}
+{%- unless first -%},{%- endunless -%}{%- assign first = false -%}
+{"i":{{ p.id }},"h":{{ p.handle | json }},"t":{{ p.title | json }},"v":{{ p.vendor | json }},"ty":{{ p.type | json }},"p":{{ p.price }},"c":{{ p.compare_at_price | default: 0 }},"pf":{{ p.price | money | json }},"cf":{{ p.compare_at_price | money | json }},"img":{{ p.featured_image | image_url: width: 320 | json }},"vid":{{ p.selected_or_first_available_variant.id }},"o":"{% if p.tags contains 'Envío: España' %}es{% elsif p.tags contains 'Envío: Corea' %}kr{% endif %}","u":{{ p.url | json }}}
+{%- endif -%}
+{%- endfor -%}
+]{%- unless forloop.last -%},{%- endunless -%}
+{%- endfor -%}
+}}</script>
+{% schema %}
+{ "name": "Mirea · Perfil (catálogo)", "settings": [] }
+{% endschema %}
