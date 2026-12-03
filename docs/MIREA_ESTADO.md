@@ -946,3 +946,11 @@ No tocados, por motivo:
   Ofertas → ofertas, Perfil → mas-vendidos, Marcas → nuevos-korealy, App → rutinas. Tarjetas de cristal flotando, paralaje 3D con el ratón,
   al pasar: se acercan y muestran marca + precio (rebaja en rojo); clic → ficha. Solo en ordenador (≥990 px); en móvil se ocultan.
 - Verificado: MD5 banner 51a782ca…, cristal 7e337f26…, index f68722c5…; HTML del borrador con 15 productos flotantes.
+
+### 03-12 · Blanca publicó el borrador 212920041809 (ahora MAIN)
+- Pedido nuevo: productos flotantes del banner SIN marco/tarjeta. Hecho en `docs/tema/mirea-banner-hero.liquid` (MD5 0d96711a…):
+  capa en `mix-blend-mode:multiply` (desaparece el fondo blanco de las fotos), sombra elíptica suave debajo, % de rebaja en texto rojo.
+- NO subido: el tema publicado no se puede editar por API y la tienda tiene 20 temas (máximo), así que `themeDuplicate` no crea copia.
+- «Copia actualizada de MIREA · PERFIL DE BELLEZA» (212927512913) = actualización Horizon 4.5.0 creada por Shopify: le falta código propio
+  en layout/theme.liquid (6.377 vs 9.067 caracteres) y un bloque de app en settings_data → NO publicarla ni usarla de base.
+- Pendiente Blanca: borrar 1–2 temas viejos de octubre para liberar hueco; luego duplicar MAIN, subir el banner y que ella publique.
