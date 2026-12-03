@@ -950,7 +950,7 @@ No tocados, por motivo:
 ### 03-12 · Blanca publicó el borrador 212920041809 (ahora MAIN)
 - Pedido nuevo: productos flotantes del banner SIN marco/tarjeta. Hecho en `docs/tema/mirea-banner-hero.liquid` (MD5 0d96711a…):
   capa en `mix-blend-mode:multiply` (desaparece el fondo blanco de las fotos), sombra elíptica suave debajo, % de rebaja en texto rojo.
-- NO subido: el tema publicado no se puede editar por API y la tienda tiene 20 temas (máximo), así que `themeDuplicate` no crea copia.
+- Subido al borrador 212934197585 «MIREA · flotantes sin marco · BORRADOR 03-12» (duplicado del MAIN), MD5 verificado, 15 flotantes en el HTML.
 - «Copia actualizada de MIREA · PERFIL DE BELLEZA» (212927512913) = actualización Horizon 4.5.0 creada por Shopify: le falta código propio
   en layout/theme.liquid (6.377 vs 9.067 caracteres) y un bloque de app en settings_data → NO publicarla ni usarla de base.
 - Pendiente Blanca: borrar 1–2 temas viejos de octubre para liberar hueco; luego duplicar MAIN, subir el banner y que ella publique.
