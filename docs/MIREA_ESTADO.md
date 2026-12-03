@@ -954,3 +954,8 @@ No tocados, por motivo:
 - «Copia actualizada de MIREA · PERFIL DE BELLEZA» (212927512913) = actualización Horizon 4.5.0 creada por Shopify: le falta código propio
   en layout/theme.liquid (6.377 vs 9.067 caracteres) y un bloque de app en settings_data → NO publicarla ni usarla de base.
 - Pendiente Blanca: borrar 1–2 temas viejos de octubre para liberar hueco; luego duplicar MAIN, subir el banner y que ella publique.
+
+### 03-12 · Capturas nuevas de la app en el banner (borrador 212934197585)
+- Diapositiva App: 3 móviles con las capturas actuales del App Store (01-hoy centro, 03-piel y 06-looks a los lados en 3D).
+  Nuevo ajuste «URL de captura 3». Sin productos flotantes en esta diapositiva (floaters_count 0) para que destaque la app.
+- MD5: banner 6c8520ad…, index 8777f03f… (la subida del index falló 3 veces en silencio; a la 4.ª entró).

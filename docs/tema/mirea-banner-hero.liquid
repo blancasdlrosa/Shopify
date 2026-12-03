@@ -27,6 +27,7 @@
                   <span class="mbh__phones-row">
                     <img src="{{ s.image_url }}" alt="{{ s.title_first | escape }} {{ s.title_second | escape }}" loading="lazy" width="314" height="680">
                     {%- if s.image_url_2 != blank -%}<img src="{{ s.image_url_2 }}" alt="" loading="lazy" width="314" height="680">{%- endif -%}
+                    {%- if s.image_url_3 != blank -%}<img src="{{ s.image_url_3 }}" alt="" loading="lazy" width="314" height="680">{%- endif -%}
                   </span>
                 </a>
               {%- elsif s.product != blank and s.product.featured_image != blank -%}
@@ -176,6 +177,11 @@
 @media(max-width:1199px){#mbh-{{ section.id }} .mbh__fl--4,#mbh-{{ section.id }} .mbh__fl--5{display:none}#mbh-{{ section.id }} .mbh__fl--1{left:53%}#mbh-{{ section.id }} .mbh__fl--3{left:51%}}
 @media(max-width:989px){#mbh-{{ section.id }} .mbh__float{display:none}}
 @media(prefers-reduced-motion:reduce){#mbh-{{ section.id }} .mbh__fl{opacity:1;transform:none;filter:none}#mbh-{{ section.id }} .mbh__fl-link{transform:none}}
+#mbh-{{ section.id }} .mbh__phones-row:has(img:nth-child(3)){gap:0;perspective:900px}
+#mbh-{{ section.id }} .mbh__phones-row:has(img:nth-child(3)) img{height:clamp(190px,17.5vw,270px);margin:0 -14px}
+#mbh-{{ section.id }} .mbh__phones-row:has(img:nth-child(3)) img:nth-child(1){order:2;position:relative;z-index:2;height:clamp(220px,20vw,310px);animation-delay:0s;margin-top:0}
+#mbh-{{ section.id }} .mbh__phones-row:has(img:nth-child(3)) img:nth-child(2){order:1;transform:rotateY(18deg);opacity:.95;margin-top:40px;animation:none}
+#mbh-{{ section.id }} .mbh__phones-row:has(img:nth-child(3)) img:nth-child(3){order:3;transform:rotateY(-18deg);opacity:.95;margin-top:40px;animation:none}
 </style>
 <script>
 (function(){
@@ -230,7 +236,8 @@
    {"type":"collection","id":"floaters","label":"Productos flotantes 3D (colección)"},
    {"type":"range","id":"floaters_count","label":"Cuántos productos flotan","min":0,"max":5,"step":1,"default":4},
    {"type":"text","id":"image_url","label":"URL de captura 1 (para la app; sustituye al producto)"},
-   {"type":"text","id":"image_url_2","label":"URL de captura 2 (opcional)"}
+   {"type":"text","id":"image_url_2","label":"URL de captura 2 (opcional)"},
+   {"type":"text","id":"image_url_3","label":"URL de captura 3 (opcional)"}
   ]}
  ],
  "presets":[{"name":"Mirea · Banner principal"}]

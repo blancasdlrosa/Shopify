@@ -1424,10 +1424,11 @@
             "fineprint": "",
             "media_label": "MIREA APP",
             "product": "",
-            "image_url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8b/b3/f4/8bb3f429-3e47-3b57-748f-c840131399f6/01-hoy.png/314x680bb.webp",
-            "image_url_2": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f2/c0/e4/f2c0e495-b650-bf1e-56c0-c369fe5e6bf5/08-rutina.png/600x1300bb.webp",
+            "image_url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9f/53/18/9f5318da-b117-e81c-17f8-227aba985a5a/01-hoy.png/600x1300bb.webp",
+            "image_url_2": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b4/a5/f5/b4a5f5e2-3417-f310-6cce-162ffa58b6aa/03-piel.png/600x1300bb.webp",
             "floaters": "rutinas",
-            "floaters_count": 3
+            "floaters_count": 0,
+            "image_url_3": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b9/8a/cd/b98acd16-bf5e-3061-b86c-99b15048b3ec/06-looks.png/600x1300bb.webp"
           }
         },
         "s_perfil": {
