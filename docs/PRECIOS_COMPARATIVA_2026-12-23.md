@@ -37,3 +37,5 @@ Cuenta por pedido de 1 unidad a España: lo que paga el cliente (producto + env�
 | Biodance Caviar pads (sin tocar) | 22,10 | 1,03 | **−0,74** | **−1,63** |
 
 Biodance pads pierde dinero si el cliente usa un código. A 26,95 dejaría 1,68 € incluso con el 15 %.
+
+- 23-12: Biodance Caviar pads subido a 26,95 (aprobado por Blanca). Deja 4,92 € sin descuento, 2,76 € con 10 % y 1,68 € con 15 %.
