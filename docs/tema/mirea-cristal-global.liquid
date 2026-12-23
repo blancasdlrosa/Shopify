@@ -174,6 +174,49 @@
   })();
 </script>
 
+{%- comment -%} ── Barra fija abajo: descargar la app Mirea ── {%- endcomment -%}
+{%- unless template.name == 'cart' or request.path contains 'mirea-skin-app' -%}
+<div class="mc-appbar" id="mc-appbar" role="complementary" aria-label="App Mirea: 10% de descuento al registrarte" hidden>
+  <a class="mc-appbar__link" href="https://apps.apple.com/es/app/mirea-autocuidado-y-agenda/id6833506451" target="_blank" rel="noopener">
+    <img class="mc-appbar__icon" src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/87/2a/ee/872aee54-c669-d065-4611-bc8430c72778/AppIcon-0-0-1x_U007ephone-0-1-0-sRGB-85-220.png/128x128Icon.ApSiOS01-75.jpg" alt="" width="44" height="44" loading="lazy">
+    <span class="mc-appbar__text"><b>10% de descuento con la app Mirea</b><span>Descárgala gratis y regístrate para conseguirlo</span></span>
+    <span class="mc-appbar__btn">Descargar</span>
+  </a>
+  <button type="button" class="mc-appbar__close" aria-label="Cerrar">×</button>
+</div>
+<style>
+  .mc-appbar{position:fixed;left:50%;bottom:max(14px,env(safe-area-inset-bottom));z-index:60;width:min(560px,calc(100% - 24px));transform:translate(-50%,140%);opacity:0;transition:transform .6s var(--mc-ease),opacity .4s;border-radius:22px;background:rgba(255,255,255,.78);-webkit-backdrop-filter:blur(20px) saturate(1.6);backdrop-filter:blur(20px) saturate(1.6);border:1px solid rgba(255,255,255,.95);box-shadow:0 18px 44px -18px rgba(110,70,120,.55),0 0 0 1px rgba(29,21,32,.05)}
+  .mc-appbar[hidden]{display:block!important;visibility:hidden}
+  .mc-appbar.is-on{transform:translate(-50%,0);opacity:1;visibility:visible}
+  .mc-appbar__link{display:flex;align-items:center;gap:12px;padding:10px 46px 10px 10px;text-decoration:none;color:#1d1520}
+  .mc-appbar__icon{width:44px;height:44px;border-radius:12px;flex:none;box-shadow:0 4px 12px -4px rgba(110,70,120,.45)}
+  .mc-appbar__text{display:flex;flex-direction:column;gap:2px;min-width:0;font:400 12.5px/1.3 Helvetica,Arial,sans-serif;color:#6f6470}
+  .mc-appbar__text b{font-weight:800;font-size:13.5px;color:#1d1520}
+  .mc-appbar__text span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .mc-appbar__btn{margin-left:auto;flex:none;padding:10px 16px;border-radius:999px;background:linear-gradient(135deg,#1d1520,#3a2540 55%,#4b3a7a);color:#fff;font:700 11.5px/1 Helvetica,Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;box-shadow:0 10px 24px -10px rgba(110,70,120,.8);transition:transform .3s var(--mc-ease)}
+  .mc-appbar__link:hover .mc-appbar__btn{transform:translateY(-2px)}
+  .mc-appbar__close{position:absolute;top:50%;right:10px;transform:translateY(-50%);width:28px;height:28px;border-radius:50%;border:0;background:rgba(29,21,32,.06);color:#6f6470;font-size:18px;line-height:1;cursor:pointer}
+  .mc-appbar__close:hover{background:rgba(29,21,32,.12);color:#1d1520}
+  @media (max-width:380px){.mc-appbar__text span{display:none}}
+  @media (prefers-reduced-motion:reduce){.mc-appbar{transition:none}}
+</style>
+<script>
+  (function(){
+    var bar=document.getElementById('mc-appbar'); if(!bar) return;
+    var KEY='mirea-appbar-cerrado', DAYS=7;
+    try{ var t=+localStorage.getItem(KEY); if(t && Date.now()-t < DAYS*864e5){ bar.remove(); return; } }catch(e){}
+    var shown=false;
+    function show(){ if(shown) return; shown=true; bar.hidden=false; requestAnimationFrame(function(){ bar.classList.add('is-on'); }); }
+    setTimeout(show, 3500);
+    window.addEventListener('scroll', function(){ if((window.scrollY||0) > 500) show(); }, {passive:true});
+    bar.querySelector('.mc-appbar__close').addEventListener('click', function(){
+      bar.classList.remove('is-on'); setTimeout(function(){ bar.remove(); }, 600);
+      try{ localStorage.setItem(KEY, String(Date.now())); }catch(e){}
+    });
+  })();
+</script>
+{%- endunless -%}
+
 {% schema %}
 {
   "name": "Mirea · Cristal global",
