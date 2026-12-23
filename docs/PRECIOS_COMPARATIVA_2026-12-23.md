@@ -24,3 +24,16 @@ Ojo: el 10 % de bienvenida (MIREA10) se descuenta de este beneficio. Con el Deox
 ## Aplicado el 23-12-2026 (aprobado por Blanca)
 - TXA 29,90 → 23,95 (tachado 29,90) · Deoxyribose 36,95 → 28,95 (tachado 36,95) · Anua 22,95 → 26,95 · celimax 14,95 → 16,95.
 - Los cuatro dejan beneficio incluso con el 10 % de la app y con el código del 15 % (BLANCA15).
+
+## Recalculado con IOSS y envío Korealy (23-12-2026)
+Cuenta por pedido de 1 unidad a España: lo que paga el cliente (producto + envío Korealy 7,99/11,99 €) − IVA 21 % (IOSS) − comisión de pago (2,5 % + 0,25 €) − coste Korealy − envío Korealy (6 $ ≤0,2 kg · 11 $ ≤0,5 kg).
+
+| Producto | Precio | Sin descuento | Con 10 % | Con 15 % |
+|---|---|---|---|---|
+| TXA Niacinamide | 23,95 | 8,54 | 6,62 | 5,66 |
+| Deoxyribose | **34,95** (subido desde 28,95) | 5,62 | 2,82 | 1,39 |
+| Anua Vita C ×10 | 26,95 | 5,87 | 3,71 | 2,63 |
+| celimax | 16,95 | 5,19 | 3,84 | 3,16 |
+| Biodance Caviar pads (sin tocar) | 22,10 | 1,03 | **−0,74** | **−1,63** |
+
+Biodance pads pierde dinero si el cliente usa un código. A 26,95 dejaría 1,68 € incluso con el 15 %.
