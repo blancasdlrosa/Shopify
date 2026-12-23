@@ -20,3 +20,7 @@ Beneficio = precio − coste − comisión de pago (estimada 2,5 % + 0,25 €). 
 Hay 18 productos vendidos sin coste registrado (etiqueta "Mirea: coste pendiente" en algunos): no se puede calcular su margen.
 
 Ojo: el 10 % de bienvenida (MIREA10) se descuenta de este beneficio. Con el Deoxyribose a 28,95, el beneficio con el 10 % baja a ≈2,1 €.
+
+## Aplicado el 23-12-2026 (aprobado por Blanca)
+- TXA 29,90 → 23,95 (tachado 29,90) · Deoxyribose 36,95 → 28,95 (tachado 36,95) · Anua 22,95 → 26,95 · celimax 14,95 → 16,95.
+- Los cuatro dejan beneficio incluso con el 10 % de la app y con el código del 15 % (BLANCA15).
