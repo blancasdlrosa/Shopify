@@ -15,7 +15,7 @@ Beneficio = lo que paga el cliente
 - − IVA 21 % (IOSS) = lo que paga el cliente × 21/121
 - − comisión de pago (2,5 % + 0,25 €)
 - − coste Korealy (unitCost en Shopify)
-- − envío Korealy (6 $ hasta 0,2 kg, 11 $ hasta 0,5 kg; más peso, más envío)
+- − envío Korealy real (recibos de dic-2026): 6 $ hasta 0,2 kg · 15 $ con 0,3 kg · 16 $ con 0,4 kg · 24 $ con 0,9 kg · 26 $ con 1,1 kg; cambio 1 € ≈ 1,025 $
 
 Regla de Blanca: **siempre con ganancia**, incluso con el código más alto que existe hoy (15 %). Para un pedido de 1 unidad con el 15 % aplicado, el beneficio tiene que ser al menos 1 €.
 

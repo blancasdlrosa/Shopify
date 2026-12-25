@@ -65,3 +65,20 @@ Los 50 productos importados el 30-11 (KLAIRS, ILLIYOON, Anua, Sulwhasoo, etc.) t
 ## Registro de productos revisados por primera vez
 - Los 50 productos del lote Korealy del 30-11: revisados para destacarlos (foto, título, stock y peso). Su precio no se ha comparado con el mercado porque no tienen coste.
 - Siguiente revisión: comparar con el mercado los primeros 30 de Novedades que aún no se han revisado.
+
+## Corrección (25-12, tras leer los recibos de PayPal a Korealy)
+Lo que cobra Korealy de verdad por el envío a España, según los recibos de diciembre:
+
+| Peso | Envío Korealy |
+|---|---|
+| 0,2 kg | 6 $ |
+| 0,3 kg | 15 $ |
+| 0,4 kg | 16 $ |
+| 0,9 kg | 24 $ |
+| 1,1 kg | 26 $ |
+
+El cambio de PayPal es 1 € ≈ 1,025 $. Las cuentas de arriba usaban 11 $ hasta 0,5 kg y 1 $ = 0,93 €, así que daban más beneficio del real.
+
+Costes reales sacados de los recibos: IOPE XMD STEM Serum 55 $, IOPE Reti-jection 55 $, IOPE XMD Cream 47 $, IOPE XMD Softener 29 $, LABO-H Shampoo 23 $, DASHU 8 $ y TONYMOLY UV 8 $.
+
+Con estos datos, 18 productos pierden dinero con el 15 %, entre ellos los 7 que se subieron hoy, y 11 pierden incluso sin descuento. No se cambia nada más hasta que Blanca elija qué hacer (subir precios, subir el envío que paga el cliente u ocultar los más pesados).
