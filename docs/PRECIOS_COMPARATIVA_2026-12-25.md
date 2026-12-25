@@ -82,3 +82,43 @@ El cambio de PayPal es 1 € ≈ 1,025 $. Las cuentas de arriba usaban 11 $ hast
 Costes reales sacados de los recibos: IOPE XMD STEM Serum 55 $, IOPE Reti-jection 55 $, IOPE XMD Cream 47 $, IOPE XMD Softener 29 $, LABO-H Shampoo 23 $, DASHU 8 $ y TONYMOLY UV 8 $.
 
 Con estos datos, 18 productos pierden dinero con el 15 %, entre ellos los 7 que se subieron hoy, y 11 pierden incluso sin descuento. No se cambia nada más hasta que Blanca elija qué hacer (subir precios, subir el envío que paga el cliente u ocultar los más pesados).
+
+## Aplicado (25-12, Blanca eligió "envío y precios")
+**1. Envío que paga el cliente en España, solo para productos de Korealy** (perfil "Mirea · Korealy margen protegido"; los productos de España no cambian):
+
+| Peso | Antes | Ahora |
+|---|---|---|
+| hasta 200 g | 7,99 € | 7,99 € |
+| 201–300 g | 7,99 € | 12,99 € |
+| 301–600 g | 11,99 € | 14,99 € |
+| 601 g–1,2 kg | 18,99 € | 22,99 € |
+| 1,2–2 kg | 23,99 € | 29,99 € |
+| 2–3 kg | 28,99 € | 39,99 € |
+| 3–5 kg | 42,99 € | 59,99 € |
+
+Por encima de 1,1 kg los precios de Korealy son una estimación (no hay recibos de pedidos tan pesados).
+
+**2. Subidas de precio**: todos estos ganan al menos 1 € aunque el cliente use el 15 %.
+
+| Producto | Antes | Ahora | Beneficio sin dto / 10 % / 15 % |
+|---|---|---|---|
+| DASHU Down Perm | 19,95 | 20,95 | 3,97 / 2,29 / 1,45 |
+| medicube Deoxyribose (se quita el precio tachado de 36,95) | 34,95 | 36,95 | 5,90 / 2,94 / 1,46 |
+| THOME Glow Sealer Mask | 99,95 | 105,95 | 14,38 / 5,88 / 1,64 |
+| celimax Gel Cleanser | 16,95 | 19,95 | 3,41 / 1,81 / 1,01 |
+| BIO HEAL BOH 3D Lifting | 34,95 | 37,95 | 5,86 / 2,81 / 1,29 |
+| LABO-H Ampoule Tonic | 26,95 | 28,95 | 4,51 / 2,19 / 1,03 |
+| LABO-H Roll-on | 40,95 | 43,95 | 6,76 / 3,24 / 1,48 |
+| Dr.Melaxin Wrapping Mask | 30,95 | 33,95 | 5,67 / 2,95 / 1,59 |
+| medicube PDRN Bálsamo | 35,95 | 36,95 | 5,61 / 2,65 / 1,16 |
+| Biodance discos | 26,95 | 32,95 | 5,17 / 2,53 / 1,21 |
+| Anua Vita C mascarilla | 26,95 | 31,95 | 5,36 / 2,80 / 1,52 |
+| IOPE XMD STEM Serum | 71,95 | 79,95 | 10,69 / 4,29 / 1,08 |
+| IOPE Reti-jection | 71,95 | 79,95 | 10,69 / 4,29 / 1,08 |
+| IOPE XMD Cream | 63,95 | 68,95 | 9,69 / 4,16 / 1,40 |
+
+**3. Ocultados (pasados a borrador, no borrados)** porque con su peso necesitarían un precio poco vendible: PERIOE Citrus, Herb y Spearmint; champú LABO-H 750 ml; LINDSAY Modeling Pack 1 kg; champú mise en scene 1150 ml.
+
+**4. Costes reales anotados en Shopify** (de los recibos, en €): IOPE Serum 53,68 · Reti-jection 53,68 · Cream 45,87 · Softener 28,30 · DASHU 7,81 · TONYMOLY UV 7,81 · champú LABO-H 22,45.
+
+**5. Resto del catálogo Korealy**: se revisaron 400 productos del perfil Korealy. Fuera de los vendidos, ninguno tiene coste en Shopify, así que no se puede comprobar su margen hasta que se compre uno. Los que sí tienen coste ganan al menos 1 € con el 15 %.

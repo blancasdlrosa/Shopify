@@ -16,6 +16,7 @@ Beneficio = lo que paga el cliente
 - − comisión de pago (2,5 % + 0,25 €)
 - − coste Korealy (unitCost en Shopify)
 - − envío Korealy real (recibos de dic-2026): 6 $ hasta 0,2 kg · 15 $ con 0,3 kg · 16 $ con 0,4 kg · 24 $ con 0,9 kg · 26 $ con 1,1 kg; cambio 1 € ≈ 1,025 $
+- + envío que paga el cliente (Korealy, España): 7,99 € hasta 200 g · 12,99 € hasta 300 g · 14,99 € hasta 600 g · 22,99 € hasta 1,2 kg · 29,99 € hasta 2 kg
 
 Regla de Blanca: **siempre con ganancia**, incluso con el código más alto que existe hoy (15 %). Para un pedido de 1 unidad con el 15 % aplicado, el beneficio tiene que ser al menos 1 €.
 
