@@ -64,3 +64,16 @@ Revisados los 1.387 productos activos de OH! beauty en Collective con precio ent
 - **Deshacer:** `docs/collective_oh_beauty_subida_2712.csv` (precio y tachado de antes y de después).
 - **Ojo:** si el proveedor sincroniza precios, puede volver a ponerlos. La revisión cada 3 días lo vigila.
 - **Pendiente:** OH! beauty por encima de 22 € y el resto de proveedores de Collective.
+
+## 27-12 · Collective de menos de 10 € · Subida de precios (caso sin deducir IVA)
+- Revisados los 437 productos activos de Collective con precio de menos de 10 € (340 variantes con margen dudoso leídas en vivo).
+- La tanda del 25-12 solo arregló los que perdían incluso con IVA deducible. Sin alta (IVA no deducible), muchos más ganaban menos de 1 €.
+- **Subidas 282 variantes de 280 productos.** No se ha ocultado ninguno. Antes, 8 perdían dinero y 274 ganaban menos de 1 € por venta.
+- Subida media: +1,17 € por variante (+15 %). Beneficio medio nuevo: 1,50 € por venta.
+- 30 tachados quitados (quedaban por debajo del precio nuevo). Los demás tachados se mantienen.
+- Ninguno tiene precio fijo en la lista de España (34062532945).
+- **Comprobado en vivo:** las 282 variantes tienen el precio nuevo; ningún error en los 7 lotes.
+- Detalle y valores para deshacer: `docs/collective_menos10_subida_2712.csv`.
+- **Para deshacer:** `productVariantsBulkUpdate` con price = precio_antes y compareAtPrice = tachado_antes de cada fila.
+- La primera tanda (60 variantes del 27-12) se volvió a leer: siguen con el precio nuevo, el proveedor no las ha revertido.
+- **Pendiente:** Collective de 10–22 € de proveedores que no son OH! beauty (419 productos) y todo lo de 22 € o más (unos 5.000 productos, de ellos 1.756 de OH! beauty).
