@@ -39,3 +39,12 @@ Revisados unos 600 productos con la etiqueta "Shopify Collective". La lista sigu
 - Regalos a 0 € (Ceramine Aqua Mask, mixsoon 9 step trial kits): no se tocan; no generan pérdida.
 
 **Para deshacer** (cuando se oculten): poner en ACTIVE los ids del CSV con `productUpdate(product:{id, status:ACTIVE})`.
+
+## 27-12 · Subida de precios (Blanca: "no se ocultan, se suben precios")
+- No se ha ocultado ningún producto.
+- Regla: precio mínimo con el que queda **≥ 1 € de beneficio sin deducir el IVA** (caso prudente): (coste + 1,25) / 0,80145, redondeado hacia arriba a ,95. Nunca se baja un precio. Si el tachado quedaba por debajo del precio nuevo, se quitó.
+- Los 93 productos tenían 98 variantes. Se leyeron precio y coste en vivo: 38 ya cumplían (alguien había subido precios desde el 25-12; por ejemplo, la Bolsa Maymoo a 12,95 € y Vanderbilt a 29,95 €). **Se subieron 60 variantes de 57 productos.** Comprobado en vivo: las 60 tienen el precio nuevo y no hubo errores.
+- Ninguna tiene precio fijo en la lista de España (34062532945), así que allí siguen el precio base.
+- Detalle y valores para deshacer: `docs/collective_subida_precios_2712.csv`.
+- Ojo: el proveedor de Collective puede volver a sincronizar sus precios. Se comprueba en la revisión de cada 3 días.
+- **Para deshacer:** `productVariantsBulkUpdate` con price = precio_antes y compareAtPrice = tachado_antes de cada fila.
