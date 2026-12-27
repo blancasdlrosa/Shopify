@@ -48,3 +48,19 @@ Revisados unos 600 productos con la etiqueta "Shopify Collective". La lista sigu
 - Detalle y valores para deshacer: `docs/collective_subida_precios_2712.csv`.
 - Ojo: el proveedor de Collective puede volver a sincronizar sus precios. Se comprueba en la revisión de cada 3 días.
 - **Para deshacer:** `productVariantsBulkUpdate` con price = precio_antes y compareAtPrice = tachado_antes de cada fila.
+
+## 27-12 · OH! beauty (10–22 €) · Subida de precios
+
+Revisados los 1.387 productos activos de OH! beauty en Collective con precio entre 10 y 22 €.
+
+- **Variantes subidas:** 462, en 413 productos. Ningún producto ocultado ni borrado.
+- **Antes:** 14 variantes perdían dinero y 448 ganaban menos de 1 € por venta. Casi todas tenían el precio que pone el proveedor (coste/0,75).
+- **Regla:** beneficio de 1 € o más por venta, sin deducir IVA, con comisión del 2,5 % y 0,25 €. El precio nuevo acaba en ,95 y nunca baja.
+- **Subida media:** +7,7 %. El beneficio medio nuevo es 1,44 € por venta.
+- **Precio tachado:** se mantiene si queda por encima del precio nuevo. Si no, se quita (85 casos), para no mostrar un "descuento" falso.
+- **Subidas grandes:** 6 variantes cuyo coste ya era mayor o casi igual al precio. Por ejemplo, 17,95 → 32,95 con coste 24,48, y 19,95 → 30,95 con coste 22,95.
+- **Precios fijos en España:** ninguno de los 413 productos tiene precio fijo en la lista de precios de España (34062532945), así que el precio nuevo es el que se ve.
+- **Verificación:** las 10 tandas de cambios dieron 0 errores. Precios comprobados en la tienda: 100 variantes leídas una a una y una muestra de 41 de las tandas posteriores, todas correctas.
+- **Deshacer:** `docs/collective_oh_beauty_subida_2712.csv` (precio y tachado de antes y de después).
+- **Ojo:** si el proveedor sincroniza precios, puede volver a ponerlos. La revisión cada 3 días lo vigila.
+- **Pendiente:** OH! beauty por encima de 22 € y el resto de proveedores de Collective.
