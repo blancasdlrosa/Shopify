@@ -77,3 +77,15 @@ Revisados los 1.387 productos activos de OH! beauty en Collective con precio ent
 - **Para deshacer:** `productVariantsBulkUpdate` con price = precio_antes y compareAtPrice = tachado_antes de cada fila.
 - La primera tanda (60 variantes del 27-12) se volvió a leer: siguen con el precio nuevo, el proveedor no las ha revertido.
 - **Pendiente:** Collective de 10–22 € de proveedores que no son OH! beauty (419 productos) y todo lo de 22 € o más (unos 5.000 productos, de ellos 1.756 de OH! beauty).
+
+## 27-12 · Collective de 10 a 22 € (proveedores que no son OH! beauty) · Subida de precios
+- Revisados los 419 productos activos de este grupo (todas sus variantes leídas en vivo, 5 páginas).
+- La mayoría de marcas coreanas (coste ≈ 65–70 % del precio) ya ganaban más de 1 €, así que esas no se tocan.
+- **Subidas 59 variantes de 39 productos.** No se ha ocultado ninguno. Antes, 53 de ellas perdían dinero y 6 ganaban menos de 1 €.
+- Las peores: MOOD Earplugs (rebajados por debajo del coste) y un producto de sallunabeauty con variantes que perdían hasta 9 €.
+- También 4 variantes donde el proveedor pone el precio igual al coste (10,80 / 18,00 / 25,20 / 16,80).
+- Subida media: +2,47 € por variante (+11 %). Beneficio medio nuevo: 1,45 € por venta. 1 tachado quitado (quedaba por debajo del precio nuevo).
+- Ninguno tiene precio fijo en la lista de España. 0 errores. Las 59 variantes comprobadas en vivo con el precio nuevo.
+- Detalle y valores para deshacer: `docs/collective_10a22_subida_2712.csv`.
+- **Aviso:** el producto 11238834340177 (sallunabeauty) muestra un tachado de 95 € en variantes de 23–30 €. Ya estaba así y no se ha cambiado, pero ese «descuento» parece exagerado; conviene revisarlo.
+- **Pendiente:** todo lo de 22 € o más (unos 5.000 productos, de ellos 1.756 de OH! beauty).
