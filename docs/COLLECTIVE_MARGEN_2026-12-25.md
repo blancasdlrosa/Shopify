@@ -26,3 +26,16 @@
 
 ## Alcance
 Revisados unos 600 productos con la etiqueta "Shopify Collective". La lista sigue (hay más páginas); se completa en la próxima revisión de 3 días. No se ha cambiado ningún producto de Collective.
+
+## Actualización 25-12 (tarde): Blanca no está dada de alta
+- Sin alta no se puede deducir el IVA. Qué régimen le toca al darse de alta (y si podrá deducirlo) lo tiene que decir un gestor; no se ha declarado ni presentado nada.
+- Hay **6.858 productos de Collective activos**. Revisados: los 515 de menos de 10 €, sallunabeauty (25), MOOD (9), JRL (8) y unos 600 más de las primeras páginas.
+- **93 productos ganan menos de 1 € incluso en el mejor caso (IVA deducible)**. Lista: `docs/collective_pierden_2512.csv`.
+  - 54 de OH! beauty. 6 se venden **por debajo del coste** (p. ej. 8,95 € con coste 22,05 €; 1,19 € con coste 2,73 €). Otros 2 (Vanderbilt y Revlon Charlie Blue) tienen precio igual al coste.
+  - 12 de Alvarez Gómez (2,50–3,75 €), 5 de Teaology, 8 de sallunabeauty, 3 de MOOD, 2 de Proraso, 1 de 4711, mascarillas de 2,95–4,95 € y la bolsa Maymoo de 5 €.
+- No se han ocultado todavía: hace falta el sí de Blanca.
+- Si al darse de alta **no** puede deducir el IVA, pierden dinero muchos más: todo lo que tenga coste ≥ 79 % del precio (perfumería Alvarez Gómez/4711/Brummel…, OH! beauty con margen 10–28 %, Maymoo por debajo de 24 €) y casi todo lo de menos de 10 €.
+- Pendiente para la próxima revisión: los 1.387 productos de OH! beauty de 10–22 € (algunos tienen margen del 10 %) y el resto por encima de 10 €.
+- Regalos a 0 € (Ceramine Aqua Mask, mixsoon 9 step trial kits): no se tocan; no generan pérdida.
+
+**Para deshacer** (cuando se oculten): poner en ACTIVE los ids del CSV con `productUpdate(product:{id, status:ACTIVE})`.
