@@ -89,3 +89,17 @@ Revisados los 1.387 productos activos de OH! beauty en Collective con precio ent
 - Detalle y valores para deshacer: `docs/collective_10a22_subida_2712.csv`.
 - **Aviso:** el producto 11238834340177 (sallunabeauty) muestra un tachado de 95 € en variantes de 23–30 €. Ya estaba así y no se ha cambiado, pero ese «descuento» parece exagerado; conviene revisarlo.
 - **Pendiente:** todo lo de 22 € o más (unos 5.000 productos, de ellos 1.756 de OH! beauty).
+
+## 28-12 · OH! beauty de 22 € o más · Subida de precios (caso sin deducir IVA)
+- Revisados los 1.756 productos activos de OH! beauty en Collective con precio de 22 € o más (18 páginas, todas las variantes leídas en vivo).
+- La mayoría (coste ≈ 55–70 % del precio) ya ganaban más de 1 € por venta y no se tocan.
+- **Subidas 67 variantes de 65 productos.** No se ha ocultado ninguno. Antes, 34 perdían dinero y 33 ganaban menos de 1 € por venta.
+- Las peores: un producto de 216,29 € que perdía 21,57 € por venta (ahora 244,95 €) y tres de 61,95 € que perdían 15,63 € (ahora 82,95 €). En ellos el proveedor pone un precio por debajo o muy cerca del coste.
+- Subida media: +4,50 € por variante (+11 %). Beneficio medio nuevo: 1,47 € por venta (mínimo 1,09 €).
+- 20 tachados quitados (quedaban por debajo del precio nuevo). Los demás tachados se mantienen.
+- Ninguno tiene precio fijo en las listas de precios (España, UE e internacional).
+- **Comprobado en vivo:** las 67 variantes tienen el precio nuevo; 0 errores en los 2 lotes.
+- 10 variantes que parecían dudosas ganaban justo 1,01–1,05 €: se dejan como están.
+- Detalle y valores para deshacer: `docs/collective_oh22_subida_2812.csv`.
+- **Para deshacer:** `productVariantsBulkUpdate` con price = precio_antes y compareAtPrice = tachado_antes de cada fila.
+- **Pendiente:** los demás proveedores de Collective de 22 € o más (unos 3.250 productos).
