@@ -103,3 +103,16 @@ Revisados los 1.387 productos activos de OH! beauty en Collective con precio ent
 - Detalle y valores para deshacer: `docs/collective_oh22_subida_2812.csv`.
 - **Para deshacer:** `productVariantsBulkUpdate` con price = precio_antes y compareAtPrice = tachado_antes de cada fila.
 - **Pendiente:** los demás proveedores de Collective de 22 € o más (unos 3.250 productos).
+
+## 28-12 · Resto de proveedores Collective de 22 € o más · Subida de precios (caso sin deducir IVA)
+- Revisados todos los productos activos de Collective de 22 € o más que no son de OH! beauty (30 páginas, todas las variantes leídas en vivo, también las de productos con más de 8 variantes).
+- La mayoría ya ganaban más de 1 € por venta y no se tocan.
+- **Subidas 1.298 variantes de 908 productos.** No se ha ocultado ninguno. Antes, 573 perdían dinero y 725 ganaban menos de 1 € por venta.
+- Las peores: variantes caras donde el proveedor pone el precio casi igual al coste (una de 871,86 € con coste 818 € perdía 119,50 € por venta; ahora 1.022,95 €).
+- Subida media: +5,16 € por variante (+7,9 %). Beneficio medio nuevo: 1,41 € por venta (mínimo 1,00 €).
+- 9 tachados quitados (quedaban por debajo del precio nuevo). Los demás tachados no se han tocado.
+- Ninguno tiene precio fijo en las listas de precios (España, UE e internacional).
+- **Comprobado en vivo:** cada lote devolvió el precio nuevo de cada variante; 0 errores en los 19 lotes ni en el de tachados.
+- Detalle y valores para deshacer: `docs/collective_otros22_subida_2812.csv`. En las filas con «sin cambio» el tachado no se tocó.
+- **Para deshacer:** `productVariantsBulkUpdate` con price = precio_antes y compareAtPrice = tachado_antes de cada fila (en las filas «sin cambio», solo el precio).
+- **Pendiente:** revisión de los 3 días (31-12) para ver si algún proveedor revierte precios.
