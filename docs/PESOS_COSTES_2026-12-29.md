@@ -49,5 +49,8 @@ No se ha cambiado ningún precio de producto.
 - Blanca importó con subida del **60 %** (precio = coste $ × 1,6): heimish, TIRTIR, MUMUKI, THE WHOO, JUNGSAEMMOOL, Round Lab, KLAIRS, rom&nd, Huxley, Daeng Gi Meo Ri.
 - Entraron en el «Perfil general» y sin coste. Hecho: las 80 variantes pasadas al perfil «Mirea · Korealy margen protegido» y coste guardado (coste $ = precio ÷ 1,6; € = $ ÷ 1,025). Comprobado en Shopify.
 - Cuenta (1 unidad, España): sin descuento ganan entre 2,76 € y más; **con el código del 15 % todos ganan al menos 1,22 €**. Lista: docs/korealy_import_2912.csv.
-- Pendiente: títulos y fichas en español, etiquetas «Envío: Corea» / «K-beauty» y colecciones Novedades / Nuevos de Korealy; comparar precios con otras webs en la revisión del 31-12.
+- Hecho (29-12, segunda parte): los 45 traducidos al español (título, ficha, título y descripción SEO), etiquetas «Envío: Corea» y «K-beauty» añadidas, y metidos a mano en «Novedades de Corea» (44 → 89), «Nuevos de Korealy» (171 → 216) y «Novedades». Lista: docs/seo/titulos_es_korealy_2912.csv.
+- Al traducir se corrigió: el champú Daeng Gi Meo Ri ya no promete frenar la caída del pelo (eso es de medicamento, no de cosmético); en rom&nd se quitó un tono (48 Cherry Glaze) que no está a la venta; en Round Lab se quitó texto basura del proveedor.
+- Ojo: las colecciones «Novedades de Corea», «Nuevos de Korealy» y «Novedades» son manuales; los productos nuevos no entran solos.
+- Pendiente: texto alternativo de las fotos sigue en «Product image»; comparar precios con otras webs en la revisión del 31-12.
 - **Regla para próximas importaciones de Korealy: subida del 60 %, y avisar a Claude para pasarlas al perfil de Korealy y guardar el coste.**
