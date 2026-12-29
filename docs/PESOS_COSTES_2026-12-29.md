@@ -54,3 +54,9 @@ No se ha cambiado ningún precio de producto.
 - Ojo: las colecciones «Novedades de Corea», «Nuevos de Korealy» y «Novedades» son manuales; los productos nuevos no entran solos.
 - Pendiente: texto alternativo de las fotos sigue en «Product image»; comparar precios con otras webs en la revisión del 31-12.
 - **Regla para próximas importaciones de Korealy: subida del 60 %, y avisar a Claude para pasarlas al perfil de Korealy y guardar el coste.**
+
+## Envío gratis desde 69 € (revisado el 29-12)
+- El descuento automático «Envío gratis España desde 69 €» (máx. 10,99 €) está CADUCADO: terminó el 27-12 a las 12:06 UTC. No hay ningún envío gratis activo ni tarifa gratis por importe en ningún perfil.
+- La web ya no lo promete: portada y ficha dicen «Envíos con seguimiento · consulta tarifas antes de pagar».
+- Cuenta para Korealy a 60 % con envío gratis en un carrito de 69 €: con un solo producto de 200 g se ganan unos 7 €; con 300 g se pierden unos 1,6 €; con 400 g unos 2,6 € (Korealy cobra 6 $ / 15 $ / 16 $). Con el código del 15 % se pierde más.
+- Conclusión: no dar envío gratis en Korealy. Si se reactiva para el stock de España, excluir Korealy o limitarlo a tarifas de 7,99 € o menos.
