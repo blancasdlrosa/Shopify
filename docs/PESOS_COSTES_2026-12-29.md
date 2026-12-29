@@ -60,3 +60,10 @@ No se ha cambiado ningún precio de producto.
 - La web ya no lo promete: portada y ficha dicen «Envíos con seguimiento · consulta tarifas antes de pagar».
 - Cuenta para Korealy a 60 % con envío gratis en un carrito de 69 €: con un solo producto de 200 g se ganan unos 7 €; con 300 g se pierden unos 1,6 €; con 400 g unos 2,6 € (Korealy cobra 6 $ / 15 $ / 16 $). Con el código del 15 % se pierde más.
 - Conclusión: no dar envío gratis en Korealy. Si se reactiva para el stock de España, excluir Korealy o limitarlo a tarifas de 7,99 € o menos.
+
+## Código de bienvenida MIREA10 (29-12)
+- 10 %, un uso por cliente, solo suscriptores de email, solo colección «Mirea · Descuentos elegibles (interno)» (sin Collective).
+- Mínimo bajado de 50 € a 45 € a petición de Blanca. Comprobado en Shopify: «Compra mínima de 45,00 €».
+- El margen por producto no cambia (es un porcentaje): Korealy a 60 % aguanta incluso el 15 %.
+- Pendiente: la web promete «10 % en tu primera compra» sin decir «pedido mínimo 45 €» ni «no válido en algunos productos». Hay que añadirlo al texto del aviso y del pie (tema; sin permiso de edición desde aquí).
+- Pendiente: Klaviyo rechaza la conexión; no se puede comprobar que el correo con el código se esté enviando.
