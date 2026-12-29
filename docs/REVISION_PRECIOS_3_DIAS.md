@@ -9,14 +9,14 @@ Hay más de 10.000 productos y no se pueden comparar todos con otras webs en una
 3. Productos que nunca se han revisado, unos 30 por pasada: primero los activos con stock en Novedades, del más nuevo al más antiguo. Se anotan en el registro para no repetirlos.
 
 ## 2. Cuenta de beneficio (pedido de 1 unidad a España)
-Lo que paga el cliente = precio (con descuento si lo hay) + envío Korealy que cobra la tienda (7,99 € hasta 300 g y 11,99 € hasta 600 g; más tramos en el perfil «Mirea · Korealy margen protegido»).
+Lo que paga el cliente = precio (con descuento si lo hay) + envío Korealy que cobra la tienda (tramos del perfil «Mirea · Korealy margen protegido», ver abajo).
 
 Beneficio = lo que paga el cliente
 - − IVA 21 % (IOSS) = lo que paga el cliente × 21/121
 - − comisión de pago (2,5 % + 0,25 €)
 - − coste Korealy (unitCost en Shopify)
 - − envío Korealy real (recibos de dic-2026): 6 $ hasta 0,2 kg · 15 $ con 0,3 kg · 16 $ con 0,4 kg · 24 $ con 0,9 kg · 26 $ con 1,1 kg; cambio 1 € ≈ 1,025 $
-- + envío que paga el cliente (Korealy, España): 7,99 € hasta 200 g · 12,99 € hasta 300 g · 14,99 € hasta 600 g · 22,99 € hasta 1,2 kg · 29,99 € hasta 2 kg
+- + envío que paga el cliente (Korealy, España, desde el 29-12): 7,99 € hasta 200 g · 18,99 € hasta 300 g · 19,99 € hasta 400 g · 23,99 € hasta 600 g · 29,99 € hasta 900 g · 32,99 € hasta 1,2 kg · 42,99 € hasta 2 kg · 54,99 € hasta 3 kg · 79,99 € hasta 5 kg
 
 Regla de Blanca: **siempre con ganancia**, incluso con el código más alto que existe hoy (15 %). Para un pedido de 1 unidad con el 15 % aplicado, el beneficio tiene que ser al menos 1 €.
 

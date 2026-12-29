@@ -18,8 +18,29 @@ Ejemplos: d'Alba Vita Toning 27 $ ≈ 26,34 €. KLAIRS BB 21 $ ≈ 20,49 €.
 - Los otros 24 (0,2 kg) ganan 1,5–8 € sin descuento, pero con el código del 15 % se quedan por debajo de 1 €.
 - Precio mínimo para ganar 1 € con el 15 %: columna `precio_minimo_propuesto` de docs/korealy_costes_3011_propuesta.csv. Ejemplo: d'Alba 39,15 → 46,95 €, aunque en otras webs está a 24–30 €.
 
-**Pendiente de Blanca:** guardar los costes (72 variantes) y elegir cómo dejar de perder:
-1. Subir los precios (50 productos), o
-2. Subir el envío de Korealy desde 0,3 kg (un solo cambio que arregla los 26 que pierden).
+## Hecho el 29-12 (Blanca eligió «subir envío desde 0,3 kg»)
+1. **Los 50 productos del 30-11 estaban en el «Perfil general»** (la clienta pagaba 5,99 € hasta 200 g y 10,49 € hasta 500 g). Se han pasado las 72 variantes al perfil «Mirea · Korealy margen protegido», como el resto de Korealy. Comprobado en Shopify.
+2. **Envío España del perfil de Korealy** (solo España; el resto de países no se ha tocado):
 
-No se ha tocado ningún precio ni ningún coste.
+| Peso | Antes | Ahora | Korealy cobra (recibos dic-2026) |
+|---|---:|---:|---|
+| hasta 200 g | 7,99 | 7,99 | 6 $ |
+| 201–300 g | 12,99 | **18,99** | 15 $ |
+| 301–400 g | 14,99 | **19,99** | 16 $ |
+| 401–600 g | 14,99 | **23,99** | ~19 $ (estimado) |
+| 601–900 g | 22,99 | **29,99** | 24 $ |
+| 901–1200 g | 22,99 | **32,99** | 26 $ (1,1 kg) |
+| 1,2–2 kg | 29,99 | **42,99** | estimado |
+| 2–3 kg | 39,99 | **54,99** | estimado |
+| 3–5 kg | 59,99 | **79,99** | estimado |
+
+Cada tramo cubre lo que cobra Korealy más el IVA del envío. De 1,2 kg en adelante no hay recibos: es una estimación (+10 $ por kg).
+3. **Costes guardados** en las 72 variantes (coste $ = precio ÷ 1,45; € = $ ÷ 1,025). Comprobado en Shopify, 0 errores.
+
+**Resultado:** sin descuento, los 50 productos ganan entre 1,54 € y 16,20 € por pedido de 1 unidad (antes 26 perdían). Con el código del 15 %, ninguno pierde, pero 41 ganan menos de 1 € (mínimo 0,08 €).
+No se ha cambiado ningún precio de producto.
+
+**Pendiente:**
+- Comprobar 2 o 3 costes en la app de Korealy (sobre todo Anua Collagen Retinol, KLAIRS bálsamo labial y KLAIRS parches).
+- El envío gratis desde 69 € en España también puede aplicarse a Korealy: en esos pedidos Mirea paga el envío entero.
+- Otros países del perfil de Korealy: tarifas sin revisar con recibos.
