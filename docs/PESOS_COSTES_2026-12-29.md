@@ -44,3 +44,10 @@ No se ha cambiado ningún precio de producto.
 - Comprobar 2 o 3 costes en la app de Korealy (sobre todo Anua Collagen Retinol, KLAIRS bálsamo labial y KLAIRS parches).
 - El envío gratis desde 69 € en España también puede aplicarse a Korealy: en esos pedidos Mirea paga el envío entero.
 - Otros países del perfil de Korealy: tarifas sin revisar con recibos.
+
+## Importación Korealy del 29-12 (45 productos, 80 variantes)
+- Blanca importó con subida del **60 %** (precio = coste $ × 1,6): heimish, TIRTIR, MUMUKI, THE WHOO, JUNGSAEMMOOL, Round Lab, KLAIRS, rom&nd, Huxley, Daeng Gi Meo Ri.
+- Entraron en el «Perfil general» y sin coste. Hecho: las 80 variantes pasadas al perfil «Mirea · Korealy margen protegido» y coste guardado (coste $ = precio ÷ 1,6; € = $ ÷ 1,025). Comprobado en Shopify.
+- Cuenta (1 unidad, España): sin descuento ganan entre 2,76 € y más; **con el código del 15 % todos ganan al menos 1,22 €**. Lista: docs/korealy_import_2912.csv.
+- Pendiente: títulos y fichas en español, etiquetas «Envío: Corea» / «K-beauty» y colecciones Novedades / Nuevos de Korealy; comparar precios con otras webs en la revisión del 31-12.
+- **Regla para próximas importaciones de Korealy: subida del 60 %, y avisar a Claude para pasarlas al perfil de Korealy y guardar el coste.**
